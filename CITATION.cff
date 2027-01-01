@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Cite this software collection and include the name of the pilot you used."
+type: software
+title: "Liikelabra — Twenty interactive data analysis and machine learning pilots for sport and physical activity"
+version: "1.0.0"
+authors:
+  - family-names: Merilehto
+    given-names: Juhani
+repository-code: "https://github.com/juhanimerilehto/liikelabra"
+license: MIT
+abstract: >-
+  Explore sports clubs, facility access, active travel, wellbeing surveys and
+  competition data in a local browser. These 20 pilots combine statistical analysis,
+  optimisation, simulation and machine learning. Finnish and English interfaces, 47
+  worked examples, a workbook, visual guides, source code and offline checks are
+  included. Results support exploration and require independent validation for
+  consequential use.
+keywords:
+  - sports analytics
+  - physical activity
+  - machine learning
+  - data analysis
+  - Python
+  - sport clubs
+  - active travel
+  - JavaScript
+  - offline software
+doi: "10.5281/zenodo.25854249"

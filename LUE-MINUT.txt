@@ -1,0 +1,19 @@
+LIIKELABRA 1.0.0    |    FI / EN    |    Pilotit 21–40
+
+Pura paketti. Avaa selaimessa jakelu/Liikelabra.html.
+Valitse kysymys ja kokeile esimerkkiä. Laskenta toimii ilman verkkoa.
+Tutustu ohjeeseen jakelu/Lue-minut.txt tai aloita tiedostosta README.md.
+
+Extract this archive. Open jakelu/Liikelabra.html in a browser and select EN.
+Pick a question and try an example. The app works offline.
+See jakelu/Lue-minut.txt and README.en.md.
+
+jakelu/             Sovellus, oppaat ja työkirja · App, guides and workbook
+jakelu/kirjastot/   Python ja Node.js · Local installation packages
+tyokalut/           Itsenäiset selainversiot · Standalone tools
+examples/           47 esimerkkiä · 47 examples
+docs/               Menetelmät ja lähteet · Methods and sources
+src/                Toteutus · Source code
+tests/              Tarkistukset · Tests
+
+Juhani Merilehto · https://github.com/juhanimerilehto/liikelabra

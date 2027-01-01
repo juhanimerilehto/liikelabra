@@ -1,0 +1,25 @@
+* text=auto
+*.js text eol=lf
+*.css text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+# Preserve checksummed research inputs and reference output bytes.
+*.json -text -eol
+*.html text eol=lf
+*.csv -text
+*.pdf binary
+*.webp binary
+*.xlsx binary
+*.jpeg binary
+*.zip binary
+*.whl binary
+*.tgz binary
+*.pptx binary
+*.txt text eol=lf
+LICENSE text eol=lf
+*.cff text eol=lf
+research/football/*.txt -text
+jakelu/kirjastot/README.md -text -eol

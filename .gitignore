@@ -1,0 +1,12 @@
+_work/
+tmp/
+__pycache__/
+*.pyc
+node_modules/
+output/
+outputs/
+jakelu/*.zip
+jakelu/*.sha256
+.DS_Store
+Thumbs.db
+~$*

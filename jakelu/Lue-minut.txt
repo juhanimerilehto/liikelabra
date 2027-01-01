@@ -1,0 +1,37 @@
+LIIKELABRA 1.0.0    |    FI / EN    |    20 työkalua • 47 esimerkkiä
+
+ALOITA TÄSTÄ
+
+1. Pura paketti ja avaa Liikelabra.html tavallisessa verkkoselaimessa.
+   Se toimii ilman asennusta ja verkkoyhteyttä. Kieli vaihtuu yläreunasta.
+2. Katso Liikelabra-opas.pdf tai avaa jokin kysymys suoraan. Esimerkiksi
+   Roolivara näyttää, mihin tehtävään tarvittaisiin varahenkilö.
+3. Tuo oma tiedosto tunnistaa Excel-välilehden tai CSV- ja TSV-taulukon
+   otsikoita. Tarkista ehdotus ja yksiköt. Liikelabra-esimerkit.xlsx
+   sisältää 20 peruspohjaa. Työkaluissa on 27 lisäesimerkkiä.
+4. Tallenna tulostaulukko CSV-muodossa, kuva PNG- tai SVG-muodossa tai
+   tulosta PDF. Tallenna työ tekee JSON-tiedoston, jota voi jatkaa samalla
+   ohjelmaversiolla. Tiedosto sisältää valitut sarakkeet ja asetukset.
+   Tiedostoa ei salata. Poista suorat tunnisteet ja suojaa tallennus.
+
+Liikelabra-tutkimus.pdf kokoaa menetelmät, näytön, rajoitukset ja lähteet.
+Tarkista havainnot alkuperäisistä tiedoista. Ohjelmakoodi ja kokeet
+löytyvät saman kokoelman kansioista src, tests ja research.
+Aineistojen käyttöehdot sekä alkuperä näkyvät kunkin esimerkin yhteydessä.
+Jaa tulosten yhteydessä myös aineistolähde ja käyttämäsi asetukset.
+
+GET STARTED
+
+1. Extract the archive, open Liikelabra.html in a modern browser and choose EN.
+   The app runs offline without setup. Start with Liikelabra-guide.pdf.
+2. Pick a question or select Open your file. Check units, column mapping and
+   the source of the example. There are 20 templates in the Excel workbook
+   and 27 more examples in the app. Use cached Excel values or UTF-8 CSV/TSV.
+3. Export CSV, SVG or PNG, or print to PDF. Save work produces an unencrypted
+   JSON file containing mapped data and settings. Remove direct identifiers.
+   Reopen it with the same version. Store it as carefully as the original.
+4. Check experimental results against the source records. Include credits,
+   assumptions and settings with shared outputs. Source code and tests are
+   in this collection. The detailed research report is in Finnish.
+
+Juhani Merilehto · https://github.com/juhanimerilehto/liikelabra
