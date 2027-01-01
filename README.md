@@ -6,7 +6,7 @@
 
 [Selainohjelma](jakelu/Liikelabra.html) · [Lataa Excel-pohjat](jakelu/Liikelabra-esimerkit.xlsx) · [Pikaopas](jakelu/Liikelabra-opas.pdf) · [Muokattava esitys](jakelu/Liikelabra-opas.pptx) · [Tutkimusraportti](jakelu/Liikelabra-tutkimus.pdf)
 
-Lataa GitHubista [Liikelabra.html](https://raw.githubusercontent.com/juhanimerilehto/liikelabra/main/jakelu/Liikelabra.html) ja avaa tiedosto selaimessa. [Lataa koko aineisto ZIP-pakettina](https://github.com/juhanimerilehto/liikelabra/archive/refs/heads/main.zip), jos tarvitset myös oppaat, esimerkit ja lähdekoodin.
+Tallenna [Liikelabra.html](https://raw.githubusercontent.com/juhanimerilehto/liikelabra/main/jakelu/Liikelabra.html) omalle koneellesi valitsemalla linkin pikavalikosta **Tallenna linkki nimellä**. Säilytä tiedostopääte `.html` ja avaa tallennettu tiedosto selaimessa. [Lataa koko aineisto ZIP-pakettina](https://github.com/juhanimerilehto/liikelabra/archive/refs/heads/main.zip), jos tarvitset myös oppaat, esimerkit ja lähdekoodin.
 
 ## Kokeile ensin
 

@@ -6,7 +6,7 @@
 
 [Browser app](jakelu/Liikelabra.html) · [Excel samples](jakelu/Liikelabra-esimerkit.xlsx) · [PDF guide](jakelu/Liikelabra-guide.pdf) · [Editable slides](jakelu/Liikelabra-guide.pptx) · [Research report in Finnish](jakelu/Liikelabra-tutkimus.pdf)
 
-On GitHub, download [Liikelabra.html](https://raw.githubusercontent.com/juhanimerilehto/liikelabra/main/jakelu/Liikelabra.html) and open the saved file. To get all materials, use [Download ZIP](https://github.com/juhanimerilehto/liikelabra/archive/refs/heads/main.zip).
+Right-click [Liikelabra.html](https://raw.githubusercontent.com/juhanimerilehto/liikelabra/main/jakelu/Liikelabra.html), choose **Save link as**, keep the `.html` extension and open the saved file in a browser. To get all materials, use [Download ZIP](https://github.com/juhanimerilehto/liikelabra/archive/refs/heads/main.zip).
 
 ## Try a first example
 
