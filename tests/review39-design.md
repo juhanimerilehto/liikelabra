@@ -1,0 +1,9 @@
+# Lisäkoe 39 · tarkistuslista, jonka voi jättää lyhyeksi
+
+Ennalta tehty paikallinen suunnitelma. [Alkuperäisen jonokokeen](queue-design.md) tulokset ja 30 pisteen malliraja ovat tiedossa. Tällä kertaa arvioidaan päätöstä käyttää enintään kahdeksan tarkistuspaikkaa. Malli, piirteet, aikaisempi 30 pisteen raja ja simulaattorit pidetään ennallaan. Uudet satunnaisluvut ovat erillisiä aiemmista kokeista. Tämä ei ole ulkoinen rekisteröinti.
+
+- Pääkokeessa on neljä Kuopion rataprofiilia, kaksi hajontakerrointa 0,7 ja 1,4, 50 rataa yhdistelmää kohti ja kahdeksan siirrettyä leimaa radalla. Siemenet ovat 1 041 000 + 100 kertaa yhdistelmän indeksi + toisto. Yhteensä 400 rataa ja 3 200 siirtoa. Tulokset koskevat simulaattoria.
+- Kontrollikokeessa on 160 keinotekoista rataa ja vain pysähdyksiä. Siemenet alkavat arvosta 1 042 000. Tarkistukset ovat turhia, kun arvioidaan vain lisättyjä leimasiirtymiä.
+- Vertaa jonojen enimmäispisteiden summaa ilman vähimmäisvaatimusta sekä rajoilla 15, 30, 50 ja 75. Käytä mallin laskemaa pistettä ennen pyöristämistä. Tarkista disjunktius, enimmäismäärä ja kynnys. Tarkista lisäksi pienet tapaukset täydellä haulla. Karsinta tehdään ennen optimointia, joten tulosta ei verrata pelkkään jonon katkaisemiseen.
+- Ensisijainen raja on 30. Hyötykriteeri on vähintään puolet vähemmän turhia tarkistuksia kontrollissa ja enintään viisi prosenttiyksikköä pienempi herkkyys kuin rajaamattomassa pääkokeessa. Raportoi myös tyhjien listojen määrä, käytetyt paikat ja väärien löydösten määrä. Älä vaihda ensisijaista rajaa tulosten mukaan.
+- Erillisessä harvojen siirtojen kokeessa jätä kullekin radalle ensimmäinen lisätty siirto ja peru muut palauttamalla kahden välin alkuperäiset ajat. Tee tämä jo aikoja generoitaessa, säilyttäen samat satunnaisluvut. Kuvaile tulokset erikseen ja vältä johtopäätöksiä oikeiden kilpailujen virhemääristä.

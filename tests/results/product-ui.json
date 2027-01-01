@@ -1,0 +1,14 @@
+{
+ "count": {
+  "cases": 54,
+  "restored": 54,
+  "reports": 100,
+  "filter": 54,
+  "failClosed": 54,
+  "optionalChecks": 4,
+  "exports": 206,
+  "standalone": 20
+ },
+ "errors": [],
+ "warnings": []
+}

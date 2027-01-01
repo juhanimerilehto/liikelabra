@@ -1,0 +1,12 @@
+{
+ "count": {
+  "keyboard": 483,
+  "escape": 40,
+  "dropped": 41,
+  "svg": 41,
+  "png": 41,
+  "oversizedHeat": 1
+ },
+ "errors": [],
+ "warnings": []
+}

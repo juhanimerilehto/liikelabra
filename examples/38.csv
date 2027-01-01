@@ -1,0 +1,493 @@
+game,minute,own
+1990-11-25 Malta,37,0
+1990-11-25 Malta,87,1
+1991-04-17 Netherlands,9,0
+1991-04-17 Netherlands,76,0
+1991-05-16 Malta,51,1
+1991-05-16 Malta,87,1
+1991-06-05 Netherlands,60,0
+1991-06-05 Netherlands,77,1
+1991-09-11 Portugal,22,0
+1991-10-09 Greece,50,1
+1991-10-09 Greece,74,0
+1991-10-30 Greece,49,0
+1991-10-30 Greece,51,0
+1992-05-14 Bulgaria,62,0
+1992-05-14 Bulgaria,73,0
+1992-05-14 Bulgaria,87,0
+1992-09-09 Sweden,77,0
+1992-11-14 France,18,0
+1992-11-14 France,31,0
+1992-11-14 France,54,1
+1993-04-28 Bulgaria,15,0
+1993-04-28 Bulgaria,43,0
+1993-05-13 Austria,17,1
+1993-05-13 Austria,20,1
+1993-05-13 Austria,52,1
+1993-05-13 Austria,89,0
+1993-08-25 Austria,26,0
+1993-08-25 Austria,41,0
+1993-08-25 Austria,89,0
+1993-09-08 France,47,0
+1993-09-08 France,55,0
+1993-10-13 Sweden,14,1
+1993-10-13 Sweden,27,0
+1993-10-13 Sweden,40,0
+1993-10-13 Sweden,46,0
+1993-10-13 Sweden,60,1
+1993-11-10 Israel,54,1
+1993-11-10 Israel,73,1
+1993-11-10 Israel,85,1
+1993-11-10 Israel,90,0
+1994-09-07 Scotland,29,0
+1994-09-07 Scotland,65,0
+1994-10-12 Greece,23,0
+1994-10-12 Greece,70,0
+1994-10-12 Greece,76,0
+1994-10-12 Greece,90,0
+1994-11-16 Faroe Islands,37,1
+1994-11-16 Faroe Islands,53,1
+1994-11-16 Faroe Islands,72,1
+1994-11-16 Faroe Islands,75,1
+1994-11-16 Faroe Islands,85,1
+1994-12-14 San Marino,24,1
+1994-12-14 San Marino,30,1
+1994-12-14 San Marino,34,0
+1994-12-14 San Marino,86,1
+1994-12-14 San Marino,90,1
+1995-03-29 San Marino,45,1
+1995-03-29 San Marino,67,1
+1995-04-26 Faroe Islands,55,1
+1995-04-26 Faroe Islands,75,1
+1995-04-26 Faroe Islands,78,1
+1995-04-26 Faroe Islands,83,1
+1995-06-11 Greece,6,0
+1995-06-11 Greece,45,1
+1995-06-11 Greece,54,1
+1995-08-16 Russia,33,0
+1995-08-16 Russia,41,0
+1995-08-16 Russia,43,0
+1995-08-16 Russia,49,0
+1995-08-16 Russia,66,0
+1995-08-16 Russia,69,0
+1995-09-06 Scotland,10,0
+1995-11-15 Russia,40,0
+1995-11-15 Russia,44,1
+1995-11-15 Russia,55,0
+1995-11-15 Russia,70,0
+1996-09-01 Hungary,15,0
+1996-10-06 Switzerland,14,0
+1996-10-06 Switzerland,34,0
+1996-10-06 Switzerland,41,1
+1996-10-06 Switzerland,54,0
+1996-10-06 Switzerland,77,1
+1997-04-02 Azerbaijan,26,1
+1997-04-02 Azerbaijan,64,1
+1997-04-02 Azerbaijan,83,0
+1997-04-30 Norway,60,1
+1997-04-30 Norway,83,0
+1997-06-08 Azerbaijan,60,1
+1997-06-08 Azerbaijan,65,1
+1997-06-08 Azerbaijan,82,1
+1997-08-20 Norway,9,0
+1997-08-20 Norway,12,0
+1997-08-20 Norway,48,0
+1997-08-20 Norway,84,0
+1997-09-06 Switzerland,16,1
+1997-09-06 Switzerland,79,1
+1997-09-06 Switzerland,90,0
+1997-10-11 Hungary,63,1
+1997-10-11 Hungary,90,0
+1998-09-05 Moldova,8,1
+1998-09-05 Moldova,10,0
+1998-09-05 Moldova,12,0
+1998-09-05 Moldova,44,1
+1998-09-05 Moldova,63,1
+1998-10-10 Northern Ireland,36,0
+1998-10-14 Turkey,5,1
+1998-10-14 Turkey,51,1
+1998-10-14 Turkey,74,0
+1998-10-14 Turkey,90,1
+1999-03-31 Germany,31,0
+1999-03-31 Germany,37,0
+1999-06-05 Turkey,10,1
+1999-06-05 Turkey,14,1
+1999-06-05 Turkey,25,0
+1999-06-05 Turkey,34,0
+1999-06-05 Turkey,84,0
+1999-06-05 Turkey,87,0
+1999-09-04 Germany,2,0
+1999-09-04 Germany,17,0
+1999-09-04 Germany,63,1
+1999-10-09 Northern Ireland,9,1
+1999-10-09 Northern Ireland,59,0
+1999-10-09 Northern Ireland,63,1
+1999-10-09 Northern Ireland,73,1
+1999-10-09 Northern Ireland,83,1
+2000-09-02 Albania,45,1
+2000-09-02 Albania,64,0
+2000-09-02 Albania,68,1
+2000-10-07 Greece,59,0
+2001-03-24 England,26,1
+2001-03-24 England,44,0
+2001-03-24 England,50,0
+2001-06-02 Germany,28,1
+2001-06-02 Germany,43,1
+2001-06-02 Germany,69,0
+2001-06-02 Germany,73,0
+2001-09-01 Albania,55,1
+2001-09-01 Albania,90,1
+2001-09-05 Greece,14,1
+2001-09-05 Greece,21,1
+2001-09-05 Greece,30,0
+2001-09-05 Greece,38,1
+2001-09-05 Greece,45,1
+2001-09-05 Greece,53,1
+2002-09-07 Wales,30,0
+2002-09-07 Wales,72,0
+2002-10-12 Azerbaijan,14,1
+2002-10-12 Azerbaijan,60,1
+2002-10-12 Azerbaijan,72,1
+2002-10-16 Serbia,55,0
+2002-10-16 Serbia,84,0
+2003-03-29 Italy,6,0
+2003-03-29 Italy,23,0
+2003-06-07 Serbia,19,1
+2003-06-07 Serbia,45,1
+2003-06-07 Serbia,56,1
+2003-06-11 Italy,31,0
+2003-06-11 Italy,73,0
+2003-09-06 Azerbaijan,52,1
+2003-09-06 Azerbaijan,74,1
+2003-09-06 Azerbaijan,88,0
+2003-09-10 Wales,3,0
+2003-09-10 Wales,79,1
+2004-09-04 Andorra,42,1
+2004-09-04 Andorra,58,1
+2004-09-04 Andorra,64,1
+2004-09-08 Armenia,24,1
+2004-09-08 Armenia,67,1
+2004-10-09 Armenia,9,1
+2004-10-09 Armenia,28,1
+2004-10-09 Armenia,32,0
+2004-10-09 Armenia,87,1
+2004-10-13 Netherlands,13,1
+2004-10-13 Netherlands,39,0
+2004-10-13 Netherlands,41,0
+2004-10-13 Netherlands,63,0
+2005-03-26 Czech Republic,7,0
+2005-03-26 Czech Republic,34,0
+2005-03-26 Czech Republic,46,1
+2005-03-26 Czech Republic,58,0
+2005-03-26 Czech Republic,73,1
+2005-03-26 Czech Republic,79,1
+2005-03-26 Czech Republic,87,0
+2005-06-08 Netherlands,36,0
+2005-06-08 Netherlands,76,0
+2005-06-08 Netherlands,85,0
+2005-06-08 Netherlands,87,0
+2005-08-17 North Macedonia,8,1
+2005-08-17 North Macedonia,45,1
+2005-08-17 North Macedonia,87,1
+2005-09-07 North Macedonia,10,1
+2005-09-07 North Macedonia,12,1
+2005-09-07 North Macedonia,41,1
+2005-09-07 North Macedonia,48,0
+2005-09-07 North Macedonia,54,1
+2005-09-07 North Macedonia,61,1
+2005-10-08 Romania,41,0
+2005-10-12 Czech Republic,6,0
+2005-10-12 Czech Republic,51,0
+2005-10-12 Czech Republic,58,0
+2006-09-02 Poland,54,1
+2006-09-02 Poland,76,1
+2006-09-02 Poland,84,1
+2006-09-02 Poland,89,0
+2006-09-06 Portugal,22,1
+2006-09-06 Portugal,42,0
+2006-10-11 Kazakhstan,29,1
+2006-10-11 Kazakhstan,64,1
+2006-11-15 Armenia,10,1
+2007-03-28 Azerbaijan,83,0
+2007-06-02 Serbia,3,0
+2007-06-02 Serbia,86,0
+2007-06-06 Belgium,27,1
+2007-06-06 Belgium,71,1
+2007-08-22 Kazakhstan,13,1
+2007-08-22 Kazakhstan,23,0
+2007-08-22 Kazakhstan,61,1
+2007-11-17 Azerbaijan,63,0
+2007-11-17 Azerbaijan,79,1
+2007-11-17 Azerbaijan,86,1
+2008-09-10 Germany,33,1
+2008-09-10 Germany,38,0
+2008-09-10 Germany,43,1
+2008-09-10 Germany,45,0
+2008-09-10 Germany,53,1
+2008-09-10 Germany,83,0
+2008-10-11 Azerbaijan,61,1
+2008-10-15 Russia,23,0
+2008-10-15 Russia,65,0
+2008-10-15 Russia,88,0
+2009-03-28 Wales,42,1
+2009-03-28 Wales,90,1
+2009-06-06 Liechtenstein,13,0
+2009-06-06 Liechtenstein,33,1
+2009-06-06 Liechtenstein,71,1
+2009-06-10 Russia,26,0
+2009-06-10 Russia,53,0
+2009-06-10 Russia,71,0
+2009-09-05 Azerbaijan,49,0
+2009-09-05 Azerbaijan,74,1
+2009-09-05 Azerbaijan,85,1
+2009-09-09 Liechtenstein,74,1
+2009-09-09 Liechtenstein,75,0
+2009-10-10 Wales,5,1
+2009-10-10 Wales,17,0
+2009-10-10 Wales,77,1
+2009-10-14 Germany,11,1
+2009-10-14 Germany,90,0
+2010-09-03 Moldova,69,0
+2010-09-03 Moldova,74,0
+2010-09-07 Netherlands,7,0
+2010-09-07 Netherlands,16,0
+2010-09-07 Netherlands,18,1
+2010-10-12 Hungary,50,0
+2010-10-12 Hungary,86,1
+2010-10-12 Hungary,90,0
+2010-11-17 San Marino,39,1
+2010-11-17 San Marino,49,1
+2010-11-17 San Marino,51,1
+2010-11-17 San Marino,59,1
+2010-11-17 San Marino,67,1
+2010-11-17 San Marino,71,1
+2010-11-17 San Marino,73,1
+2010-11-17 San Marino,78,1
+2011-06-03 San Marino,41,1
+2011-06-07 Sweden,12,0
+2011-06-07 Sweden,31,0
+2011-06-07 Sweden,35,0
+2011-06-07 Sweden,53,0
+2011-06-07 Sweden,84,0
+2011-09-02 Moldova,11,1
+2011-09-02 Moldova,43,1
+2011-09-02 Moldova,52,1
+2011-09-02 Moldova,71,1
+2011-09-02 Moldova,85,0
+2011-09-06 Netherlands,29,0
+2011-09-06 Netherlands,90,0
+2011-10-07 Sweden,8,0
+2011-10-07 Sweden,52,0
+2011-10-07 Sweden,73,1
+2012-06-01 Estonia,10,1
+2012-06-01 Estonia,22,1
+2012-06-01 Estonia,33,0
+2012-06-03 Latvia,52,1
+2012-06-03 Latvia,54,0
+2012-09-07 France,20,0
+2012-10-12 Georgia,56,0
+2012-10-12 Georgia,62,1
+2013-03-22 Spain,49,0
+2013-03-22 Spain,79,1
+2013-06-07 Belarus,57,1
+2013-06-11 Belarus,24,1
+2013-06-11 Belarus,85,0
+2013-09-06 Spain,19,0
+2013-09-06 Spain,86,0
+2013-09-10 Georgia,74,1
+2013-10-15 France,8,0
+2013-10-15 France,75,0
+2013-10-15 France,87,0
+2014-05-29 Lithuania,42,0
+2014-05-31 Estonia,49,1
+2014-05-31 Estonia,88,1
+2014-09-07 Faroe Islands,41,0
+2014-09-07 Faroe Islands,53,1
+2014-09-07 Faroe Islands,78,1
+2014-09-07 Faroe Islands,82,1
+2014-10-11 Greece,24,0
+2014-10-11 Greece,55,1
+2014-10-14 Romania,54,0
+2014-10-14 Romania,83,0
+2014-11-14 Hungary,84,0
+2015-03-29 Northern Ireland,33,0
+2015-03-29 Northern Ireland,38,0
+2015-03-29 Northern Ireland,90,1
+2015-06-13 Hungary,82,0
+2015-09-04 Greece,75,1
+2015-09-07 Faroe Islands,23,1
+2015-10-08 Romania,67,1
+2015-10-08 Romania,90,0
+2015-10-11 Northern Ireland,31,0
+2015-10-11 Northern Ireland,87,1
+2016-09-05 Kosovo,18,1
+2016-09-05 Kosovo,60,0
+2016-10-09 Croatia,18,0
+2016-11-12 Ukraine,25,0
+2017-03-24 Turkey,9,0
+2017-03-24 Turkey,13,0
+2017-06-11 Ukraine,51,0
+2017-06-11 Ukraine,72,1
+2017-06-11 Ukraine,75,0
+2017-09-02 Iceland,8,1
+2017-09-05 Kosovo,83,1
+2017-10-06 Croatia,57,0
+2017-10-06 Croatia,90,1
+2017-10-09 Turkey,57,0
+2017-10-09 Turkey,76,1
+2017-10-09 Turkey,83,0
+2017-10-09 Turkey,88,1
+2018-09-08 Hungary,7,1
+2018-09-11 Estonia,12,1
+2018-10-12 Estonia,90,1
+2018-10-15 Greece,46,1
+2018-10-15 Greece,89,1
+2018-11-15 Greece,25,0
+2018-11-18 Hungary,29,0
+2018-11-18 Hungary,37,0
+2019-03-23 Italy,7,0
+2019-03-23 Italy,74,0
+2019-03-26 Armenia,14,1
+2019-03-26 Armenia,78,1
+2019-06-08 Bosnia and Herzegovina,56,1
+2019-06-08 Bosnia and Herzegovina,68,1
+2019-06-11 Liechtenstein,37,1
+2019-06-11 Liechtenstein,57,1
+2019-09-05 Greece,52,1
+2019-09-08 Italy,59,0
+2019-09-08 Italy,72,1
+2019-09-08 Italy,79,0
+2019-10-12 Bosnia and Herzegovina,29,0
+2019-10-12 Bosnia and Herzegovina,37,0
+2019-10-12 Bosnia and Herzegovina,58,0
+2019-10-12 Bosnia and Herzegovina,73,0
+2019-10-12 Bosnia and Herzegovina,79,1
+2019-10-15 Armenia,31,1
+2019-10-15 Armenia,61,1
+2019-10-15 Armenia,88,1
+2019-11-15 Liechtenstein,21,1
+2019-11-15 Liechtenstein,64,1
+2019-11-15 Liechtenstein,75,1
+2019-11-18 Greece,27,1
+2019-11-18 Greece,47,0
+2019-11-18 Greece,70,0
+2020-09-03 Wales,80,0
+2020-09-06 Republic of Ireland,64,1
+2020-10-11 Bulgaria,52,1
+2020-10-11 Bulgaria,67,1
+2020-10-14 Republic of Ireland,66,1
+2020-11-15 Bulgaria,7,1
+2020-11-15 Bulgaria,45,1
+2020-11-15 Bulgaria,68,0
+2020-11-18 Wales,29,0
+2020-11-18 Wales,46,0
+2020-11-18 Wales,63,1
+2020-11-18 Wales,84,0
+2021-03-24 Bosnia and Herzegovina,55,0
+2021-03-24 Bosnia and Herzegovina,58,1
+2021-03-24 Bosnia and Herzegovina,77,1
+2021-03-24 Bosnia and Herzegovina,84,0
+2021-03-28 Ukraine,80,0
+2021-03-28 Ukraine,89,1
+2021-06-12 Denmark,60,1
+2021-06-16 Russia,45,0
+2021-06-21 Belgium,74,0
+2021-06-21 Belgium,81,0
+2021-09-04 Kazakhstan,60,1
+2021-09-07 France,25,0
+2021-09-07 France,53,0
+2021-10-09 Ukraine,4,0
+2021-10-09 Ukraine,29,1
+2021-10-09 Ukraine,34,0
+2021-10-12 Kazakhstan,45,1
+2021-10-12 Kazakhstan,48,1
+2021-11-13 Bosnia and Herzegovina,29,1
+2021-11-13 Bosnia and Herzegovina,51,1
+2021-11-13 Bosnia and Herzegovina,69,0
+2021-11-13 Bosnia and Herzegovina,73,1
+2021-11-16 France,66,0
+2021-11-16 France,76,0
+2022-06-04 Bosnia and Herzegovina,45,1
+2022-06-04 Bosnia and Herzegovina,90,0
+2022-06-07 Montenegro,31,1
+2022-06-07 Montenegro,38,1
+2022-06-11 Romania,30,0
+2022-06-14 Bosnia and Herzegovina,5,0
+2022-06-14 Bosnia and Herzegovina,10,1
+2022-06-14 Bosnia and Herzegovina,18,1
+2022-06-14 Bosnia and Herzegovina,29,0
+2022-06-14 Bosnia and Herzegovina,58,0
+2022-09-23 Romania,12,1
+2022-09-23 Romania,52,0
+2022-09-26 Montenegro,47,1
+2022-09-26 Montenegro,53,1
+2023-03-23 Denmark,21,0
+2023-03-23 Denmark,53,1
+2023-03-23 Denmark,82,0
+2023-03-23 Denmark,90,0
+2023-03-26 Northern Ireland,28,1
+2023-06-16 Slovenia,13,1
+2023-06-16 Slovenia,64,1
+2023-06-19 San Marino,16,1
+2023-06-19 San Marino,39,1
+2023-06-19 San Marino,65,1
+2023-06-19 San Marino,72,1
+2023-06-19 San Marino,74,1
+2023-06-19 San Marino,76,1
+2023-09-07 Kazakhstan,78,1
+2023-09-10 Denmark,86,0
+2023-10-14 Slovenia,16,0
+2023-10-14 Slovenia,28,0
+2023-10-14 Slovenia,90,0
+2023-10-17 Kazakhstan,28,1
+2023-10-17 Kazakhstan,77,0
+2023-10-17 Kazakhstan,89,0
+2023-11-17 Northern Ireland,42,1
+2023-11-17 Northern Ireland,48,1
+2023-11-17 Northern Ireland,74,1
+2023-11-17 Northern Ireland,88,1
+2023-11-20 San Marino,50,1
+2023-11-20 San Marino,58,1
+2023-11-20 San Marino,90,0
+2024-03-21 Wales,3,0
+2024-03-21 Wales,38,0
+2024-03-21 Wales,45,1
+2024-03-21 Wales,47,0
+2024-03-21 Wales,86,0
+2024-09-07 Greece,23,0
+2024-09-07 Greece,37,0
+2024-09-07 Greece,76,0
+2024-09-10 England,57,0
+2024-09-10 England,76,0
+2024-10-10 Republic of Ireland,17,1
+2024-10-10 Republic of Ireland,57,0
+2024-10-10 Republic of Ireland,88,0
+2024-10-13 England,18,0
+2024-10-13 England,74,0
+2024-10-13 England,84,0
+2024-10-13 England,87,1
+2024-11-14 Republic of Ireland,45,0
+2024-11-17 Greece,52,0
+2024-11-17 Greece,56,0
+2025-03-21 Malta,38,1
+2025-03-24 Lithuania,4,1
+2025-03-24 Lithuania,17,1
+2025-03-24 Lithuania,39,0
+2025-03-24 Lithuania,69,0
+2025-06-07 Netherlands,6,0
+2025-06-07 Netherlands,23,0
+2025-06-10 Poland,31,1
+2025-06-10 Poland,64,1
+2025-06-10 Poland,69,0
+2025-09-07 Poland,27,0
+2025-09-07 Poland,45,0
+2025-09-07 Poland,54,0
+2025-09-07 Poland,88,1
+2025-10-09 Lithuania,25,0
+2025-10-09 Lithuania,48,1
+2025-10-09 Lithuania,55,1
+2025-10-12 Netherlands,8,0
+2025-10-12 Netherlands,17,0
+2025-10-12 Netherlands,38,0
+2025-10-12 Netherlands,84,0
+2025-11-14 Malta,82,0

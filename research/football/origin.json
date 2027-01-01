@@ -1,0 +1,23 @@
+{
+  "source": "openfootball/europe",
+  "license": "Public domain",
+  "license_url": "https://github.com/openfootball/europe#license",
+  "modified": "Line endings & final whitespace only",
+  "files": [
+    {
+      "file": "2023_fi1.txt",
+      "url": "https://github.com/openfootball/europe/blob/ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab/finland/2023_fi1.txt",
+      "blob": "38685b8dbf2ef118edeab4349d1d8394e510be62"
+    },
+    {
+      "file": "2024_fi1.txt",
+      "url": "https://github.com/openfootball/europe/blob/ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab/finland/2024_fi1.txt",
+      "blob": "a5303f94a2a41c220bc88a9e1a0bac0e0539c7b9"
+    },
+    {
+      "file": "2025_fi1.txt",
+      "url": "https://github.com/openfootball/europe/blob/ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab/finland/2025_fi1.txt",
+      "blob": "b07405f464f159b20f785190862f6fb70fcee506"
+    }
+  ]
+}

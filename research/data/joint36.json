@@ -1,0 +1,8 @@
+{
+  "rows": 20103,
+  "same_set": 12112,
+  "excluded": 7991,
+  "source": "https://www.cdc.gov/yrbs/files/2023/XXH2023_YRBS_Data.dat",
+  "sha256": "0a83cba11dc8a0cdf0043aacf0b80478f86cf93a91a8ecb81a276518e486241a",
+  "aggregation": "Unweighted complete responses in grades 9 to 12, 8 cells per grade. No population estimates."
+}

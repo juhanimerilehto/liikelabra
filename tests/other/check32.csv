@@ -1,0 +1,1057 @@
+day,route,morning,evening
+2021-07-01,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,10
+2021-07-01,Gyldenintie → Puistokaari,6,4
+2021-07-01,Haukilahdenkatu → Kalasatama (M),8,16
+2021-07-01,Itäkeskus (M) → Itäkeskus Metrovarikko,2,12
+2021-07-01,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-07-01,Itälahdenkatu → Gyldenintie,8,10
+2021-07-01,Itämerentori → Tyynenmerenkatu,10,14
+2021-07-01,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",26,54
+2021-07-01,Kaisaniemenpuisto → Ympyrätalo,2,0
+2021-07-01,Laivalahden puistotie → Petter Wetterin tie,0,8
+2021-07-01,Länsisatamankuja → Itämerentori,6,6
+2021-07-01,Marian sairaala → Töölönlahdenkatu,10,10
+2021-07-01,Marjaniementie → Itäkeskus (M),8,16
+2021-07-01,Matinkartanontie → Suomenlahdentie,8,6
+2021-07-01,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-01,Pasilan asema → Töölöntulli,10,2
+2021-07-01,Tontunmäentie → Urheilupuisto (M),4,4
+2021-07-01,Töölönkatu → Eläinmuseo,0,0
+2021-07-01,Töölönlahdenkatu → Baana,6,12
+2021-07-01,Töölönlahdenkatu → Itämerentori,6,8
+2021-07-01,Töölönlahdenkatu → Salmisaarenranta,10,6
+2021-07-01,Urheilupuisto (M) → Orionintie,20,18
+2021-07-01,Vallikatu → Leppävaarankäytävä,4,0
+2021-07-01,Ympyrätalo → Kaisaniemenpuisto,8,4
+2021-07-02,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,6
+2021-07-02,Gyldenintie → Puistokaari,4,10
+2021-07-02,Haukilahdenkatu → Kalasatama (M),4,10
+2021-07-02,Itäkeskus (M) → Itäkeskus Metrovarikko,6,2
+2021-07-02,Itäkeskus Metrovarikko → Itäkeskus (M),0,8
+2021-07-02,Itälahdenkatu → Gyldenintie,10,8
+2021-07-02,Itämerentori → Tyynenmerenkatu,16,22
+2021-07-02,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,40
+2021-07-02,Kaisaniemenpuisto → Ympyrätalo,0,6
+2021-07-02,Laivalahden puistotie → Petter Wetterin tie,0,6
+2021-07-02,Länsisatamankuja → Itämerentori,4,4
+2021-07-02,Marian sairaala → Töölönlahdenkatu,0,12
+2021-07-02,Marjaniementie → Itäkeskus (M),4,10
+2021-07-02,Matinkartanontie → Suomenlahdentie,10,0
+2021-07-02,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-07-02,Pasilan asema → Töölöntulli,8,0
+2021-07-02,Tontunmäentie → Urheilupuisto (M),4,6
+2021-07-02,Töölönkatu → Eläinmuseo,4,4
+2021-07-02,Töölönlahdenkatu → Baana,4,4
+2021-07-02,Töölönlahdenkatu → Itämerentori,10,8
+2021-07-02,Töölönlahdenkatu → Salmisaarenranta,6,4
+2021-07-02,Urheilupuisto (M) → Orionintie,16,16
+2021-07-02,Vallikatu → Leppävaarankäytävä,6,0
+2021-07-02,Ympyrätalo → Kaisaniemenpuisto,4,0
+2021-07-05,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,2
+2021-07-05,Gyldenintie → Puistokaari,0,12
+2021-07-05,Haukilahdenkatu → Kalasatama (M),8,12
+2021-07-05,Itäkeskus (M) → Itäkeskus Metrovarikko,2,4
+2021-07-05,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-07-05,Itälahdenkatu → Gyldenintie,2,4
+2021-07-05,Itämerentori → Tyynenmerenkatu,14,18
+2021-07-05,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",28,48
+2021-07-05,Kaisaniemenpuisto → Ympyrätalo,4,8
+2021-07-05,Laivalahden puistotie → Petter Wetterin tie,2,6
+2021-07-05,Länsisatamankuja → Itämerentori,8,12
+2021-07-05,Marian sairaala → Töölönlahdenkatu,4,8
+2021-07-05,Marjaniementie → Itäkeskus (M),2,2
+2021-07-05,Matinkartanontie → Suomenlahdentie,16,8
+2021-07-05,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",8,0
+2021-07-05,Pasilan asema → Töölöntulli,4,2
+2021-07-05,Tontunmäentie → Urheilupuisto (M),4,4
+2021-07-05,Töölönkatu → Eläinmuseo,0,6
+2021-07-05,Töölönlahdenkatu → Baana,4,2
+2021-07-05,Töölönlahdenkatu → Itämerentori,4,2
+2021-07-05,Töölönlahdenkatu → Salmisaarenranta,12,12
+2021-07-05,Urheilupuisto (M) → Orionintie,20,14
+2021-07-05,Vallikatu → Leppävaarankäytävä,0,4
+2021-07-05,Ympyrätalo → Kaisaniemenpuisto,4,8
+2021-07-06,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,6
+2021-07-06,Gyldenintie → Puistokaari,0,4
+2021-07-06,Haukilahdenkatu → Kalasatama (M),2,10
+2021-07-06,Itäkeskus (M) → Itäkeskus Metrovarikko,4,6
+2021-07-06,Itäkeskus Metrovarikko → Itäkeskus (M),2,0
+2021-07-06,Itälahdenkatu → Gyldenintie,2,14
+2021-07-06,Itämerentori → Tyynenmerenkatu,16,22
+2021-07-06,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",38,40
+2021-07-06,Kaisaniemenpuisto → Ympyrätalo,4,10
+2021-07-06,Laivalahden puistotie → Petter Wetterin tie,4,10
+2021-07-06,Länsisatamankuja → Itämerentori,6,12
+2021-07-06,Marian sairaala → Töölönlahdenkatu,4,6
+2021-07-06,Marjaniementie → Itäkeskus (M),2,4
+2021-07-06,Matinkartanontie → Suomenlahdentie,8,6
+2021-07-06,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,2
+2021-07-06,Pasilan asema → Töölöntulli,4,8
+2021-07-06,Tontunmäentie → Urheilupuisto (M),6,0
+2021-07-06,Töölönkatu → Eläinmuseo,0,2
+2021-07-06,Töölönlahdenkatu → Baana,2,8
+2021-07-06,Töölönlahdenkatu → Itämerentori,0,4
+2021-07-06,Töölönlahdenkatu → Salmisaarenranta,6,8
+2021-07-06,Urheilupuisto (M) → Orionintie,20,22
+2021-07-06,Vallikatu → Leppävaarankäytävä,0,6
+2021-07-06,Ympyrätalo → Kaisaniemenpuisto,6,14
+2021-07-07,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,2
+2021-07-07,Gyldenintie → Puistokaari,0,0
+2021-07-07,Haukilahdenkatu → Kalasatama (M),4,14
+2021-07-07,Itäkeskus (M) → Itäkeskus Metrovarikko,2,4
+2021-07-07,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-07-07,Itälahdenkatu → Gyldenintie,8,2
+2021-07-07,Itämerentori → Tyynenmerenkatu,10,18
+2021-07-07,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",8,22
+2021-07-07,Kaisaniemenpuisto → Ympyrätalo,2,8
+2021-07-07,Laivalahden puistotie → Petter Wetterin tie,2,10
+2021-07-07,Länsisatamankuja → Itämerentori,4,4
+2021-07-07,Marian sairaala → Töölönlahdenkatu,4,12
+2021-07-07,Marjaniementie → Itäkeskus (M),4,6
+2021-07-07,Matinkartanontie → Suomenlahdentie,12,6
+2021-07-07,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-07,Pasilan asema → Töölöntulli,4,6
+2021-07-07,Tontunmäentie → Urheilupuisto (M),6,4
+2021-07-07,Töölönkatu → Eläinmuseo,0,0
+2021-07-07,Töölönlahdenkatu → Baana,2,6
+2021-07-07,Töölönlahdenkatu → Itämerentori,4,6
+2021-07-07,Töölönlahdenkatu → Salmisaarenranta,8,10
+2021-07-07,Urheilupuisto (M) → Orionintie,20,14
+2021-07-07,Vallikatu → Leppävaarankäytävä,4,0
+2021-07-07,Ympyrätalo → Kaisaniemenpuisto,6,10
+2021-07-08,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,12
+2021-07-08,Gyldenintie → Puistokaari,0,0
+2021-07-08,Haukilahdenkatu → Kalasatama (M),8,16
+2021-07-08,Itäkeskus (M) → Itäkeskus Metrovarikko,8,4
+2021-07-08,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-07-08,Itälahdenkatu → Gyldenintie,10,6
+2021-07-08,Itämerentori → Tyynenmerenkatu,12,12
+2021-07-08,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",16,62
+2021-07-08,Kaisaniemenpuisto → Ympyrätalo,2,10
+2021-07-08,Laivalahden puistotie → Petter Wetterin tie,2,14
+2021-07-08,Länsisatamankuja → Itämerentori,2,4
+2021-07-08,Marian sairaala → Töölönlahdenkatu,4,12
+2021-07-08,Marjaniementie → Itäkeskus (M),2,2
+2021-07-08,Matinkartanontie → Suomenlahdentie,12,6
+2021-07-08,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,4
+2021-07-08,Pasilan asema → Töölöntulli,2,2
+2021-07-08,Tontunmäentie → Urheilupuisto (M),4,4
+2021-07-08,Töölönkatu → Eläinmuseo,0,2
+2021-07-08,Töölönlahdenkatu → Baana,4,10
+2021-07-08,Töölönlahdenkatu → Itämerentori,6,4
+2021-07-08,Töölönlahdenkatu → Salmisaarenranta,6,10
+2021-07-08,Urheilupuisto (M) → Orionintie,18,16
+2021-07-08,Vallikatu → Leppävaarankäytävä,0,4
+2021-07-08,Ympyrätalo → Kaisaniemenpuisto,8,2
+2021-07-09,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",18,6
+2021-07-09,Gyldenintie → Puistokaari,0,4
+2021-07-09,Haukilahdenkatu → Kalasatama (M),10,22
+2021-07-09,Itäkeskus (M) → Itäkeskus Metrovarikko,4,0
+2021-07-09,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-07-09,Itälahdenkatu → Gyldenintie,4,8
+2021-07-09,Itämerentori → Tyynenmerenkatu,8,16
+2021-07-09,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",18,58
+2021-07-09,Kaisaniemenpuisto → Ympyrätalo,2,6
+2021-07-09,Laivalahden puistotie → Petter Wetterin tie,4,4
+2021-07-09,Länsisatamankuja → Itämerentori,6,14
+2021-07-09,Marian sairaala → Töölönlahdenkatu,2,4
+2021-07-09,Marjaniementie → Itäkeskus (M),2,0
+2021-07-09,Matinkartanontie → Suomenlahdentie,14,6
+2021-07-09,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-09,Pasilan asema → Töölöntulli,6,0
+2021-07-09,Tontunmäentie → Urheilupuisto (M),4,2
+2021-07-09,Töölönkatu → Eläinmuseo,0,2
+2021-07-09,Töölönlahdenkatu → Baana,2,4
+2021-07-09,Töölönlahdenkatu → Itämerentori,4,2
+2021-07-09,Töölönlahdenkatu → Salmisaarenranta,8,8
+2021-07-09,Urheilupuisto (M) → Orionintie,12,10
+2021-07-09,Vallikatu → Leppävaarankäytävä,2,0
+2021-07-09,Ympyrätalo → Kaisaniemenpuisto,0,10
+2021-07-12,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,10
+2021-07-12,Gyldenintie → Puistokaari,0,0
+2021-07-12,Haukilahdenkatu → Kalasatama (M),14,20
+2021-07-12,Itäkeskus (M) → Itäkeskus Metrovarikko,4,2
+2021-07-12,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-07-12,Itälahdenkatu → Gyldenintie,6,4
+2021-07-12,Itämerentori → Tyynenmerenkatu,8,14
+2021-07-12,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",34,30
+2021-07-12,Kaisaniemenpuisto → Ympyrätalo,0,2
+2021-07-12,Laivalahden puistotie → Petter Wetterin tie,0,10
+2021-07-12,Länsisatamankuja → Itämerentori,6,12
+2021-07-12,Marian sairaala → Töölönlahdenkatu,2,6
+2021-07-12,Marjaniementie → Itäkeskus (M),0,6
+2021-07-12,Matinkartanontie → Suomenlahdentie,6,8
+2021-07-12,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-07-12,Pasilan asema → Töölöntulli,6,0
+2021-07-12,Tontunmäentie → Urheilupuisto (M),4,0
+2021-07-12,Töölönkatu → Eläinmuseo,0,4
+2021-07-12,Töölönlahdenkatu → Baana,2,6
+2021-07-12,Töölönlahdenkatu → Itämerentori,0,4
+2021-07-12,Töölönlahdenkatu → Salmisaarenranta,2,4
+2021-07-12,Urheilupuisto (M) → Orionintie,20,10
+2021-07-12,Vallikatu → Leppävaarankäytävä,4,2
+2021-07-12,Ympyrätalo → Kaisaniemenpuisto,4,4
+2021-07-13,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,8
+2021-07-13,Gyldenintie → Puistokaari,0,4
+2021-07-13,Haukilahdenkatu → Kalasatama (M),2,20
+2021-07-13,Itäkeskus (M) → Itäkeskus Metrovarikko,0,4
+2021-07-13,Itäkeskus Metrovarikko → Itäkeskus (M),0,8
+2021-07-13,Itälahdenkatu → Gyldenintie,6,4
+2021-07-13,Itämerentori → Tyynenmerenkatu,6,16
+2021-07-13,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",32,64
+2021-07-13,Kaisaniemenpuisto → Ympyrätalo,0,8
+2021-07-13,Laivalahden puistotie → Petter Wetterin tie,0,6
+2021-07-13,Länsisatamankuja → Itämerentori,6,6
+2021-07-13,Marian sairaala → Töölönlahdenkatu,4,6
+2021-07-13,Marjaniementie → Itäkeskus (M),4,8
+2021-07-13,Matinkartanontie → Suomenlahdentie,6,14
+2021-07-13,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-13,Pasilan asema → Töölöntulli,6,2
+2021-07-13,Tontunmäentie → Urheilupuisto (M),4,4
+2021-07-13,Töölönkatu → Eläinmuseo,0,4
+2021-07-13,Töölönlahdenkatu → Baana,0,4
+2021-07-13,Töölönlahdenkatu → Itämerentori,2,2
+2021-07-13,Töölönlahdenkatu → Salmisaarenranta,10,6
+2021-07-13,Urheilupuisto (M) → Orionintie,22,24
+2021-07-13,Vallikatu → Leppävaarankäytävä,0,2
+2021-07-13,Ympyrätalo → Kaisaniemenpuisto,8,6
+2021-07-14,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,10
+2021-07-14,Gyldenintie → Puistokaari,2,6
+2021-07-14,Haukilahdenkatu → Kalasatama (M),10,8
+2021-07-14,Itäkeskus (M) → Itäkeskus Metrovarikko,0,6
+2021-07-14,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-07-14,Itälahdenkatu → Gyldenintie,2,0
+2021-07-14,Itämerentori → Tyynenmerenkatu,8,24
+2021-07-14,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",14,40
+2021-07-14,Kaisaniemenpuisto → Ympyrätalo,0,8
+2021-07-14,Laivalahden puistotie → Petter Wetterin tie,2,4
+2021-07-14,Länsisatamankuja → Itämerentori,6,14
+2021-07-14,Marian sairaala → Töölönlahdenkatu,4,14
+2021-07-14,Marjaniementie → Itäkeskus (M),4,2
+2021-07-14,Matinkartanontie → Suomenlahdentie,12,2
+2021-07-14,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,2
+2021-07-14,Pasilan asema → Töölöntulli,4,0
+2021-07-14,Tontunmäentie → Urheilupuisto (M),4,4
+2021-07-14,Töölönkatu → Eläinmuseo,2,4
+2021-07-14,Töölönlahdenkatu → Baana,2,6
+2021-07-14,Töölönlahdenkatu → Itämerentori,4,4
+2021-07-14,Töölönlahdenkatu → Salmisaarenranta,4,2
+2021-07-14,Urheilupuisto (M) → Orionintie,26,16
+2021-07-14,Vallikatu → Leppävaarankäytävä,4,2
+2021-07-14,Ympyrätalo → Kaisaniemenpuisto,6,0
+2021-07-15,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,10
+2021-07-15,Gyldenintie → Puistokaari,2,18
+2021-07-15,Haukilahdenkatu → Kalasatama (M),10,12
+2021-07-15,Itäkeskus (M) → Itäkeskus Metrovarikko,0,2
+2021-07-15,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-07-15,Itälahdenkatu → Gyldenintie,4,12
+2021-07-15,Itämerentori → Tyynenmerenkatu,14,16
+2021-07-15,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",32,62
+2021-07-15,Kaisaniemenpuisto → Ympyrätalo,2,10
+2021-07-15,Laivalahden puistotie → Petter Wetterin tie,6,2
+2021-07-15,Länsisatamankuja → Itämerentori,8,4
+2021-07-15,Marian sairaala → Töölönlahdenkatu,2,10
+2021-07-15,Marjaniementie → Itäkeskus (M),2,16
+2021-07-15,Matinkartanontie → Suomenlahdentie,10,12
+2021-07-15,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-07-15,Pasilan asema → Töölöntulli,2,0
+2021-07-15,Tontunmäentie → Urheilupuisto (M),6,6
+2021-07-15,Töölönkatu → Eläinmuseo,0,2
+2021-07-15,Töölönlahdenkatu → Baana,6,8
+2021-07-15,Töölönlahdenkatu → Itämerentori,0,6
+2021-07-15,Töölönlahdenkatu → Salmisaarenranta,6,6
+2021-07-15,Urheilupuisto (M) → Orionintie,24,16
+2021-07-15,Vallikatu → Leppävaarankäytävä,4,0
+2021-07-15,Ympyrätalo → Kaisaniemenpuisto,4,2
+2021-07-16,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,12
+2021-07-16,Gyldenintie → Puistokaari,0,2
+2021-07-16,Haukilahdenkatu → Kalasatama (M),8,14
+2021-07-16,Itäkeskus (M) → Itäkeskus Metrovarikko,6,2
+2021-07-16,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-07-16,Itälahdenkatu → Gyldenintie,6,10
+2021-07-16,Itämerentori → Tyynenmerenkatu,6,22
+2021-07-16,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",26,28
+2021-07-16,Kaisaniemenpuisto → Ympyrätalo,2,8
+2021-07-16,Laivalahden puistotie → Petter Wetterin tie,0,2
+2021-07-16,Länsisatamankuja → Itämerentori,2,2
+2021-07-16,Marian sairaala → Töölönlahdenkatu,2,4
+2021-07-16,Marjaniementie → Itäkeskus (M),2,6
+2021-07-16,Matinkartanontie → Suomenlahdentie,10,8
+2021-07-16,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,2
+2021-07-16,Pasilan asema → Töölöntulli,4,0
+2021-07-16,Tontunmäentie → Urheilupuisto (M),4,6
+2021-07-16,Töölönkatu → Eläinmuseo,2,6
+2021-07-16,Töölönlahdenkatu → Baana,4,0
+2021-07-16,Töölönlahdenkatu → Itämerentori,2,8
+2021-07-16,Töölönlahdenkatu → Salmisaarenranta,4,2
+2021-07-16,Urheilupuisto (M) → Orionintie,22,24
+2021-07-16,Vallikatu → Leppävaarankäytävä,4,4
+2021-07-16,Ympyrätalo → Kaisaniemenpuisto,2,2
+2021-07-19,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,2
+2021-07-19,Gyldenintie → Puistokaari,0,2
+2021-07-19,Haukilahdenkatu → Kalasatama (M),6,12
+2021-07-19,Itäkeskus (M) → Itäkeskus Metrovarikko,2,4
+2021-07-19,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-07-19,Itälahdenkatu → Gyldenintie,4,6
+2021-07-19,Itämerentori → Tyynenmerenkatu,6,14
+2021-07-19,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,36
+2021-07-19,Kaisaniemenpuisto → Ympyrätalo,2,6
+2021-07-19,Laivalahden puistotie → Petter Wetterin tie,0,2
+2021-07-19,Länsisatamankuja → Itämerentori,10,10
+2021-07-19,Marian sairaala → Töölönlahdenkatu,8,16
+2021-07-19,Marjaniementie → Itäkeskus (M),2,6
+2021-07-19,Matinkartanontie → Suomenlahdentie,6,2
+2021-07-19,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,4
+2021-07-19,Pasilan asema → Töölöntulli,2,2
+2021-07-19,Tontunmäentie → Urheilupuisto (M),6,6
+2021-07-19,Töölönkatu → Eläinmuseo,0,4
+2021-07-19,Töölönlahdenkatu → Baana,4,4
+2021-07-19,Töölönlahdenkatu → Itämerentori,8,8
+2021-07-19,Töölönlahdenkatu → Salmisaarenranta,4,4
+2021-07-19,Urheilupuisto (M) → Orionintie,16,14
+2021-07-19,Vallikatu → Leppävaarankäytävä,2,4
+2021-07-19,Ympyrätalo → Kaisaniemenpuisto,4,2
+2021-07-20,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,4
+2021-07-20,Gyldenintie → Puistokaari,2,2
+2021-07-20,Haukilahdenkatu → Kalasatama (M),8,8
+2021-07-20,Itäkeskus (M) → Itäkeskus Metrovarikko,2,0
+2021-07-20,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-07-20,Itälahdenkatu → Gyldenintie,4,12
+2021-07-20,Itämerentori → Tyynenmerenkatu,6,10
+2021-07-20,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",34,32
+2021-07-20,Kaisaniemenpuisto → Ympyrätalo,2,8
+2021-07-20,Laivalahden puistotie → Petter Wetterin tie,2,2
+2021-07-20,Länsisatamankuja → Itämerentori,4,6
+2021-07-20,Marian sairaala → Töölönlahdenkatu,2,2
+2021-07-20,Marjaniementie → Itäkeskus (M),2,0
+2021-07-20,Matinkartanontie → Suomenlahdentie,10,6
+2021-07-20,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-20,Pasilan asema → Töölöntulli,6,0
+2021-07-20,Tontunmäentie → Urheilupuisto (M),2,2
+2021-07-20,Töölönkatu → Eläinmuseo,2,0
+2021-07-20,Töölönlahdenkatu → Baana,4,4
+2021-07-20,Töölönlahdenkatu → Itämerentori,6,2
+2021-07-20,Töölönlahdenkatu → Salmisaarenranta,2,0
+2021-07-20,Urheilupuisto (M) → Orionintie,18,14
+2021-07-20,Vallikatu → Leppävaarankäytävä,4,0
+2021-07-20,Ympyrätalo → Kaisaniemenpuisto,4,8
+2021-07-21,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,8
+2021-07-21,Gyldenintie → Puistokaari,0,2
+2021-07-21,Haukilahdenkatu → Kalasatama (M),14,16
+2021-07-21,Itäkeskus (M) → Itäkeskus Metrovarikko,2,2
+2021-07-21,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-07-21,Itälahdenkatu → Gyldenintie,4,2
+2021-07-21,Itämerentori → Tyynenmerenkatu,8,8
+2021-07-21,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",20,54
+2021-07-21,Kaisaniemenpuisto → Ympyrätalo,4,10
+2021-07-21,Laivalahden puistotie → Petter Wetterin tie,6,4
+2021-07-21,Länsisatamankuja → Itämerentori,6,2
+2021-07-21,Marian sairaala → Töölönlahdenkatu,2,8
+2021-07-21,Marjaniementie → Itäkeskus (M),2,10
+2021-07-21,Matinkartanontie → Suomenlahdentie,12,8
+2021-07-21,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,4
+2021-07-21,Pasilan asema → Töölöntulli,4,0
+2021-07-21,Tontunmäentie → Urheilupuisto (M),0,2
+2021-07-21,Töölönkatu → Eläinmuseo,0,4
+2021-07-21,Töölönlahdenkatu → Baana,2,4
+2021-07-21,Töölönlahdenkatu → Itämerentori,4,4
+2021-07-21,Töölönlahdenkatu → Salmisaarenranta,10,6
+2021-07-21,Urheilupuisto (M) → Orionintie,20,16
+2021-07-21,Vallikatu → Leppävaarankäytävä,4,4
+2021-07-21,Ympyrätalo → Kaisaniemenpuisto,4,10
+2021-07-22,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,6
+2021-07-22,Gyldenintie → Puistokaari,0,0
+2021-07-22,Haukilahdenkatu → Kalasatama (M),6,16
+2021-07-22,Itäkeskus (M) → Itäkeskus Metrovarikko,2,0
+2021-07-22,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-07-22,Itälahdenkatu → Gyldenintie,6,8
+2021-07-22,Itämerentori → Tyynenmerenkatu,6,14
+2021-07-22,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",36,40
+2021-07-22,Kaisaniemenpuisto → Ympyrätalo,0,8
+2021-07-22,Laivalahden puistotie → Petter Wetterin tie,2,6
+2021-07-22,Länsisatamankuja → Itämerentori,6,0
+2021-07-22,Marian sairaala → Töölönlahdenkatu,6,14
+2021-07-22,Marjaniementie → Itäkeskus (M),2,4
+2021-07-22,Matinkartanontie → Suomenlahdentie,8,4
+2021-07-22,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,0
+2021-07-22,Pasilan asema → Töölöntulli,0,2
+2021-07-22,Tontunmäentie → Urheilupuisto (M),0,2
+2021-07-22,Töölönkatu → Eläinmuseo,0,2
+2021-07-22,Töölönlahdenkatu → Baana,6,2
+2021-07-22,Töölönlahdenkatu → Itämerentori,2,10
+2021-07-22,Töölönlahdenkatu → Salmisaarenranta,4,2
+2021-07-22,Urheilupuisto (M) → Orionintie,20,16
+2021-07-22,Vallikatu → Leppävaarankäytävä,2,6
+2021-07-22,Ympyrätalo → Kaisaniemenpuisto,4,6
+2021-07-23,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,6
+2021-07-23,Gyldenintie → Puistokaari,0,0
+2021-07-23,Haukilahdenkatu → Kalasatama (M),4,16
+2021-07-23,Itäkeskus (M) → Itäkeskus Metrovarikko,0,2
+2021-07-23,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-07-23,Itälahdenkatu → Gyldenintie,2,6
+2021-07-23,Itämerentori → Tyynenmerenkatu,6,6
+2021-07-23,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",22,42
+2021-07-23,Kaisaniemenpuisto → Ympyrätalo,0,8
+2021-07-23,Laivalahden puistotie → Petter Wetterin tie,2,4
+2021-07-23,Länsisatamankuja → Itämerentori,6,2
+2021-07-23,Marian sairaala → Töölönlahdenkatu,8,2
+2021-07-23,Marjaniementie → Itäkeskus (M),4,8
+2021-07-23,Matinkartanontie → Suomenlahdentie,6,2
+2021-07-23,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,2
+2021-07-23,Pasilan asema → Töölöntulli,0,2
+2021-07-23,Tontunmäentie → Urheilupuisto (M),0,4
+2021-07-23,Töölönkatu → Eläinmuseo,0,2
+2021-07-23,Töölönlahdenkatu → Baana,0,4
+2021-07-23,Töölönlahdenkatu → Itämerentori,8,8
+2021-07-23,Töölönlahdenkatu → Salmisaarenranta,6,4
+2021-07-23,Urheilupuisto (M) → Orionintie,18,12
+2021-07-23,Vallikatu → Leppävaarankäytävä,0,2
+2021-07-23,Ympyrätalo → Kaisaniemenpuisto,2,4
+2021-07-26,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,10
+2021-07-26,Gyldenintie → Puistokaari,0,0
+2021-07-26,Haukilahdenkatu → Kalasatama (M),10,10
+2021-07-26,Itäkeskus (M) → Itäkeskus Metrovarikko,2,0
+2021-07-26,Itäkeskus Metrovarikko → Itäkeskus (M),4,2
+2021-07-26,Itälahdenkatu → Gyldenintie,4,8
+2021-07-26,Itämerentori → Tyynenmerenkatu,6,12
+2021-07-26,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",38,70
+2021-07-26,Kaisaniemenpuisto → Ympyrätalo,0,0
+2021-07-26,Laivalahden puistotie → Petter Wetterin tie,0,6
+2021-07-26,Länsisatamankuja → Itämerentori,4,12
+2021-07-26,Marian sairaala → Töölönlahdenkatu,2,12
+2021-07-26,Marjaniementie → Itäkeskus (M),2,6
+2021-07-26,Matinkartanontie → Suomenlahdentie,8,4
+2021-07-26,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-26,Pasilan asema → Töölöntulli,2,0
+2021-07-26,Tontunmäentie → Urheilupuisto (M),2,6
+2021-07-26,Töölönkatu → Eläinmuseo,0,2
+2021-07-26,Töölönlahdenkatu → Baana,0,6
+2021-07-26,Töölönlahdenkatu → Itämerentori,2,12
+2021-07-26,Töölönlahdenkatu → Salmisaarenranta,2,4
+2021-07-26,Urheilupuisto (M) → Orionintie,22,18
+2021-07-26,Vallikatu → Leppävaarankäytävä,4,4
+2021-07-26,Ympyrätalo → Kaisaniemenpuisto,4,8
+2021-07-27,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,2
+2021-07-27,Gyldenintie → Puistokaari,2,2
+2021-07-27,Haukilahdenkatu → Kalasatama (M),10,2
+2021-07-27,Itäkeskus (M) → Itäkeskus Metrovarikko,4,6
+2021-07-27,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-07-27,Itälahdenkatu → Gyldenintie,14,12
+2021-07-27,Itämerentori → Tyynenmerenkatu,4,8
+2021-07-27,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",40,72
+2021-07-27,Kaisaniemenpuisto → Ympyrätalo,0,4
+2021-07-27,Laivalahden puistotie → Petter Wetterin tie,2,14
+2021-07-27,Länsisatamankuja → Itämerentori,4,2
+2021-07-27,Marian sairaala → Töölönlahdenkatu,0,0
+2021-07-27,Marjaniementie → Itäkeskus (M),0,12
+2021-07-27,Matinkartanontie → Suomenlahdentie,4,8
+2021-07-27,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-27,Pasilan asema → Töölöntulli,4,8
+2021-07-27,Tontunmäentie → Urheilupuisto (M),0,0
+2021-07-27,Töölönkatu → Eläinmuseo,4,0
+2021-07-27,Töölönlahdenkatu → Baana,8,6
+2021-07-27,Töölönlahdenkatu → Itämerentori,8,6
+2021-07-27,Töölönlahdenkatu → Salmisaarenranta,4,0
+2021-07-27,Urheilupuisto (M) → Orionintie,16,20
+2021-07-27,Vallikatu → Leppävaarankäytävä,6,2
+2021-07-27,Ympyrätalo → Kaisaniemenpuisto,6,8
+2021-07-28,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,8
+2021-07-28,Gyldenintie → Puistokaari,0,2
+2021-07-28,Haukilahdenkatu → Kalasatama (M),6,8
+2021-07-28,Itäkeskus (M) → Itäkeskus Metrovarikko,4,2
+2021-07-28,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-07-28,Itälahdenkatu → Gyldenintie,6,4
+2021-07-28,Itämerentori → Tyynenmerenkatu,2,10
+2021-07-28,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",16,52
+2021-07-28,Kaisaniemenpuisto → Ympyrätalo,0,14
+2021-07-28,Laivalahden puistotie → Petter Wetterin tie,0,4
+2021-07-28,Länsisatamankuja → Itämerentori,4,12
+2021-07-28,Marian sairaala → Töölönlahdenkatu,0,12
+2021-07-28,Marjaniementie → Itäkeskus (M),0,10
+2021-07-28,Matinkartanontie → Suomenlahdentie,2,6
+2021-07-28,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-07-28,Pasilan asema → Töölöntulli,2,0
+2021-07-28,Tontunmäentie → Urheilupuisto (M),0,6
+2021-07-28,Töölönkatu → Eläinmuseo,2,0
+2021-07-28,Töölönlahdenkatu → Baana,0,6
+2021-07-28,Töölönlahdenkatu → Itämerentori,0,10
+2021-07-28,Töölönlahdenkatu → Salmisaarenranta,2,6
+2021-07-28,Urheilupuisto (M) → Orionintie,14,16
+2021-07-28,Vallikatu → Leppävaarankäytävä,6,0
+2021-07-28,Ympyrätalo → Kaisaniemenpuisto,0,6
+2021-07-29,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,6
+2021-07-29,Gyldenintie → Puistokaari,0,6
+2021-07-29,Haukilahdenkatu → Kalasatama (M),6,12
+2021-07-29,Itäkeskus (M) → Itäkeskus Metrovarikko,4,0
+2021-07-29,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-07-29,Itälahdenkatu → Gyldenintie,4,0
+2021-07-29,Itämerentori → Tyynenmerenkatu,8,18
+2021-07-29,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",30,54
+2021-07-29,Kaisaniemenpuisto → Ympyrätalo,2,8
+2021-07-29,Laivalahden puistotie → Petter Wetterin tie,0,6
+2021-07-29,Länsisatamankuja → Itämerentori,4,2
+2021-07-29,Marian sairaala → Töölönlahdenkatu,4,4
+2021-07-29,Marjaniementie → Itäkeskus (M),0,8
+2021-07-29,Matinkartanontie → Suomenlahdentie,10,8
+2021-07-29,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,4
+2021-07-29,Pasilan asema → Töölöntulli,4,4
+2021-07-29,Tontunmäentie → Urheilupuisto (M),2,0
+2021-07-29,Töölönkatu → Eläinmuseo,0,0
+2021-07-29,Töölönlahdenkatu → Baana,2,6
+2021-07-29,Töölönlahdenkatu → Itämerentori,6,8
+2021-07-29,Töölönlahdenkatu → Salmisaarenranta,6,8
+2021-07-29,Urheilupuisto (M) → Orionintie,20,16
+2021-07-29,Vallikatu → Leppävaarankäytävä,8,2
+2021-07-29,Ympyrätalo → Kaisaniemenpuisto,4,4
+2021-07-30,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,4
+2021-07-30,Gyldenintie → Puistokaari,0,4
+2021-07-30,Haukilahdenkatu → Kalasatama (M),8,12
+2021-07-30,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-07-30,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-07-30,Itälahdenkatu → Gyldenintie,4,0
+2021-07-30,Itämerentori → Tyynenmerenkatu,6,12
+2021-07-30,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",26,40
+2021-07-30,Kaisaniemenpuisto → Ympyrätalo,0,6
+2021-07-30,Laivalahden puistotie → Petter Wetterin tie,0,4
+2021-07-30,Länsisatamankuja → Itämerentori,4,4
+2021-07-30,Marian sairaala → Töölönlahdenkatu,2,6
+2021-07-30,Marjaniementie → Itäkeskus (M),4,2
+2021-07-30,Matinkartanontie → Suomenlahdentie,8,6
+2021-07-30,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,2
+2021-07-30,Pasilan asema → Töölöntulli,2,0
+2021-07-30,Tontunmäentie → Urheilupuisto (M),2,2
+2021-07-30,Töölönkatu → Eläinmuseo,2,2
+2021-07-30,Töölönlahdenkatu → Baana,2,4
+2021-07-30,Töölönlahdenkatu → Itämerentori,8,4
+2021-07-30,Töölönlahdenkatu → Salmisaarenranta,2,0
+2021-07-30,Urheilupuisto (M) → Orionintie,8,12
+2021-07-30,Vallikatu → Leppävaarankäytävä,2,0
+2021-07-30,Ympyrätalo → Kaisaniemenpuisto,2,4
+2021-08-02,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,1
+2021-08-02,Gyldenintie → Puistokaari,3,3
+2021-08-02,Haukilahdenkatu → Kalasatama (M),3,4
+2021-08-02,Itäkeskus (M) → Itäkeskus Metrovarikko,2,3
+2021-08-02,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-08-02,Itälahdenkatu → Gyldenintie,1,3
+2021-08-02,Itämerentori → Tyynenmerenkatu,3,4
+2021-08-02,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",9,23
+2021-08-02,Kaisaniemenpuisto → Ympyrätalo,0,1
+2021-08-02,Laivalahden puistotie → Petter Wetterin tie,2,2
+2021-08-02,Länsisatamankuja → Itämerentori,1,5
+2021-08-02,Marian sairaala → Töölönlahdenkatu,2,3
+2021-08-02,Marjaniementie → Itäkeskus (M),2,4
+2021-08-02,Matinkartanontie → Suomenlahdentie,4,7
+2021-08-02,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",1,1
+2021-08-02,Pasilan asema → Töölöntulli,2,1
+2021-08-02,Tontunmäentie → Urheilupuisto (M),2,2
+2021-08-02,Töölönkatu → Eläinmuseo,0,2
+2021-08-02,Töölönlahdenkatu → Baana,1,3
+2021-08-02,Töölönlahdenkatu → Itämerentori,2,3
+2021-08-02,Töölönlahdenkatu → Salmisaarenranta,3,3
+2021-08-02,Urheilupuisto (M) → Orionintie,5,7
+2021-08-02,Vallikatu → Leppävaarankäytävä,0,1
+2021-08-02,Ympyrätalo → Kaisaniemenpuisto,3,6
+2021-08-03,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,1
+2021-08-03,Gyldenintie → Puistokaari,1,0
+2021-08-03,Haukilahdenkatu → Kalasatama (M),9,8
+2021-08-03,Itäkeskus (M) → Itäkeskus Metrovarikko,2,2
+2021-08-03,Itäkeskus Metrovarikko → Itäkeskus (M),0,1
+2021-08-03,Itälahdenkatu → Gyldenintie,2,6
+2021-08-03,Itämerentori → Tyynenmerenkatu,3,5
+2021-08-03,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",19,35
+2021-08-03,Kaisaniemenpuisto → Ympyrätalo,1,1
+2021-08-03,Laivalahden puistotie → Petter Wetterin tie,1,4
+2021-08-03,Länsisatamankuja → Itämerentori,2,5
+2021-08-03,Marian sairaala → Töölönlahdenkatu,2,2
+2021-08-03,Marjaniementie → Itäkeskus (M),0,3
+2021-08-03,Matinkartanontie → Suomenlahdentie,5,5
+2021-08-03,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",3,0
+2021-08-03,Pasilan asema → Töölöntulli,3,0
+2021-08-03,Tontunmäentie → Urheilupuisto (M),2,2
+2021-08-03,Töölönkatu → Eläinmuseo,0,1
+2021-08-03,Töölönlahdenkatu → Baana,2,6
+2021-08-03,Töölönlahdenkatu → Itämerentori,2,3
+2021-08-03,Töölönlahdenkatu → Salmisaarenranta,2,2
+2021-08-03,Urheilupuisto (M) → Orionintie,12,9
+2021-08-03,Vallikatu → Leppävaarankäytävä,1,2
+2021-08-03,Ympyrätalo → Kaisaniemenpuisto,3,9
+2021-08-04,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,2
+2021-08-04,Gyldenintie → Puistokaari,2,3
+2021-08-04,Haukilahdenkatu → Kalasatama (M),6,6
+2021-08-04,Itäkeskus (M) → Itäkeskus Metrovarikko,1,1
+2021-08-04,Itäkeskus Metrovarikko → Itäkeskus (M),2,1
+2021-08-04,Itälahdenkatu → Gyldenintie,1,5
+2021-08-04,Itämerentori → Tyynenmerenkatu,2,9
+2021-08-04,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",6,24
+2021-08-04,Kaisaniemenpuisto → Ympyrätalo,0,5
+2021-08-04,Laivalahden puistotie → Petter Wetterin tie,0,3
+2021-08-04,Länsisatamankuja → Itämerentori,1,3
+2021-08-04,Marian sairaala → Töölönlahdenkatu,3,3
+2021-08-04,Marjaniementie → Itäkeskus (M),2,3
+2021-08-04,Matinkartanontie → Suomenlahdentie,8,6
+2021-08-04,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,1
+2021-08-04,Pasilan asema → Töölöntulli,4,0
+2021-08-04,Tontunmäentie → Urheilupuisto (M),0,4
+2021-08-04,Töölönkatu → Eläinmuseo,0,4
+2021-08-04,Töölönlahdenkatu → Baana,2,7
+2021-08-04,Töölönlahdenkatu → Itämerentori,3,2
+2021-08-04,Töölönlahdenkatu → Salmisaarenranta,3,4
+2021-08-04,Urheilupuisto (M) → Orionintie,12,12
+2021-08-04,Vallikatu → Leppävaarankäytävä,0,4
+2021-08-04,Ympyrätalo → Kaisaniemenpuisto,4,3
+2021-08-05,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",3,2
+2021-08-05,Gyldenintie → Puistokaari,3,4
+2021-08-05,Haukilahdenkatu → Kalasatama (M),5,5
+2021-08-05,Itäkeskus (M) → Itäkeskus Metrovarikko,1,1
+2021-08-05,Itäkeskus Metrovarikko → Itäkeskus (M),1,0
+2021-08-05,Itälahdenkatu → Gyldenintie,4,3
+2021-08-05,Itämerentori → Tyynenmerenkatu,5,4
+2021-08-05,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",19,26
+2021-08-05,Kaisaniemenpuisto → Ympyrätalo,1,4
+2021-08-05,Laivalahden puistotie → Petter Wetterin tie,0,3
+2021-08-05,Länsisatamankuja → Itämerentori,2,2
+2021-08-05,Marian sairaala → Töölönlahdenkatu,0,1
+2021-08-05,Marjaniementie → Itäkeskus (M),1,3
+2021-08-05,Matinkartanontie → Suomenlahdentie,2,4
+2021-08-05,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,1
+2021-08-05,Pasilan asema → Töölöntulli,2,1
+2021-08-05,Tontunmäentie → Urheilupuisto (M),2,2
+2021-08-05,Töölönkatu → Eläinmuseo,0,0
+2021-08-05,Töölönlahdenkatu → Baana,6,6
+2021-08-05,Töölönlahdenkatu → Itämerentori,0,0
+2021-08-05,Töölönlahdenkatu → Salmisaarenranta,2,1
+2021-08-05,Urheilupuisto (M) → Orionintie,12,13
+2021-08-05,Vallikatu → Leppävaarankäytävä,3,2
+2021-08-05,Ympyrätalo → Kaisaniemenpuisto,5,6
+2021-08-06,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,2
+2021-08-06,Gyldenintie → Puistokaari,1,2
+2021-08-06,Haukilahdenkatu → Kalasatama (M),4,1
+2021-08-06,Itäkeskus (M) → Itäkeskus Metrovarikko,0,1
+2021-08-06,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-08-06,Itälahdenkatu → Gyldenintie,1,3
+2021-08-06,Itämerentori → Tyynenmerenkatu,6,5
+2021-08-06,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",7,20
+2021-08-06,Kaisaniemenpuisto → Ympyrätalo,1,3
+2021-08-06,Laivalahden puistotie → Petter Wetterin tie,2,1
+2021-08-06,Länsisatamankuja → Itämerentori,3,4
+2021-08-06,Marian sairaala → Töölönlahdenkatu,2,2
+2021-08-06,Marjaniementie → Itäkeskus (M),1,8
+2021-08-06,Matinkartanontie → Suomenlahdentie,5,2
+2021-08-06,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-08-06,Pasilan asema → Töölöntulli,1,2
+2021-08-06,Tontunmäentie → Urheilupuisto (M),3,1
+2021-08-06,Töölönkatu → Eläinmuseo,1,2
+2021-08-06,Töölönlahdenkatu → Baana,1,4
+2021-08-06,Töölönlahdenkatu → Itämerentori,2,2
+2021-08-06,Töölönlahdenkatu → Salmisaarenranta,0,2
+2021-08-06,Urheilupuisto (M) → Orionintie,11,7
+2021-08-06,Vallikatu → Leppävaarankäytävä,0,5
+2021-08-06,Ympyrätalo → Kaisaniemenpuisto,1,4
+2021-08-09,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",3,1
+2021-08-09,Gyldenintie → Puistokaari,1,3
+2021-08-09,Haukilahdenkatu → Kalasatama (M),3,10
+2021-08-09,Itäkeskus (M) → Itäkeskus Metrovarikko,3,0
+2021-08-09,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-08-09,Itälahdenkatu → Gyldenintie,6,9
+2021-08-09,Itämerentori → Tyynenmerenkatu,7,7
+2021-08-09,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",8,29
+2021-08-09,Kaisaniemenpuisto → Ympyrätalo,1,4
+2021-08-09,Laivalahden puistotie → Petter Wetterin tie,2,8
+2021-08-09,Länsisatamankuja → Itämerentori,3,4
+2021-08-09,Marian sairaala → Töölönlahdenkatu,3,3
+2021-08-09,Marjaniementie → Itäkeskus (M),1,10
+2021-08-09,Matinkartanontie → Suomenlahdentie,4,10
+2021-08-09,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,4
+2021-08-09,Pasilan asema → Töölöntulli,3,2
+2021-08-09,Tontunmäentie → Urheilupuisto (M),2,4
+2021-08-09,Töölönkatu → Eläinmuseo,0,1
+2021-08-09,Töölönlahdenkatu → Baana,3,2
+2021-08-09,Töölönlahdenkatu → Itämerentori,4,5
+2021-08-09,Töölönlahdenkatu → Salmisaarenranta,4,3
+2021-08-09,Urheilupuisto (M) → Orionintie,11,8
+2021-08-09,Vallikatu → Leppävaarankäytävä,1,4
+2021-08-09,Ympyrätalo → Kaisaniemenpuisto,3,0
+2021-08-10,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,3
+2021-08-10,Gyldenintie → Puistokaari,1,3
+2021-08-10,Haukilahdenkatu → Kalasatama (M),4,10
+2021-08-10,Itäkeskus (M) → Itäkeskus Metrovarikko,5,0
+2021-08-10,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-08-10,Itälahdenkatu → Gyldenintie,1,5
+2021-08-10,Itämerentori → Tyynenmerenkatu,3,6
+2021-08-10,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",15,22
+2021-08-10,Kaisaniemenpuisto → Ympyrätalo,2,7
+2021-08-10,Laivalahden puistotie → Petter Wetterin tie,1,5
+2021-08-10,Länsisatamankuja → Itämerentori,6,2
+2021-08-10,Marian sairaala → Töölönlahdenkatu,5,5
+2021-08-10,Marjaniementie → Itäkeskus (M),1,3
+2021-08-10,Matinkartanontie → Suomenlahdentie,7,5
+2021-08-10,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",1,2
+2021-08-10,Pasilan asema → Töölöntulli,0,1
+2021-08-10,Tontunmäentie → Urheilupuisto (M),0,1
+2021-08-10,Töölönkatu → Eläinmuseo,0,0
+2021-08-10,Töölönlahdenkatu → Baana,4,5
+2021-08-10,Töölönlahdenkatu → Itämerentori,2,4
+2021-08-10,Töölönlahdenkatu → Salmisaarenranta,3,4
+2021-08-10,Urheilupuisto (M) → Orionintie,11,10
+2021-08-10,Vallikatu → Leppävaarankäytävä,0,2
+2021-08-10,Ympyrätalo → Kaisaniemenpuisto,2,8
+2021-08-11,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,5
+2021-08-11,Gyldenintie → Puistokaari,2,2
+2021-08-11,Haukilahdenkatu → Kalasatama (M),2,6
+2021-08-11,Itäkeskus (M) → Itäkeskus Metrovarikko,0,3
+2021-08-11,Itäkeskus Metrovarikko → Itäkeskus (M),1,0
+2021-08-11,Itälahdenkatu → Gyldenintie,4,4
+2021-08-11,Itämerentori → Tyynenmerenkatu,5,11
+2021-08-11,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",11,21
+2021-08-11,Kaisaniemenpuisto → Ympyrätalo,1,3
+2021-08-11,Laivalahden puistotie → Petter Wetterin tie,1,5
+2021-08-11,Länsisatamankuja → Itämerentori,4,4
+2021-08-11,Marian sairaala → Töölönlahdenkatu,0,4
+2021-08-11,Marjaniementie → Itäkeskus (M),4,5
+2021-08-11,Matinkartanontie → Suomenlahdentie,4,8
+2021-08-11,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",1,5
+2021-08-11,Pasilan asema → Töölöntulli,1,1
+2021-08-11,Tontunmäentie → Urheilupuisto (M),0,2
+2021-08-11,Töölönkatu → Eläinmuseo,0,2
+2021-08-11,Töölönlahdenkatu → Baana,3,9
+2021-08-11,Töölönlahdenkatu → Itämerentori,4,5
+2021-08-11,Töölönlahdenkatu → Salmisaarenranta,4,1
+2021-08-11,Urheilupuisto (M) → Orionintie,11,10
+2021-08-11,Vallikatu → Leppävaarankäytävä,0,2
+2021-08-11,Ympyrätalo → Kaisaniemenpuisto,2,4
+2021-08-12,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,9
+2021-08-12,Gyldenintie → Puistokaari,5,2
+2021-08-12,Haukilahdenkatu → Kalasatama (M),3,6
+2021-08-12,Itäkeskus (M) → Itäkeskus Metrovarikko,1,2
+2021-08-12,Itäkeskus Metrovarikko → Itäkeskus (M),0,3
+2021-08-12,Itälahdenkatu → Gyldenintie,5,7
+2021-08-12,Itämerentori → Tyynenmerenkatu,4,6
+2021-08-12,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,22
+2021-08-12,Kaisaniemenpuisto → Ympyrätalo,3,1
+2021-08-12,Laivalahden puistotie → Petter Wetterin tie,3,3
+2021-08-12,Länsisatamankuja → Itämerentori,3,4
+2021-08-12,Marian sairaala → Töölönlahdenkatu,4,2
+2021-08-12,Marjaniementie → Itäkeskus (M),6,3
+2021-08-12,Matinkartanontie → Suomenlahdentie,8,7
+2021-08-12,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",3,0
+2021-08-12,Pasilan asema → Töölöntulli,0,1
+2021-08-12,Tontunmäentie → Urheilupuisto (M),0,1
+2021-08-12,Töölönkatu → Eläinmuseo,0,0
+2021-08-12,Töölönlahdenkatu → Baana,3,8
+2021-08-12,Töölönlahdenkatu → Itämerentori,5,11
+2021-08-12,Töölönlahdenkatu → Salmisaarenranta,4,2
+2021-08-12,Urheilupuisto (M) → Orionintie,15,13
+2021-08-12,Vallikatu → Leppävaarankäytävä,3,0
+2021-08-12,Ympyrätalo → Kaisaniemenpuisto,3,5
+2021-08-13,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,4
+2021-08-13,Gyldenintie → Puistokaari,6,3
+2021-08-13,Haukilahdenkatu → Kalasatama (M),1,4
+2021-08-13,Itäkeskus (M) → Itäkeskus Metrovarikko,2,3
+2021-08-13,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-08-13,Itälahdenkatu → Gyldenintie,9,5
+2021-08-13,Itämerentori → Tyynenmerenkatu,6,6
+2021-08-13,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",16,27
+2021-08-13,Kaisaniemenpuisto → Ympyrätalo,1,3
+2021-08-13,Laivalahden puistotie → Petter Wetterin tie,3,3
+2021-08-13,Länsisatamankuja → Itämerentori,4,2
+2021-08-13,Marian sairaala → Töölönlahdenkatu,0,3
+2021-08-13,Marjaniementie → Itäkeskus (M),5,2
+2021-08-13,Matinkartanontie → Suomenlahdentie,6,4
+2021-08-13,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,1
+2021-08-13,Pasilan asema → Töölöntulli,2,0
+2021-08-13,Tontunmäentie → Urheilupuisto (M),2,3
+2021-08-13,Töölönkatu → Eläinmuseo,0,1
+2021-08-13,Töölönlahdenkatu → Baana,0,6
+2021-08-13,Töölönlahdenkatu → Itämerentori,3,10
+2021-08-13,Töölönlahdenkatu → Salmisaarenranta,3,1
+2021-08-13,Urheilupuisto (M) → Orionintie,12,10
+2021-08-13,Vallikatu → Leppävaarankäytävä,0,2
+2021-08-13,Ympyrätalo → Kaisaniemenpuisto,3,2
+2021-08-16,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",5,2
+2021-08-16,Gyldenintie → Puistokaari,4,1
+2021-08-16,Haukilahdenkatu → Kalasatama (M),1,8
+2021-08-16,Itäkeskus (M) → Itäkeskus Metrovarikko,2,1
+2021-08-16,Itäkeskus Metrovarikko → Itäkeskus (M),1,2
+2021-08-16,Itälahdenkatu → Gyldenintie,5,4
+2021-08-16,Itämerentori → Tyynenmerenkatu,5,9
+2021-08-16,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",3,28
+2021-08-16,Kaisaniemenpuisto → Ympyrätalo,1,4
+2021-08-16,Laivalahden puistotie → Petter Wetterin tie,3,6
+2021-08-16,Länsisatamankuja → Itämerentori,2,4
+2021-08-16,Marian sairaala → Töölönlahdenkatu,6,7
+2021-08-16,Marjaniementie → Itäkeskus (M),3,6
+2021-08-16,Matinkartanontie → Suomenlahdentie,10,3
+2021-08-16,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",1,4
+2021-08-16,Pasilan asema → Töölöntulli,3,1
+2021-08-16,Tontunmäentie → Urheilupuisto (M),3,3
+2021-08-16,Töölönkatu → Eläinmuseo,1,0
+2021-08-16,Töölönlahdenkatu → Baana,3,6
+2021-08-16,Töölönlahdenkatu → Itämerentori,4,8
+2021-08-16,Töölönlahdenkatu → Salmisaarenranta,6,5
+2021-08-16,Urheilupuisto (M) → Orionintie,9,9
+2021-08-16,Vallikatu → Leppävaarankäytävä,1,2
+2021-08-16,Ympyrätalo → Kaisaniemenpuisto,2,7
+2021-08-17,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",5,5
+2021-08-17,Gyldenintie → Puistokaari,2,2
+2021-08-17,Haukilahdenkatu → Kalasatama (M),3,1
+2021-08-17,Itäkeskus (M) → Itäkeskus Metrovarikko,4,3
+2021-08-17,Itäkeskus Metrovarikko → Itäkeskus (M),2,1
+2021-08-17,Itälahdenkatu → Gyldenintie,8,2
+2021-08-17,Itämerentori → Tyynenmerenkatu,4,3
+2021-08-17,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",17,16
+2021-08-17,Kaisaniemenpuisto → Ympyrätalo,0,0
+2021-08-17,Laivalahden puistotie → Petter Wetterin tie,4,3
+2021-08-17,Länsisatamankuja → Itämerentori,5,1
+2021-08-17,Marian sairaala → Töölönlahdenkatu,1,2
+2021-08-17,Marjaniementie → Itäkeskus (M),3,4
+2021-08-17,Matinkartanontie → Suomenlahdentie,7,3
+2021-08-17,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,1
+2021-08-17,Pasilan asema → Töölöntulli,0,1
+2021-08-17,Tontunmäentie → Urheilupuisto (M),1,0
+2021-08-17,Töölönkatu → Eläinmuseo,0,1
+2021-08-17,Töölönlahdenkatu → Baana,4,0
+2021-08-17,Töölönlahdenkatu → Itämerentori,4,2
+2021-08-17,Töölönlahdenkatu → Salmisaarenranta,6,1
+2021-08-17,Urheilupuisto (M) → Orionintie,11,4
+2021-08-17,Vallikatu → Leppävaarankäytävä,0,1
+2021-08-17,Ympyrätalo → Kaisaniemenpuisto,4,1
+2021-08-18,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",9,5
+2021-08-18,Gyldenintie → Puistokaari,4,1
+2021-08-18,Haukilahdenkatu → Kalasatama (M),4,6
+2021-08-18,Itäkeskus (M) → Itäkeskus Metrovarikko,4,3
+2021-08-18,Itäkeskus Metrovarikko → Itäkeskus (M),0,1
+2021-08-18,Itälahdenkatu → Gyldenintie,7,6
+2021-08-18,Itämerentori → Tyynenmerenkatu,10,6
+2021-08-18,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",9,16
+2021-08-18,Kaisaniemenpuisto → Ympyrätalo,0,1
+2021-08-18,Laivalahden puistotie → Petter Wetterin tie,2,5
+2021-08-18,Länsisatamankuja → Itämerentori,1,1
+2021-08-18,Marian sairaala → Töölönlahdenkatu,1,4
+2021-08-18,Marjaniementie → Itäkeskus (M),2,1
+2021-08-18,Matinkartanontie → Suomenlahdentie,6,4
+2021-08-18,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",5,1
+2021-08-18,Pasilan asema → Töölöntulli,3,1
+2021-08-18,Tontunmäentie → Urheilupuisto (M),2,5
+2021-08-18,Töölönkatu → Eläinmuseo,1,0
+2021-08-18,Töölönlahdenkatu → Baana,3,3
+2021-08-18,Töölönlahdenkatu → Itämerentori,3,3
+2021-08-18,Töölönlahdenkatu → Salmisaarenranta,6,3
+2021-08-18,Urheilupuisto (M) → Orionintie,8,3
+2021-08-18,Vallikatu → Leppävaarankäytävä,3,1
+2021-08-18,Ympyrätalo → Kaisaniemenpuisto,3,6
+2021-08-19,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",3,7
+2021-08-19,Gyldenintie → Puistokaari,1,6
+2021-08-19,Haukilahdenkatu → Kalasatama (M),1,7
+2021-08-19,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-08-19,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-08-19,Itälahdenkatu → Gyldenintie,6,5
+2021-08-19,Itämerentori → Tyynenmerenkatu,6,7
+2021-08-19,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",9,28
+2021-08-19,Kaisaniemenpuisto → Ympyrätalo,1,2
+2021-08-19,Laivalahden puistotie → Petter Wetterin tie,3,1
+2021-08-19,Länsisatamankuja → Itämerentori,1,2
+2021-08-19,Marian sairaala → Töölönlahdenkatu,1,4
+2021-08-19,Marjaniementie → Itäkeskus (M),4,3
+2021-08-19,Matinkartanontie → Suomenlahdentie,2,5
+2021-08-19,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,4
+2021-08-19,Pasilan asema → Töölöntulli,3,5
+2021-08-19,Tontunmäentie → Urheilupuisto (M),2,4
+2021-08-19,Töölönkatu → Eläinmuseo,0,4
+2021-08-19,Töölönlahdenkatu → Baana,1,5
+2021-08-19,Töölönlahdenkatu → Itämerentori,4,6
+2021-08-19,Töölönlahdenkatu → Salmisaarenranta,4,4
+2021-08-19,Urheilupuisto (M) → Orionintie,8,9
+2021-08-19,Vallikatu → Leppävaarankäytävä,0,0
+2021-08-19,Ympyrätalo → Kaisaniemenpuisto,3,4
+2021-08-20,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",7,7
+2021-08-20,Gyldenintie → Puistokaari,4,2
+2021-08-20,Haukilahdenkatu → Kalasatama (M),5,3
+2021-08-20,Itäkeskus (M) → Itäkeskus Metrovarikko,3,2
+2021-08-20,Itäkeskus Metrovarikko → Itäkeskus (M),0,3
+2021-08-20,Itälahdenkatu → Gyldenintie,6,3
+2021-08-20,Itämerentori → Tyynenmerenkatu,7,5
+2021-08-20,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",13,28
+2021-08-20,Kaisaniemenpuisto → Ympyrätalo,1,3
+2021-08-20,Laivalahden puistotie → Petter Wetterin tie,3,5
+2021-08-20,Länsisatamankuja → Itämerentori,2,4
+2021-08-20,Marian sairaala → Töölönlahdenkatu,2,2
+2021-08-20,Marjaniementie → Itäkeskus (M),6,4
+2021-08-20,Matinkartanontie → Suomenlahdentie,7,8
+2021-08-20,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,1
+2021-08-20,Pasilan asema → Töölöntulli,2,2
+2021-08-20,Tontunmäentie → Urheilupuisto (M),2,4
+2021-08-20,Töölönkatu → Eläinmuseo,1,1
+2021-08-20,Töölönlahdenkatu → Baana,1,5
+2021-08-20,Töölönlahdenkatu → Itämerentori,4,6
+2021-08-20,Töölönlahdenkatu → Salmisaarenranta,4,3
+2021-08-20,Urheilupuisto (M) → Orionintie,7,5
+2021-08-20,Vallikatu → Leppävaarankäytävä,2,2
+2021-08-20,Ympyrätalo → Kaisaniemenpuisto,5,4
+2021-08-23,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,3
+2021-08-23,Gyldenintie → Puistokaari,3,2
+2021-08-23,Haukilahdenkatu → Kalasatama (M),2,7
+2021-08-23,Itäkeskus (M) → Itäkeskus Metrovarikko,3,1
+2021-08-23,Itäkeskus Metrovarikko → Itäkeskus (M),1,2
+2021-08-23,Itälahdenkatu → Gyldenintie,7,4
+2021-08-23,Itämerentori → Tyynenmerenkatu,7,5
+2021-08-23,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",3,23
+2021-08-23,Kaisaniemenpuisto → Ympyrätalo,0,4
+2021-08-23,Laivalahden puistotie → Petter Wetterin tie,4,4
+2021-08-23,Länsisatamankuja → Itämerentori,3,2
+2021-08-23,Marian sairaala → Töölönlahdenkatu,1,2
+2021-08-23,Marjaniementie → Itäkeskus (M),3,2
+2021-08-23,Matinkartanontie → Suomenlahdentie,1,6
+2021-08-23,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,3
+2021-08-23,Pasilan asema → Töölöntulli,1,1
+2021-08-23,Tontunmäentie → Urheilupuisto (M),1,3
+2021-08-23,Töölönkatu → Eläinmuseo,0,0
+2021-08-23,Töölönlahdenkatu → Baana,1,5
+2021-08-23,Töölönlahdenkatu → Itämerentori,1,4
+2021-08-23,Töölönlahdenkatu → Salmisaarenranta,1,2
+2021-08-23,Urheilupuisto (M) → Orionintie,7,5
+2021-08-23,Vallikatu → Leppävaarankäytävä,2,1
+2021-08-23,Ympyrätalo → Kaisaniemenpuisto,3,5
+2021-08-24,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",7,2
+2021-08-24,Gyldenintie → Puistokaari,5,1
+2021-08-24,Haukilahdenkatu → Kalasatama (M),3,2
+2021-08-24,Itäkeskus (M) → Itäkeskus Metrovarikko,3,3
+2021-08-24,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-08-24,Itälahdenkatu → Gyldenintie,5,4
+2021-08-24,Itämerentori → Tyynenmerenkatu,8,6
+2021-08-24,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",5,15
+2021-08-24,Kaisaniemenpuisto → Ympyrätalo,0,4
+2021-08-24,Laivalahden puistotie → Petter Wetterin tie,0,4
+2021-08-24,Länsisatamankuja → Itämerentori,2,2
+2021-08-24,Marian sairaala → Töölönlahdenkatu,2,2
+2021-08-24,Marjaniementie → Itäkeskus (M),2,6
+2021-08-24,Matinkartanontie → Suomenlahdentie,5,6
+2021-08-24,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,1
+2021-08-24,Pasilan asema → Töölöntulli,0,0
+2021-08-24,Tontunmäentie → Urheilupuisto (M),1,2
+2021-08-24,Töölönkatu → Eläinmuseo,1,1
+2021-08-24,Töölönlahdenkatu → Baana,4,9
+2021-08-24,Töölönlahdenkatu → Itämerentori,3,2
+2021-08-24,Töölönlahdenkatu → Salmisaarenranta,5,3
+2021-08-24,Urheilupuisto (M) → Orionintie,9,7
+2021-08-24,Vallikatu → Leppävaarankäytävä,0,1
+2021-08-24,Ympyrätalo → Kaisaniemenpuisto,2,3
+2021-08-25,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,3
+2021-08-25,Gyldenintie → Puistokaari,2,0
+2021-08-25,Haukilahdenkatu → Kalasatama (M),0,0
+2021-08-25,Itäkeskus (M) → Itäkeskus Metrovarikko,2,1
+2021-08-25,Itäkeskus Metrovarikko → Itäkeskus (M),0,1
+2021-08-25,Itälahdenkatu → Gyldenintie,4,0
+2021-08-25,Itämerentori → Tyynenmerenkatu,6,4
+2021-08-25,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",6,12
+2021-08-25,Kaisaniemenpuisto → Ympyrätalo,0,1
+2021-08-25,Laivalahden puistotie → Petter Wetterin tie,0,0
+2021-08-25,Länsisatamankuja → Itämerentori,0,0
+2021-08-25,Marian sairaala → Töölönlahdenkatu,4,3
+2021-08-25,Marjaniementie → Itäkeskus (M),0,1
+2021-08-25,Matinkartanontie → Suomenlahdentie,2,2
+2021-08-25,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-08-25,Pasilan asema → Töölöntulli,0,1
+2021-08-25,Tontunmäentie → Urheilupuisto (M),1,0
+2021-08-25,Töölönkatu → Eläinmuseo,1,0
+2021-08-25,Töölönlahdenkatu → Baana,1,2
+2021-08-25,Töölönlahdenkatu → Itämerentori,0,0
+2021-08-25,Töölönlahdenkatu → Salmisaarenranta,0,2
+2021-08-25,Urheilupuisto (M) → Orionintie,3,8
+2021-08-25,Vallikatu → Leppävaarankäytävä,1,1
+2021-08-25,Ympyrätalo → Kaisaniemenpuisto,1,1
+2021-08-26,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",7,5
+2021-08-26,Gyldenintie → Puistokaari,2,1
+2021-08-26,Haukilahdenkatu → Kalasatama (M),0,5
+2021-08-26,Itäkeskus (M) → Itäkeskus Metrovarikko,3,2
+2021-08-26,Itäkeskus Metrovarikko → Itäkeskus (M),1,0
+2021-08-26,Itälahdenkatu → Gyldenintie,0,2
+2021-08-26,Itämerentori → Tyynenmerenkatu,3,7
+2021-08-26,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",4,17
+2021-08-26,Kaisaniemenpuisto → Ympyrätalo,1,4
+2021-08-26,Laivalahden puistotie → Petter Wetterin tie,1,3
+2021-08-26,Länsisatamankuja → Itämerentori,0,3
+2021-08-26,Marian sairaala → Töölönlahdenkatu,0,2
+2021-08-26,Marjaniementie → Itäkeskus (M),2,1
+2021-08-26,Matinkartanontie → Suomenlahdentie,1,1
+2021-08-26,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,2
+2021-08-26,Pasilan asema → Töölöntulli,2,0
+2021-08-26,Tontunmäentie → Urheilupuisto (M),2,1
+2021-08-26,Töölönkatu → Eläinmuseo,0,1
+2021-08-26,Töölönlahdenkatu → Baana,0,2
+2021-08-26,Töölönlahdenkatu → Itämerentori,1,1
+2021-08-26,Töölönlahdenkatu → Salmisaarenranta,1,2
+2021-08-26,Urheilupuisto (M) → Orionintie,4,4
+2021-08-26,Vallikatu → Leppävaarankäytävä,1,2
+2021-08-26,Ympyrätalo → Kaisaniemenpuisto,0,2
+2021-08-27,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",3,3
+2021-08-27,Gyldenintie → Puistokaari,2,2
+2021-08-27,Haukilahdenkatu → Kalasatama (M),1,2
+2021-08-27,Itäkeskus (M) → Itäkeskus Metrovarikko,1,1
+2021-08-27,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-08-27,Itälahdenkatu → Gyldenintie,4,1
+2021-08-27,Itämerentori → Tyynenmerenkatu,6,10
+2021-08-27,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",5,15
+2021-08-27,Kaisaniemenpuisto → Ympyrätalo,1,2
+2021-08-27,Laivalahden puistotie → Petter Wetterin tie,2,3
+2021-08-27,Länsisatamankuja → Itämerentori,0,2
+2021-08-27,Marian sairaala → Töölönlahdenkatu,2,3
+2021-08-27,Marjaniementie → Itäkeskus (M),3,1
+2021-08-27,Matinkartanontie → Suomenlahdentie,5,5
+2021-08-27,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",1,1
+2021-08-27,Pasilan asema → Töölöntulli,1,3
+2021-08-27,Tontunmäentie → Urheilupuisto (M),4,2
+2021-08-27,Töölönkatu → Eläinmuseo,0,0
+2021-08-27,Töölönlahdenkatu → Baana,0,6
+2021-08-27,Töölönlahdenkatu → Itämerentori,3,1
+2021-08-27,Töölönlahdenkatu → Salmisaarenranta,3,4
+2021-08-27,Urheilupuisto (M) → Orionintie,9,6
+2021-08-27,Vallikatu → Leppävaarankäytävä,2,0
+2021-08-27,Ympyrätalo → Kaisaniemenpuisto,1,2
+2021-08-30,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,6
+2021-08-30,Gyldenintie → Puistokaari,3,0
+2021-08-30,Haukilahdenkatu → Kalasatama (M),3,8
+2021-08-30,Itäkeskus (M) → Itäkeskus Metrovarikko,3,4
+2021-08-30,Itäkeskus Metrovarikko → Itäkeskus (M),3,4
+2021-08-30,Itälahdenkatu → Gyldenintie,5,9
+2021-08-30,Itämerentori → Tyynenmerenkatu,5,10
+2021-08-30,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",15,20
+2021-08-30,Kaisaniemenpuisto → Ympyrätalo,0,4
+2021-08-30,Laivalahden puistotie → Petter Wetterin tie,2,4
+2021-08-30,Länsisatamankuja → Itämerentori,5,1
+2021-08-30,Marian sairaala → Töölönlahdenkatu,2,4
+2021-08-30,Marjaniementie → Itäkeskus (M),2,1
+2021-08-30,Matinkartanontie → Suomenlahdentie,1,7
+2021-08-30,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",5,4
+2021-08-30,Pasilan asema → Töölöntulli,1,1
+2021-08-30,Tontunmäentie → Urheilupuisto (M),1,1
+2021-08-30,Töölönkatu → Eläinmuseo,0,1
+2021-08-30,Töölönlahdenkatu → Baana,3,5
+2021-08-30,Töölönlahdenkatu → Itämerentori,5,3
+2021-08-30,Töölönlahdenkatu → Salmisaarenranta,4,4
+2021-08-30,Urheilupuisto (M) → Orionintie,7,6
+2021-08-30,Vallikatu → Leppävaarankäytävä,2,2
+2021-08-30,Ympyrätalo → Kaisaniemenpuisto,5,5
+2021-08-31,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",3,4
+2021-08-31,Gyldenintie → Puistokaari,6,4
+2021-08-31,Haukilahdenkatu → Kalasatama (M),1,4
+2021-08-31,Itäkeskus (M) → Itäkeskus Metrovarikko,3,3
+2021-08-31,Itäkeskus Metrovarikko → Itäkeskus (M),3,2
+2021-08-31,Itälahdenkatu → Gyldenintie,3,6
+2021-08-31,Itämerentori → Tyynenmerenkatu,8,9
+2021-08-31,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",9,29
+2021-08-31,Kaisaniemenpuisto → Ympyrätalo,2,2
+2021-08-31,Laivalahden puistotie → Petter Wetterin tie,2,2
+2021-08-31,Länsisatamankuja → Itämerentori,4,4
+2021-08-31,Marian sairaala → Töölönlahdenkatu,1,3
+2021-08-31,Marjaniementie → Itäkeskus (M),3,1
+2021-08-31,Matinkartanontie → Suomenlahdentie,6,9
+2021-08-31,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,3
+2021-08-31,Pasilan asema → Töölöntulli,1,1
+2021-08-31,Tontunmäentie → Urheilupuisto (M),0,3
+2021-08-31,Töölönkatu → Eläinmuseo,0,2
+2021-08-31,Töölönlahdenkatu → Baana,4,5
+2021-08-31,Töölönlahdenkatu → Itämerentori,5,3
+2021-08-31,Töölönlahdenkatu → Salmisaarenranta,5,7
+2021-08-31,Urheilupuisto (M) → Orionintie,6,9
+2021-08-31,Vallikatu → Leppävaarankäytävä,3,2
+2021-08-31,Ympyrätalo → Kaisaniemenpuisto,2,1

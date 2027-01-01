@@ -1,0 +1,2413 @@
+day,team,opponent,venue,margin
+2000-02-20,England,Portugal,H,2
+2000-03-07,England,Norway,H,-3
+2000-03-07,Norway,England,A,3
+2000-03-12,Denmark,Sweden,N,-1
+2000-03-12,Finland,Norway,N,-2
+2000-03-12,Norway,Finland,N,2
+2000-03-14,Denmark,United States,N,-1
+2000-03-14,Finland,China,N,-3
+2000-03-14,Norway,Canada,N,1
+2000-03-16,Denmark,Portugal,A,2
+2000-03-16,Finland,Canada,N,-1
+2000-03-16,Norway,China,N,3
+2000-03-18,Denmark,Canada,N,-1
+2000-03-18,Finland,Portugal,A,3
+2000-03-18,Norway,United States,N,-1
+2000-04-01,Netherlands,Spain,H,-1
+2000-04-06,Germany,Italy,H,3
+2000-04-12,Denmark,Finland,H,2
+2000-04-12,Finland,Denmark,A,-2
+2000-04-15,France,Netherlands,H,1
+2000-04-15,Netherlands,France,A,-1
+2000-04-22,England,Portugal,A,0
+2000-04-29,Netherlands,Sweden,A,0
+2000-05-07,Norway,Portugal,H,5
+2000-05-11,Germany,Ukraine,A,5
+2000-05-13,England,Switzerland,H,1
+2000-05-17,Estonia,Belarus,H,-7
+2000-05-17,Netherlands,Sweden,H,-3
+2000-05-20,Finland,Russia,A,-3
+2000-05-21,France,Spain,A,1
+2000-05-24,Denmark,Serbia,A,8
+2000-06-01,Denmark,Finland,A,-1
+2000-06-01,Finland,Denmark,H,1
+2000-06-01,France,Sweden,H,2
+2000-06-04,England,Norway,A,-8
+2000-06-04,Norway,England,H,8
+2000-06-07,Iceland,Italy,A,-1
+2000-06-14,Denmark,Russia,A,-3
+2000-06-24,Norway,Switzerland,A,1
+2000-06-27,Estonia,Israel,H,-1
+2000-07-01,Finland,Serbia,H,2
+2000-08-17,Germany,Iceland,A,6
+2000-08-17,Iceland,Germany,H,-6
+2000-08-22,Iceland,Ukraine,H,-1
+2000-08-26,Estonia,Romania,A,-10
+2000-08-29,Estonia,Slovakia,A,-2
+2000-09-13,Germany,Australia,A,3
+2000-09-14,Norway,United States,N,-2
+2000-09-16,Germany,Brazil,N,1
+2000-09-17,Norway,Nigeria,N,2
+2000-09-19,Germany,Sweden,N,1
+2000-09-20,Norway,China,N,1
+2000-09-21,Iceland,Romania,A,0
+2000-09-24,Germany,Norway,N,-1
+2000-09-24,Norway,Germany,N,1
+2000-09-28,Germany,Brazil,N,2
+2000-09-28,Norway,United States,N,1
+2000-09-30,Iceland,Romania,H,8
+2000-10-14,Netherlands,Hungary,A,3
+2000-10-18,Finland,Sweden,A,-4
+2000-10-22,Denmark,Spain,A,5
+2000-10-30,England,Ukraine,A,1
+2000-11-05,Finland,Sweden,H,-3
+2000-11-18,Netherlands,Hungary,H,2
+2000-11-21,Denmark,Spain,H,2
+2000-11-28,England,Ukraine,H,2
+2001-01-11,France,Australia,A,-1
+2001-01-14,France,Australia,A,0
+2001-01-17,France,Australia,A,-1
+2001-03-11,Denmark,China,N,1
+2001-03-11,Finland,Norway,N,-4
+2001-03-11,Norway,Finland,N,4
+2001-03-13,Denmark,Finland,N,6
+2001-03-13,Finland,Denmark,N,-6
+2001-03-13,Norway,China,N,-2
+2001-03-15,Denmark,Norway,N,-1
+2001-03-15,Finland,China,N,-3
+2001-03-15,Norway,Denmark,N,1
+2001-03-17,Denmark,Sweden,N,-3
+2001-03-17,Finland,Portugal,A,2
+2001-03-17,Norway,United States,N,1
+2001-06-23,Germany,Sweden,H,2
+2001-06-24,England,Russia,N,0
+2001-06-25,Denmark,Italy,N,-1
+2001-06-25,France,Norway,N,-3
+2001-06-25,Norway,France,N,3
+2001-06-27,England,Sweden,N,-4
+2001-06-27,Germany,Russia,H,5
+2001-06-28,Denmark,France,N,1
+2001-06-28,France,Denmark,N,-1
+2001-06-28,Norway,Italy,N,0
+2001-06-30,England,Germany,A,-3
+2001-06-30,Germany,England,H,3
+2001-07-01,Denmark,Norway,N,1
+2001-07-01,France,Italy,N,2
+2001-07-01,Norway,Denmark,N,-1
+2001-07-04,Denmark,Sweden,N,-1
+2001-07-04,Germany,Norway,H,1
+2001-07-04,Norway,Germany,A,-1
+2001-07-07,Germany,Sweden,H,1
+2001-08-18,Iceland,Russia,H,0
+2001-09-04,Finland,Switzerland,A,-1
+2001-09-06,Estonia,Israel,H,-3
+2001-09-07,Germany,Japan,N,1
+2001-09-08,Denmark,Switzerland,H,4
+2001-09-08,Iceland,Italy,H,1
+2001-09-08,Norway,Ukraine,H,4
+2001-09-09,Finland,Sweden,A,-7
+2001-09-09,Germany,United States,A,-3
+2001-09-11,Norway,Czech Republic,H,5
+2001-09-23,Estonia,Poland,H,-5
+2001-09-27,England,Germany,A,-2
+2001-09-27,Germany,England,H,2
+2001-09-30,Denmark,Sweden,A,-3
+2001-09-30,Iceland,Spain,A,-5
+2001-10-13,Denmark,Finland,A,6
+2001-10-13,Estonia,Romania,A,-5
+2001-10-13,Finland,Denmark,H,-6
+2001-10-13,France,Norway,H,-3
+2001-10-13,Norway,France,A,3
+2001-10-16,Estonia,Croatia,A,-3
+2001-10-25,Germany,Portugal,H,9
+2001-10-28,France,Ukraine,A,2
+2001-11-04,England,Netherlands,H,0
+2001-11-04,Netherlands,England,A,0
+2001-11-17,France,Czech Republic,A,1
+2001-11-17,Germany,Netherlands,A,3
+2001-11-17,Netherlands,Germany,H,-3
+2001-11-24,England,Portugal,A,0
+2001-12-08,Netherlands,Portugal,A,-1
+2002-01-23,Germany,China,A,-1
+2002-01-23,Norway,United States,N,1
+2002-01-25,Germany,United States,N,0
+2002-01-25,Norway,China,A,3
+2002-01-27,Germany,Norway,N,2
+2002-01-27,Norway,Germany,N,-2
+2002-02-24,England,Portugal,H,3
+2002-03-01,Denmark,Germany,N,-3
+2002-03-01,England,Norway,N,-2
+2002-03-01,Finland,China,N,-3
+2002-03-01,Germany,Denmark,N,3
+2002-03-01,Norway,England,N,2
+2002-03-03,Denmark,Finland,N,2
+2002-03-03,England,United States,N,-2
+2002-03-03,Finland,Denmark,N,-2
+2002-03-03,Germany,China,N,-2
+2002-03-03,Norway,Sweden,N,0
+2002-03-05,Denmark,China,N,-1
+2002-03-05,England,Sweden,N,-3
+2002-03-05,Finland,Germany,N,-2
+2002-03-05,Germany,Finland,N,2
+2002-03-05,Norway,United States,N,1
+2002-03-07,Denmark,United States,N,-1
+2002-03-07,England,Scotland,N,3
+2002-03-07,Finland,Canada,N,3
+2002-03-07,Germany,Sweden,N,-1
+2002-03-07,Norway,China,N,-1
+2002-03-23,England,Netherlands,A,3
+2002-03-23,Netherlands,England,H,-3
+2002-03-24,Norway,Czech Republic,A,4
+2002-04-07,Estonia,Poland,A,-5
+2002-04-18,Estonia,Croatia,H,-3
+2002-04-18,Germany,Netherlands,H,6
+2002-04-18,Netherlands,Germany,A,-6
+2002-04-20,Denmark,Switzerland,A,3
+2002-04-20,France,Czech Republic,H,3
+2002-05-04,Germany,Portugal,A,8
+2002-05-05,Finland,Switzerland,H,1
+2002-05-09,France,Norway,A,-2
+2002-05-09,Norway,France,H,2
+2002-05-12,Norway,Ukraine,A,0
+2002-05-18,Iceland,Russia,A,0
+2002-05-19,England,Germany,H,-1
+2002-05-19,Germany,England,A,1
+2002-05-19,Netherlands,Portugal,H,3
+2002-05-26,Denmark,Finland,H,2
+2002-05-26,Finland,Denmark,A,-2
+2002-05-30,Iceland,Spain,H,3
+2002-06-01,France,Ukraine,H,1
+2002-06-04,Estonia,Israel,N,-3
+2002-06-08,Iceland,Italy,A,0
+2002-06-09,Denmark,Sweden,H,1
+2002-06-09,Estonia,Romania,H,-5
+2002-06-26,Finland,Sweden,H,-5
+2002-08-23,Denmark,France,A,-2
+2002-08-23,France,Denmark,H,2
+2002-09-15,Denmark,France,H,0
+2002-09-15,France,Denmark,A,0
+2002-09-16,England,Iceland,A,0
+2002-09-16,Iceland,England,H,0
+2002-09-22,England,Iceland,H,1
+2002-09-22,Iceland,England,A,-1
+2002-10-17,England,France,H,-1
+2002-10-17,France,England,A,1
+2002-11-16,England,France,A,-1
+2002-11-16,France,England,H,1
+2003-01-23,Germany,China,A,0
+2003-01-23,Norway,United States,N,-2
+2003-01-26,Germany,Norway,N,0
+2003-01-26,Norway,Germany,N,0
+2003-01-29,Germany,United States,N,-1
+2003-01-29,Norway,China,A,0
+2003-03-14,Denmark,France,N,-3
+2003-03-14,Finland,China,N,0
+2003-03-14,France,Denmark,N,3
+2003-03-14,Norway,Sweden,N,0
+2003-03-16,Denmark,Finland,N,0
+2003-03-16,Finland,Denmark,N,0
+2003-03-16,France,China,N,-3
+2003-03-16,Norway,United States,N,-1
+2003-03-18,Denmark,China,N,-1
+2003-03-18,Finland,France,N,-1
+2003-03-18,France,Finland,N,1
+2003-03-18,Norway,Canada,N,1
+2003-03-20,Denmark,Portugal,A,1
+2003-03-20,Finland,Sweden,N,-5
+2003-03-20,France,Norway,N,-1
+2003-03-20,Norway,France,N,1
+2003-03-26,Netherlands,Spain,H,-1
+2003-03-27,Germany,Scotland,H,5
+2003-05-11,France,Hungary,A,4
+2003-05-15,Netherlands,Norway,A,-2
+2003-05-15,Norway,Netherlands,H,2
+2003-05-17,Estonia,Belarus,A,-5
+2003-06-01,Finland,Switzerland,H,0
+2003-06-14,Iceland,Hungary,H,3
+2003-07-19,Finland,Italy,H,0
+2003-07-22,Estonia,Latvia,H,4
+2003-07-26,Estonia,Lithuania,H,0
+2003-08-09,Finland,Sweden,A,-1
+2003-08-09,Germany,Ukraine,A,2
+2003-08-09,Iceland,Russia,A,0
+2003-08-10,Estonia,Israel,H,-3
+2003-08-24,Estonia,Kazakhstan,H,1
+2003-08-28,Germany,Czech Republic,H,4
+2003-09-08,France,Iceland,H,2
+2003-09-08,Iceland,France,A,-2
+2003-09-11,Denmark,Norway,A,0
+2003-09-11,Norway,Denmark,H,0
+2003-09-13,Iceland,Poland,H,10
+2003-09-20,France,Norway,N,-2
+2003-09-20,Germany,Canada,N,3
+2003-09-20,Norway,France,N,2
+2003-09-24,France,South Korea,N,1
+2003-09-24,Germany,Japan,N,3
+2003-09-24,Norway,Brazil,N,-3
+2003-09-27,Finland,Serbia,A,1
+2003-09-27,France,Brazil,N,0
+2003-09-27,Germany,Argentina,N,5
+2003-09-27,Iceland,Poland,A,1
+2003-09-27,Norway,South Korea,N,6
+2003-10-01,Norway,United States,A,-1
+2003-10-02,Germany,Russia,N,6
+2003-10-05,Denmark,Belgium,A,5
+2003-10-05,Germany,United States,A,3
+2003-10-12,Germany,Sweden,N,1
+2003-10-18,Denmark,Netherlands,H,3
+2003-10-18,Netherlands,Denmark,A,-3
+2003-11-15,France,Poland,H,6
+2003-11-15,Germany,Portugal,H,13
+2003-11-16,Norway,Spain,A,2
+2003-11-20,Norway,Belgium,H,6
+2003-11-22,Netherlands,Belgium,H,3
+2004-02-07,Germany,Portugal,A,11
+2004-03-07,Norway,Belgium,A,5
+2004-03-14,Denmark,Sweden,N,-1
+2004-03-14,Finland,Norway,N,-3
+2004-03-14,France,United States,N,-4
+2004-03-14,Norway,Finland,N,3
+2004-03-16,Denmark,United States,N,-1
+2004-03-16,Finland,China,N,-4
+2004-03-16,France,Sweden,N,3
+2004-03-16,Norway,Italy,N,3
+2004-03-18,Denmark,France,N,-1
+2004-03-18,Finland,Italy,N,-1
+2004-03-18,France,Denmark,N,1
+2004-03-18,Norway,China,N,0
+2004-03-20,Denmark,Portugal,A,1
+2004-03-20,Finland,Wales,N,4
+2004-03-20,France,Italy,N,0
+2004-03-20,Norway,United States,N,-3
+2004-03-21,Netherlands,Spain,A,0
+2004-04-18,Denmark,Spain,A,1
+2004-04-24,Finland,Italy,A,0
+2004-04-24,France,Hungary,H,6
+2004-04-25,Netherlands,Belgium,A,3
+2004-04-28,Germany,Ukraine,H,6
+2004-05-02,Germany,Scotland,A,2
+2004-05-09,Estonia,Israel,A,-11
+2004-05-15,Finland,Serbia,H,4
+2004-05-16,France,Russia,A,3
+2004-05-22,Denmark,Spain,H,2
+2004-05-22,Netherlands,Norway,H,-2
+2004-05-22,Norway,Netherlands,A,2
+2004-05-27,Denmark,Norway,H,1
+2004-05-27,Norway,Denmark,A,-1
+2004-05-29,Iceland,Hungary,A,5
+2004-06-02,France,Iceland,A,3
+2004-06-02,Iceland,France,H,-3
+2004-08-11,Germany,China,N,8
+2004-08-17,Germany,Mexico,N,2
+2004-08-20,Germany,Nigeria,N,1
+2004-08-21,Estonia,Latvia,N,5
+2004-08-22,Estonia,Lithuania,A,1
+2004-08-22,Iceland,Russia,H,-2
+2004-08-23,Germany,United States,N,-1
+2004-08-26,Germany,Sweden,N,1
+2004-08-29,Estonia,Belarus,H,-2
+2004-09-04,Finland,Switzerland,A,2
+2004-09-19,Estonia,Kazakhstan,A,0
+2004-09-25,Germany,Czech Republic,A,5
+2004-09-26,Denmark,Belgium,H,6
+2004-09-26,France,Russia,H,-3
+2004-09-29,Denmark,Netherlands,A,4
+2004-09-29,Iceland,United States,A,-3
+2004-09-29,Netherlands,Denmark,H,-4
+2004-10-02,Finland,Sweden,H,0
+2004-10-02,Norway,Spain,H,2
+2004-10-03,France,Poland,A,4
+2004-10-16,Finland,Russia,H,1
+2004-10-20,Finland,Russia,A,2
+2004-11-03,Denmark,United States,A,0
+2004-11-06,Denmark,United States,A,2
+2004-11-10,Iceland,Norway,H,-5
+2004-11-10,Norway,Iceland,A,5
+2004-11-13,Iceland,Norway,A,-1
+2004-11-13,Norway,Iceland,H,1
+2005-01-28,Germany,Australia,N,-1
+2005-01-30,Germany,Russia,N,1
+2005-02-01,Germany,China,A,2
+2005-03-09,Denmark,Finland,N,3
+2005-03-09,England,Northern Ireland,N,4
+2005-03-09,Finland,Denmark,N,-3
+2005-03-09,France,United States,N,-1
+2005-03-09,Germany,Sweden,N,1
+2005-03-09,Norway,China,N,1
+2005-03-11,Denmark,France,N,-1
+2005-03-11,England,Portugal,A,4
+2005-03-11,Finland,United States,N,-3
+2005-03-11,France,Denmark,N,1
+2005-03-11,Germany,Norway,N,4
+2005-03-11,Norway,Germany,N,-4
+2005-03-13,Denmark,United States,N,-4
+2005-03-13,England,Mexico,N,5
+2005-03-13,Finland,France,N,-1
+2005-03-13,France,Finland,N,1
+2005-03-13,Germany,China,N,2
+2005-03-13,Norway,Sweden,N,0
+2005-03-15,Denmark,Norway,N,-1
+2005-03-15,England,China,N,0
+2005-03-15,Finland,Mexico,N,0
+2005-03-15,France,Sweden,N,1
+2005-03-15,Germany,United States,N,-1
+2005-03-15,Norway,Denmark,N,1
+2005-06-05,Denmark,Sweden,N,0
+2005-06-05,England,Finland,H,1
+2005-06-05,Finland,England,A,-1
+2005-06-06,France,Italy,N,2
+2005-06-06,Germany,Norway,N,1
+2005-06-06,Norway,Germany,N,-1
+2005-06-08,Denmark,England,A,1
+2005-06-08,England,Denmark,H,-1
+2005-06-08,Finland,Sweden,N,0
+2005-06-09,France,Norway,N,0
+2005-06-09,Germany,Italy,N,4
+2005-06-09,Norway,France,N,0
+2005-06-11,Denmark,Finland,N,-1
+2005-06-11,England,Sweden,H,-1
+2005-06-11,Finland,Denmark,N,1
+2005-06-12,France,Germany,N,-3
+2005-06-12,Germany,France,N,3
+2005-06-12,Norway,Italy,N,2
+2005-06-15,Finland,Germany,N,-3
+2005-06-15,Germany,Finland,N,3
+2005-06-16,Norway,Sweden,N,1
+2005-06-19,Germany,Norway,N,2
+2005-06-19,Norway,Germany,N,-2
+2005-08-21,Estonia,Israel,H,-3
+2005-08-21,Iceland,Belarus,H,3
+2005-08-27,Denmark,Poland,A,4
+2005-08-27,Norway,Ukraine,H,3
+2005-08-28,Iceland,Sweden,A,0
+2005-08-30,Estonia,Lithuania,N,3
+2005-08-31,Estonia,Latvia,A,-1
+2005-08-31,Finland,Belgium,A,3
+2005-09-01,England,Austria,A,3
+2005-09-24,Estonia,Moldova,A,-2
+2005-09-24,Finland,Poland,H,2
+2005-09-24,France,Netherlands,H,-1
+2005-09-24,Iceland,Czech Republic,A,-1
+2005-09-24,Netherlands,France,A,1
+2005-09-24,Norway,Serbia,A,4
+2005-09-25,Denmark,Belgium,H,3
+2005-09-25,Germany,Russia,H,4
+2005-10-20,Germany,Scotland,H,4
+2005-10-27,England,Hungary,A,13
+2005-10-29,Netherlands,Austria,A,1
+2005-10-29,Norway,Italy,H,1
+2005-10-30,Finland,Spain,H,-1
+2005-11-05,France,Austria,A,2
+2005-11-09,France,Hungary,H,2
+2005-11-10,Denmark,Spain,A,0
+2005-11-12,Germany,Switzerland,H,4
+2005-11-17,England,Netherlands,A,1
+2005-11-17,Netherlands,England,H,-1
+2006-01-18,France,China,A,0
+2006-01-18,Norway,United States,N,-2
+2006-01-20,France,United States,N,0
+2006-01-20,Norway,China,A,-2
+2006-01-22,France,Norway,N,0
+2006-01-22,Norway,France,N,0
+2006-03-09,Denmark,France,N,0
+2006-03-09,Finland,Germany,N,-5
+2006-03-09,France,Denmark,N,0
+2006-03-09,Germany,Finland,N,5
+2006-03-09,Norway,Sweden,N,0
+2006-03-11,Denmark,United States,N,-5
+2006-03-11,Finland,Norway,N,0
+2006-03-11,France,China,N,1
+2006-03-11,Germany,Sweden,N,3
+2006-03-11,Norway,Finland,N,0
+2006-03-13,Denmark,China,N,-6
+2006-03-13,Finland,Sweden,N,-3
+2006-03-13,France,United States,N,-3
+2006-03-13,Germany,Norway,N,1
+2006-03-13,Norway,Germany,N,-1
+2006-03-15,Denmark,Republic of Ireland,N,4
+2006-03-15,Finland,Mexico,N,1
+2006-03-15,France,Sweden,N,-1
+2006-03-15,Germany,United States,N,0
+2006-03-15,Norway,China,N,1
+2006-03-25,Netherlands,Hungary,A,5
+2006-03-25,Norway,Greece,A,3
+2006-03-26,Denmark,Belgium,A,2
+2006-03-26,England,France,H,0
+2006-03-26,France,England,A,0
+2006-04-20,England,Austria,H,4
+2006-04-22,Finland,Poland,A,4
+2006-04-22,France,Hungary,A,5
+2006-04-23,Estonia,Wales,A,0
+2006-04-27,Denmark,Spain,H,5
+2006-05-06,Finland,Belgium,H,3
+2006-05-06,Iceland,Belarus,A,1
+2006-05-07,Denmark,Poland,H,2
+2006-05-07,Estonia,Israel,A,-1
+2006-05-10,Germany,Republic of Ireland,H,1
+2006-05-10,Norway,Serbia,H,3
+2006-05-11,England,Hungary,H,2
+2006-05-11,Finland,Spain,A,0
+2006-05-13,France,Netherlands,A,2
+2006-05-13,Netherlands,France,H,-2
+2006-06-09,Estonia,Latvia,H,5
+2006-06-11,Estonia,Lithuania,H,1
+2006-06-18,Estonia,Moldova,H,1
+2006-06-18,Iceland,Portugal,H,3
+2006-06-20,Norway,Greece,H,4
+2006-08-19,Iceland,Czech Republic,H,-2
+2006-08-26,Denmark,Finland,A,-1
+2006-08-26,Estonia,Wales,H,-7
+2006-08-26,Finland,Denmark,H,1
+2006-08-26,Germany,Republic of Ireland,A,3
+2006-08-26,Iceland,Sweden,H,-4
+2006-08-27,Norway,Ukraine,A,0
+2006-08-30,Germany,Switzerland,A,6
+2006-08-31,England,Netherlands,H,4
+2006-08-31,Netherlands,England,A,-4
+2006-09-20,Netherlands,Austria,H,4
+2006-09-23,France,Austria,H,1
+2006-09-23,Germany,Scotland,A,5
+2006-09-23,Norway,Italy,A,1
+2006-09-24,Netherlands,Hungary,H,4
+2006-09-27,Denmark,Finland,H,1
+2006-09-27,Finland,Denmark,A,-1
+2006-09-27,Germany,Russia,A,1
+2006-09-28,Iceland,Portugal,A,6
+2006-09-30,England,France,A,0
+2006-09-30,France,England,H,0
+2006-10-08,Iceland,United States,A,-1
+2006-10-29,Denmark,United States,N,0
+2006-10-29,Netherlands,Australia,N,-1
+2006-10-31,Denmark,Netherlands,N,1
+2006-10-31,Netherlands,Denmark,N,-1
+2006-11-02,Denmark,Australia,N,1
+2006-11-02,Netherlands,United States,N,-2
+2006-11-18,Estonia,Bulgaria,N,-5
+2006-11-20,Estonia,Azerbaijan,N,-1
+2006-11-23,Estonia,Romania,A,-5
+2007-01-26,England,China,A,-2
+2007-01-26,Germany,United States,N,0
+2007-01-28,England,United States,N,0
+2007-01-28,Germany,China,A,0
+2007-01-30,England,Germany,N,0
+2007-01-30,Germany,England,N,0
+2007-03-07,Denmark,France,N,4
+2007-03-07,Finland,Sweden,N,-3
+2007-03-07,France,Denmark,N,-4
+2007-03-07,Germany,Norway,N,-1
+2007-03-07,Iceland,Italy,N,-1
+2007-03-07,Norway,Germany,N,1
+2007-03-09,Denmark,Norway,N,1
+2007-03-09,Finland,United States,N,-1
+2007-03-09,France,Germany,N,1
+2007-03-09,Germany,France,N,-1
+2007-03-09,Iceland,Republic of Ireland,N,0
+2007-03-09,Norway,Denmark,N,-1
+2007-03-12,Denmark,Germany,N,-3
+2007-03-12,Finland,China,N,2
+2007-03-12,France,Norway,N,1
+2007-03-12,Germany,Denmark,N,3
+2007-03-12,Iceland,Portugal,A,4
+2007-03-12,Norway,France,N,-1
+2007-03-14,Denmark,United States,N,-2
+2007-03-14,Finland,Norway,N,-2
+2007-03-14,France,Sweden,N,-2
+2007-03-14,Germany,Italy,N,-1
+2007-03-14,Iceland,China,N,3
+2007-03-14,Norway,Finland,N,2
+2007-04-11,France,Greece,H,6
+2007-04-12,Germany,Netherlands,H,4
+2007-04-12,Netherlands,Germany,A,-4
+2007-05-09,Netherlands,Switzerland,A,0
+2007-05-10,Germany,Wales,A,6
+2007-05-13,England,Northern Ireland,H,4
+2007-05-26,Estonia,Latvia,N,4
+2007-05-27,Estonia,Lithuania,A,-4
+2007-05-30,France,Slovenia,H,6
+2007-05-31,Iceland,Greece,A,3
+2007-06-16,France,Iceland,A,-1
+2007-06-16,Iceland,France,H,1
+2007-06-17,Norway,Israel,A,3
+2007-06-21,Iceland,Serbia,H,5
+2007-06-21,Norway,Austria,H,3
+2007-08-22,Germany,Switzerland,H,7
+2007-08-26,Iceland,Slovenia,A,-1
+2007-08-26,Netherlands,Wales,H,1
+2007-09-10,Germany,Argentina,N,11
+2007-09-11,England,Japan,N,0
+2007-09-12,Denmark,China,A,-1
+2007-09-12,Norway,Canada,N,1
+2007-09-14,England,Germany,N,0
+2007-09-14,Germany,England,N,0
+2007-09-15,Denmark,New Zealand,N,2
+2007-09-15,Norway,Australia,N,0
+2007-09-17,England,Argentina,N,5
+2007-09-17,Germany,Japan,N,2
+2007-09-20,Denmark,Brazil,N,-1
+2007-09-20,Norway,Ghana,N,5
+2007-09-22,England,United States,N,-3
+2007-09-22,Germany,North Korea,N,3
+2007-09-23,Norway,China,A,1
+2007-09-26,Germany,Norway,N,3
+2007-09-26,Norway,Germany,N,-3
+2007-09-30,Germany,Brazil,N,2
+2007-09-30,Norway,United States,N,-3
+2007-10-27,Denmark,Portugal,H,4
+2007-10-27,England,Belarus,H,4
+2007-10-27,France,Serbia,A,8
+2007-10-27,Norway,Russia,H,3
+2007-10-28,Germany,Belgium,H,3
+2007-10-31,Denmark,Scotland,A,1
+2007-10-31,France,Slovenia,A,2
+2007-11-01,Germany,Netherlands,A,1
+2007-11-01,Netherlands,Germany,H,-1
+2007-11-08,Denmark,Sweden,H,-2
+2007-11-25,England,Spain,H,1
+2007-11-28,Denmark,Sweden,A,-2
+2008-01-16,Finland,China,A,-2
+2008-01-18,Finland,United States,N,-3
+2008-01-20,Finland,Canada,N,0
+2008-02-20,Netherlands,Wales,A,1
+2008-03-05,Denmark,Germany,N,1
+2008-03-05,Finland,Sweden,N,-2
+2008-03-05,Germany,Denmark,N,-1
+2008-03-05,Iceland,Poland,N,2
+2008-03-05,Netherlands,Japan,N,-2
+2008-03-05,Norway,Italy,N,2
+2008-03-06,England,Northern Ireland,A,2
+2008-03-07,Denmark,Sweden,N,1
+2008-03-07,Finland,Germany,N,-3
+2008-03-07,Germany,Finland,N,3
+2008-03-07,Iceland,Republic of Ireland,N,3
+2008-03-07,Netherlands,Scotland,N,1
+2008-03-07,Norway,China,N,2
+2008-03-10,Denmark,Finland,N,1
+2008-03-10,Finland,Denmark,N,-1
+2008-03-10,Germany,Sweden,N,2
+2008-03-10,Iceland,Portugal,A,3
+2008-03-10,Norway,United States,N,-4
+2008-03-12,Denmark,United States,N,-1
+2008-03-12,Finland,Iceland,N,-3
+2008-03-12,Germany,Norway,N,-2
+2008-03-12,Iceland,Finland,N,3
+2008-03-12,Netherlands,Japan,N,-1
+2008-03-12,Norway,Germany,N,2
+2008-03-20,England,Czech Republic,H,0
+2008-04-23,Denmark,Slovakia,A,3
+2008-04-23,France,Greece,A,5
+2008-04-23,Netherlands,Belgium,A,0
+2008-04-27,Denmark,Scotland,H,1
+2008-05-03,Norway,Israel,H,7
+2008-05-07,Germany,Belgium,A,5
+2008-05-07,Norway,Poland,H,3
+2008-05-08,Denmark,Portugal,A,4
+2008-05-08,England,Belarus,A,5
+2008-05-08,France,Serbia,H,2
+2008-05-28,Denmark,Slovakia,H,5
+2008-05-28,Iceland,Serbia,A,4
+2008-05-29,Germany,Wales,H,4
+2008-06-21,Iceland,Slovenia,H,5
+2008-06-21,Norway,Austria,A,4
+2008-06-22,Denmark,Ukraine,A,-1
+2008-06-25,Norway,Poland,A,3
+2008-06-26,Iceland,Greece,H,7
+2008-07-02,Norway,United States,H,-4
+2008-07-25,Estonia,Latvia,A,1
+2008-07-26,Estonia,Lithuania,N,4
+2008-08-06,Germany,Brazil,N,0
+2008-08-06,Norway,United States,N,2
+2008-08-09,Germany,Nigeria,N,1
+2008-08-09,Norway,New Zealand,N,1
+2008-08-12,Germany,North Korea,N,1
+2008-08-12,Norway,Japan,N,-4
+2008-08-15,Germany,Sweden,N,2
+2008-08-15,Norway,Brazil,N,-1
+2008-08-18,Germany,Brazil,N,-3
+2008-08-21,Germany,Japan,N,2
+2008-08-30,Netherlands,Switzerland,H,0
+2008-09-27,France,Iceland,H,1
+2008-09-27,Iceland,France,A,-1
+2008-09-27,Netherlands,Belgium,H,3
+2008-09-28,England,Czech Republic,A,4
+2008-10-01,Denmark,Ukraine,H,1
+2008-10-01,Germany,Switzerland,A,3
+2008-10-02,England,Spain,A,0
+2008-10-02,Norway,Russia,A,0
+2008-10-25,Netherlands,Spain,A,2
+2008-10-26,Iceland,Republic of Ireland,A,0
+2008-10-30,Iceland,Republic of Ireland,H,3
+2008-10-30,Netherlands,Spain,H,2
+2009-01-10,Finland,South Korea,N,-4
+2009-01-12,Finland,China,A,-1
+2009-01-14,Finland,New Zealand,N,2
+2009-03-04,Denmark,United States,N,-2
+2009-03-04,Finland,Germany,N,-2
+2009-03-04,Germany,Finland,N,2
+2009-03-04,Iceland,Norway,N,2
+2009-03-04,Norway,Iceland,N,-2
+2009-03-05,England,South Africa,N,6
+2009-03-05,France,Scotland,N,2
+2009-03-05,Netherlands,Russia,N,1
+2009-03-06,Denmark,Norway,N,2
+2009-03-06,Finland,Sweden,N,-1
+2009-03-06,Germany,China,N,3
+2009-03-06,Iceland,United States,N,-1
+2009-03-06,Norway,Denmark,N,-2
+2009-03-07,England,France,N,0
+2009-03-07,France,England,N,0
+2009-03-07,Netherlands,Canada,N,-1
+2009-03-09,Denmark,Iceland,N,2
+2009-03-09,Finland,China,N,-1
+2009-03-09,Germany,Sweden,N,-1
+2009-03-09,Iceland,Denmark,N,-2
+2009-03-09,Norway,United States,N,-1
+2009-03-10,England,Scotland,N,3
+2009-03-10,France,South Africa,N,1
+2009-03-10,Netherlands,New Zealand,N,-2
+2009-03-11,Denmark,Germany,N,1
+2009-03-11,Finland,Portugal,A,0
+2009-03-11,Germany,Denmark,N,-1
+2009-03-11,Iceland,China,N,-1
+2009-03-11,Norway,Austria,N,2
+2009-03-12,England,Canada,N,2
+2009-03-12,France,New Zealand,N,0
+2009-03-12,Netherlands,South Africa,N,5
+2009-04-24,Estonia,Latvia,H,5
+2009-04-26,Estonia,Lithuania,H,1
+2009-08-15,Iceland,Serbia,H,5
+2009-08-23,Denmark,Finland,A,-1
+2009-08-23,Finland,Denmark,H,1
+2009-08-23,Netherlands,Ukraine,N,2
+2009-08-24,France,Iceland,N,2
+2009-08-24,Germany,Norway,N,4
+2009-08-24,Iceland,France,N,-2
+2009-08-24,Norway,Germany,N,-4
+2009-08-25,England,Italy,N,-1
+2009-08-26,Denmark,Ukraine,N,1
+2009-08-26,Finland,Netherlands,H,1
+2009-08-26,Netherlands,Finland,A,-1
+2009-08-27,France,Germany,N,-4
+2009-08-27,Germany,France,N,4
+2009-08-27,Iceland,Norway,N,-1
+2009-08-27,Norway,Iceland,N,1
+2009-08-28,England,Russia,N,1
+2009-08-29,Denmark,Netherlands,N,-1
+2009-08-29,Finland,Ukraine,H,-1
+2009-08-29,Netherlands,Denmark,N,1
+2009-08-30,France,Norway,N,0
+2009-08-30,Germany,Iceland,N,1
+2009-08-30,Iceland,Germany,N,-1
+2009-08-30,Norway,France,N,0
+2009-08-31,England,Sweden,N,0
+2009-09-03,England,Finland,A,1
+2009-09-03,Finland,England,H,-1
+2009-09-03,France,Netherlands,N,0
+2009-09-03,Netherlands,France,N,0
+2009-09-04,Germany,Italy,N,1
+2009-09-04,Norway,Sweden,N,2
+2009-09-06,England,Netherlands,N,1
+2009-09-06,Netherlands,England,N,-1
+2009-09-07,Germany,Norway,N,2
+2009-09-07,Norway,Germany,N,-2
+2009-09-10,England,Germany,N,-4
+2009-09-10,Germany,England,N,4
+2009-09-17,Estonia,Iceland,A,-12
+2009-09-17,Iceland,Estonia,H,12
+2009-09-19,Finland,Armenia,A,4
+2009-09-23,Denmark,Greece,A,6
+2009-09-23,France,Croatia,A,7
+2009-10-24,Denmark,Georgia,H,15
+2009-10-24,Finland,Slovenia,A,3
+2009-10-24,France,Iceland,H,2
+2009-10-24,Iceland,France,A,-2
+2009-10-24,Netherlands,Norway,A,-3
+2009-10-24,Norway,Netherlands,H,3
+2009-10-25,England,Malta,H,8
+2009-10-28,Denmark,Bulgaria,A,0
+2009-10-28,Estonia,France,A,-12
+2009-10-28,Finland,Portugal,A,1
+2009-10-28,France,Estonia,H,12
+2009-10-28,Iceland,Northern Ireland,A,1
+2009-10-28,Norway,Slovakia,H,1
+2009-10-29,Netherlands,North Macedonia,H,12
+2009-11-21,Finland,Armenia,H,7
+2009-11-21,France,Serbia,A,2
+2009-11-21,Netherlands,Belarus,H,0
+2009-11-26,England,Turkey,A,3
+2010-02-24,Denmark,Germany,N,-4
+2010-02-24,England,South Africa,N,1
+2010-02-24,Finland,China,N,0
+2010-02-24,Germany,Denmark,N,4
+2010-02-24,Iceland,United States,N,-2
+2010-02-24,Netherlands,Scotland,N,3
+2010-02-24,Norway,Sweden,N,0
+2010-02-26,Denmark,China,N,-2
+2010-02-26,Finland,Germany,N,-7
+2010-02-26,Germany,Finland,N,7
+2010-02-26,Iceland,Sweden,N,-4
+2010-02-26,Netherlands,New Zealand,N,0
+2010-02-26,Norway,United States,N,-1
+2010-02-27,England,Canada,N,-1
+2010-03-01,Denmark,Finland,N,1
+2010-03-01,England,Switzerland,N,0
+2010-03-01,Finland,Denmark,N,-1
+2010-03-01,Germany,China,N,5
+2010-03-01,Iceland,Norway,N,-1
+2010-03-01,Netherlands,Italy,N,0
+2010-03-01,Norway,Iceland,N,1
+2010-03-03,Denmark,Norway,N,1
+2010-03-03,England,Italy,N,1
+2010-03-03,Finland,Romania,N,-1
+2010-03-03,Germany,United States,N,-1
+2010-03-03,Iceland,Portugal,A,3
+2010-03-03,Netherlands,Switzerland,N,4
+2010-03-03,Norway,Denmark,N,-1
+2010-03-25,England,Austria,H,3
+2010-03-27,Denmark,Bulgaria,H,9
+2010-03-27,Estonia,Croatia,A,3
+2010-03-27,France,Northern Ireland,H,6
+2010-03-27,Iceland,Serbia,A,2
+2010-03-27,Netherlands,Slovakia,H,2
+2010-03-27,Norway,North Macedonia,H,14
+2010-03-30,Norway,Belarus,A,5
+2010-03-31,Estonia,Serbia,A,-4
+2010-03-31,Finland,Italy,A,0
+2010-03-31,France,Northern Ireland,A,4
+2010-03-31,Iceland,Croatia,A,3
+2010-04-01,Denmark,Georgia,A,7
+2010-04-01,England,Spain,H,1
+2010-04-01,Netherlands,Slovakia,A,1
+2010-04-22,Netherlands,North Macedonia,A,7
+2010-05-15,Estonia,Latvia,N,6
+2010-05-16,Estonia,Lithuania,A,2
+2010-05-20,England,Malta,A,6
+2010-06-05,Estonia,Northern Ireland,H,1
+2010-06-19,Denmark,Greece,H,7
+2010-06-19,England,Spain,A,0
+2010-06-19,Estonia,Serbia,H,1
+2010-06-19,Finland,Portugal,H,3
+2010-06-19,Iceland,Northern Ireland,H,2
+2010-06-19,Netherlands,Norway,H,0
+2010-06-19,Norway,Netherlands,A,0
+2010-06-20,France,Croatia,H,3
+2010-06-22,Iceland,Croatia,H,3
+2010-06-23,Estonia,France,H,-6
+2010-06-23,Finland,Italy,H,-2
+2010-06-23,France,Estonia,A,6
+2010-06-23,Norway,Belarus,H,3
+2010-06-24,Denmark,Scotland,A,1
+2010-07-24,Estonia,Northern Ireland,A,-3
+2010-07-29,England,Turkey,H,3
+2010-08-21,England,Austria,A,4
+2010-08-21,France,Iceland,A,1
+2010-08-21,Iceland,France,H,-1
+2010-08-21,Netherlands,Belarus,A,4
+2010-08-21,Norway,Slovakia,A,4
+2010-08-22,Estonia,Croatia,H,0
+2010-08-25,Denmark,Scotland,H,0
+2010-08-25,Estonia,Iceland,H,-5
+2010-08-25,Finland,Slovenia,H,3
+2010-08-25,France,Serbia,H,7
+2010-08-25,Iceland,Estonia,A,5
+2010-08-25,Norway,North Macedonia,A,7
+2010-09-11,Denmark,Sweden,A,-1
+2010-09-11,France,Italy,H,0
+2010-09-11,Norway,Ukraine,A,1
+2010-09-12,England,Switzerland,H,2
+2010-09-15,France,Italy,A,1
+2010-09-15,Norway,Ukraine,H,2
+2010-09-16,Denmark,Sweden,H,0
+2010-09-16,England,Switzerland,A,1
+2010-10-03,Denmark,Switzerland,H,-2
+2010-10-07,Denmark,Switzerland,A,0
+2010-10-19,England,South Korea,A,0
+2010-10-21,England,New Zealand,N,0
+2010-12-09,Netherlands,Canada,N,-5
+2010-12-12,Netherlands,Brazil,A,-1
+2010-12-15,Netherlands,Mexico,N,2
+2010-12-19,Netherlands,Mexico,N,1
+2011-03-02,Denmark,China,N,1
+2011-03-02,England,Italy,N,2
+2011-03-02,Finland,Norway,N,-1
+2011-03-02,France,Switzerland,N,2
+2011-03-02,Iceland,Sweden,N,1
+2011-03-02,Netherlands,New Zealand,N,3
+2011-03-02,Norway,Finland,N,1
+2011-03-04,Denmark,Sweden,N,-2
+2011-03-04,England,Scotland,N,-2
+2011-03-04,Finland,Japan,N,-5
+2011-03-04,France,Netherlands,N,-1
+2011-03-04,Iceland,China,N,1
+2011-03-04,Netherlands,France,N,1
+2011-03-04,Norway,United States,N,-2
+2011-03-07,Denmark,Iceland,N,-1
+2011-03-07,England,Canada,N,-2
+2011-03-07,Finland,United States,N,-4
+2011-03-07,France,New Zealand,N,3
+2011-03-07,Iceland,Denmark,N,1
+2011-03-07,Netherlands,Switzerland,N,6
+2011-03-07,Norway,Japan,N,-1
+2011-03-09,Denmark,Norway,N,0
+2011-03-09,England,South Korea,N,2
+2011-03-09,Finland,Portugal,A,-1
+2011-03-09,France,Scotland,N,3
+2011-03-09,Iceland,United States,N,-2
+2011-03-09,Netherlands,Canada,N,-1
+2011-03-09,Norway,Denmark,N,0
+2011-05-13,Estonia,Latvia,A,-2
+2011-05-14,Estonia,Lithuania,N,3
+2011-05-19,Iceland,Bulgaria,H,6
+2011-06-15,Denmark,Colombia,N,0
+2011-06-18,Denmark,Wales,N,3
+2011-06-20,Denmark,New Zealand,N,1
+2011-06-26,France,Nigeria,N,1
+2011-06-26,Germany,Canada,H,1
+2011-06-27,England,Mexico,N,0
+2011-06-29,Norway,Equatorial Guinea,N,1
+2011-06-30,France,Canada,N,4
+2011-06-30,Germany,Nigeria,H,1
+2011-07-01,England,New Zealand,N,1
+2011-07-03,Norway,Brazil,N,-3
+2011-07-05,England,Japan,N,2
+2011-07-05,France,Germany,A,-2
+2011-07-05,Germany,France,H,2
+2011-07-06,Norway,Australia,N,-1
+2011-07-09,England,France,N,0
+2011-07-09,France,England,N,0
+2011-07-09,Germany,Japan,H,-1
+2011-07-13,France,United States,N,-2
+2011-07-16,France,Sweden,N,-1
+2011-08-25,Estonia,Belarus,A,-1
+2011-09-14,France,Israel,A,5
+2011-09-17,England,Serbia,A,0
+2011-09-17,Germany,Switzerland,H,3
+2011-09-17,Iceland,Norway,H,2
+2011-09-17,Norway,Iceland,A,-2
+2011-09-18,Estonia,Ukraine,H,-3
+2011-09-21,Denmark,Armenia,A,5
+2011-09-21,Iceland,Belgium,H,0
+2011-09-21,Netherlands,Serbia,H,6
+2011-09-21,Norway,Hungary,H,6
+2011-09-22,England,Slovenia,H,4
+2011-09-22,France,Republic of Ireland,A,2
+2011-10-22,Denmark,Austria,H,3
+2011-10-22,Estonia,Finland,A,-6
+2011-10-22,Finland,Estonia,H,6
+2011-10-22,France,Wales,A,3
+2011-10-22,Germany,Romania,A,3
+2011-10-22,Iceland,Hungary,A,1
+2011-10-22,Netherlands,Croatia,A,3
+2011-10-26,Denmark,Portugal,A,3
+2011-10-26,Estonia,Slovakia,A,-2
+2011-10-26,France,Israel,H,5
+2011-10-26,Iceland,Northern Ireland,A,2
+2011-10-26,Norway,Belgium,A,1
+2011-10-27,England,Netherlands,A,0
+2011-10-27,Finland,Belarus,A,0
+2011-10-27,Netherlands,England,H,0
+2011-11-19,Germany,Kazakhstan,H,17
+2011-11-19,Netherlands,Slovenia,A,2
+2011-11-19,Norway,Northern Ireland,A,-2
+2011-11-23,Denmark,Armenia,H,11
+2011-11-23,England,Serbia,H,2
+2011-11-24,Germany,Spain,A,0
+2011-11-24,Netherlands,Croatia,H,2
+2011-12-08,Denmark,Chile,N,4
+2011-12-11,Denmark,Italy,N,0
+2011-12-15,Denmark,Brazil,A,1
+2012-02-15,Germany,Turkey,A,5
+2012-02-28,England,Finland,N,2
+2012-02-28,Finland,England,N,-2
+2012-02-28,France,Switzerland,N,3
+2012-02-28,Netherlands,Italy,N,1
+2012-02-29,Denmark,United States,N,-5
+2012-02-29,Germany,Iceland,N,1
+2012-02-29,Iceland,Germany,N,-1
+2012-02-29,Norway,Japan,N,-1
+2012-03-01,England,Switzerland,N,1
+2012-03-01,Finland,France,N,-1
+2012-03-01,France,Finland,N,1
+2012-03-01,Netherlands,Scotland,N,-1
+2012-03-02,Denmark,Japan,N,-2
+2012-03-02,Germany,China,N,1
+2012-03-02,Iceland,Sweden,N,-3
+2012-03-02,Norway,United States,N,-1
+2012-03-04,England,France,N,-3
+2012-03-04,Finland,Switzerland,N,2
+2012-03-04,France,England,N,3
+2012-03-04,Netherlands,Canada,N,-1
+2012-03-05,Denmark,Norway,N,1
+2012-03-05,Germany,Sweden,N,4
+2012-03-05,Iceland,China,N,1
+2012-03-05,Norway,Denmark,N,-1
+2012-03-06,England,Italy,N,-2
+2012-03-06,Finland,South Korea,N,0
+2012-03-06,France,Canada,N,2
+2012-03-06,Netherlands,New Zealand,N,0
+2012-03-07,Denmark,Iceland,N,2
+2012-03-07,Germany,Japan,N,1
+2012-03-07,Iceland,Denmark,N,-2
+2012-03-07,Norway,Wales,N,3
+2012-03-31,England,Croatia,A,6
+2012-03-31,Finland,Slovakia,A,1
+2012-03-31,France,Scotland,H,2
+2012-03-31,Germany,Spain,H,5
+2012-03-31,Norway,Bulgaria,A,3
+2012-04-04,Denmark,Czech Republic,A,2
+2012-04-04,France,Wales,H,4
+2012-04-04,Iceland,Belgium,A,-1
+2012-04-04,Norway,Hungary,A,5
+2012-04-05,Estonia,Ukraine,A,-5
+2012-04-05,Finland,Slovakia,H,2
+2012-04-05,Germany,Switzerland,A,6
+2012-04-05,Netherlands,Slovenia,H,2
+2012-05-31,Germany,Romania,H,5
+2012-06-08,Estonia,Lithuania,H,3
+2012-06-10,Estonia,Latvia,H,6
+2012-06-16,Estonia,Belarus,H,-2
+2012-06-16,Finland,Ukraine,A,1
+2012-06-16,Iceland,Hungary,H,3
+2012-06-16,Norway,Bulgaria,H,11
+2012-06-17,England,Netherlands,H,1
+2012-06-17,Netherlands,England,A,-1
+2012-06-20,Denmark,Czech Republic,H,1
+2012-06-20,Finland,Belarus,H,4
+2012-06-20,Netherlands,Serbia,A,4
+2012-06-20,Norway,Northern Ireland,H,2
+2012-06-21,England,Slovenia,A,4
+2012-06-21,Iceland,Bulgaria,A,10
+2012-07-25,France,United States,N,-2
+2012-07-28,France,North Korea,N,5
+2012-07-31,France,Colombia,N,1
+2012-08-03,France,Sweden,N,1
+2012-08-06,France,Japan,N,-1
+2012-08-09,France,Canada,N,-1
+2012-08-25,Estonia,Slovakia,H,-2
+2012-09-15,Denmark,Austria,A,-2
+2012-09-15,Estonia,Finland,H,-5
+2012-09-15,Finland,Estonia,A,5
+2012-09-15,France,Republic of Ireland,H,4
+2012-09-15,Germany,Kazakhstan,A,7
+2012-09-15,Iceland,Northern Ireland,H,2
+2012-09-15,Norway,Belgium,H,1
+2012-09-19,Denmark,Portugal,H,2
+2012-09-19,England,Croatia,H,3
+2012-09-19,Finland,Ukraine,H,-1
+2012-09-19,France,Scotland,A,5
+2012-09-19,Germany,Turkey,H,10
+2012-09-19,Iceland,Norway,A,-1
+2012-09-19,Norway,Iceland,H,1
+2012-10-20,Iceland,Ukraine,A,1
+2012-10-21,Germany,United States,A,0
+2012-10-24,Germany,United States,A,0
+2012-10-25,Iceland,Ukraine,H,1
+2012-12-09,Denmark,Mexico,N,5
+2012-12-13,Denmark,Portugal,N,0
+2012-12-16,Denmark,Brazil,A,-1
+2012-12-18,Denmark,Brazil,A,0
+2012-12-19,Denmark,Brazil,A,0
+2013-01-12,Norway,South Korea,N,2
+2013-01-14,Norway,China,A,1
+2013-01-16,Norway,Canada,N,0
+2013-03-06,Denmark,Germany,N,0
+2013-03-06,England,Italy,N,2
+2013-03-06,Finland,Netherlands,N,0
+2013-03-06,Germany,Denmark,N,0
+2013-03-06,Iceland,United States,N,-3
+2013-03-06,Netherlands,Finland,N,0
+2013-03-06,Norway,Japan,N,2
+2013-03-08,Denmark,Norway,N,0
+2013-03-08,England,Scotland,N,0
+2013-03-08,Finland,Canada,N,-1
+2013-03-08,Germany,Japan,N,1
+2013-03-08,Iceland,Sweden,N,-5
+2013-03-08,Netherlands,Switzerland,N,0
+2013-03-08,Norway,Denmark,N,0
+2013-03-11,Denmark,Japan,N,-2
+2013-03-11,England,New Zealand,N,2
+2013-03-11,Finland,Switzerland,N,-1
+2013-03-11,Germany,Norway,N,2
+2013-03-11,Iceland,China,N,-1
+2013-03-11,Netherlands,Canada,N,-1
+2013-03-11,Norway,Germany,N,-2
+2013-03-13,Denmark,Mexico,N,3
+2013-03-13,England,Canada,N,1
+2013-03-13,Finland,Republic of Ireland,N,1
+2013-03-13,Germany,United States,N,-2
+2013-03-13,Iceland,Hungary,N,3
+2013-03-13,Netherlands,Scotland,N,-1
+2013-03-13,Norway,Sweden,N,0
+2013-04-05,Germany,United States,H,0
+2013-04-09,Netherlands,United States,H,-2
+2013-07-10,Denmark,Sweden,A,0
+2013-07-10,Finland,Italy,N,0
+2013-07-11,Germany,Netherlands,N,0
+2013-07-11,Iceland,Norway,N,0
+2013-07-11,Netherlands,Germany,N,0
+2013-07-11,Norway,Iceland,N,0
+2013-07-12,England,Spain,N,-1
+2013-07-12,France,Russia,N,2
+2013-07-13,Denmark,Italy,N,-1
+2013-07-13,Finland,Sweden,A,-5
+2013-07-14,Germany,Iceland,N,3
+2013-07-14,Iceland,Germany,N,-3
+2013-07-14,Netherlands,Norway,N,-1
+2013-07-14,Norway,Netherlands,N,1
+2013-07-15,England,Russia,N,0
+2013-07-15,France,Spain,N,1
+2013-07-16,Denmark,Finland,N,0
+2013-07-16,Finland,Denmark,N,0
+2013-07-17,Germany,Norway,N,-1
+2013-07-17,Iceland,Netherlands,N,1
+2013-07-17,Netherlands,Iceland,N,-1
+2013-07-17,Norway,Germany,N,1
+2013-07-18,England,France,N,-3
+2013-07-18,France,England,N,3
+2013-07-21,Germany,Italy,N,1
+2013-07-21,Iceland,Sweden,A,-4
+2013-07-22,Denmark,France,N,0
+2013-07-22,France,Denmark,N,0
+2013-07-22,Norway,Spain,N,2
+2013-07-24,Germany,Sweden,A,1
+2013-07-25,Denmark,Norway,N,0
+2013-07-25,Norway,Denmark,N,0
+2013-07-28,Germany,Norway,N,1
+2013-07-28,Norway,Germany,N,-1
+2013-08-24,Estonia,Latvia,N,0
+2013-08-25,Estonia,Lithuania,A,4
+2013-09-20,Estonia,Italy,H,-4
+2013-09-21,England,Belarus,H,6
+2013-09-21,Finland,Kazakhstan,A,2
+2013-09-21,Germany,Russia,H,9
+2013-09-25,Finland,Austria,H,1
+2013-09-25,France,Kazakhstan,A,4
+2013-09-25,Norway,Belgium,H,3
+2013-09-26,England,Turkey,H,8
+2013-09-26,Iceland,Switzerland,H,-2
+2013-09-26,Netherlands,Albania,A,4
+2013-10-26,Denmark,Serbia,A,0
+2013-10-26,England,Wales,H,2
+2013-10-26,Germany,Slovenia,A,13
+2013-10-26,Netherlands,Portugal,A,7
+2013-10-26,Norway,Albania,H,7
+2013-10-27,Estonia,Spain,A,-6
+2013-10-30,Estonia,North Macedonia,A,2
+2013-10-30,Germany,Croatia,H,4
+2013-10-30,Netherlands,Norway,H,-1
+2013-10-30,Norway,Netherlands,A,1
+2013-10-31,Denmark,Switzerland,H,-1
+2013-10-31,England,Turkey,A,4
+2013-10-31,Finland,Kazakhstan,H,1
+2013-10-31,France,Austria,A,2
+2013-10-31,Iceland,Serbia,A,1
+2013-11-23,France,Bulgaria,A,10
+2013-11-23,Germany,Slovakia,A,6
+2013-11-23,Netherlands,Greece,H,7
+2013-11-24,Denmark,Malta,A,5
+2013-11-27,France,Bulgaria,H,14
+2013-11-27,Germany,Croatia,A,8
+2014-02-12,Netherlands,Belgium,H,0
+2014-02-13,Norway,Greece,A,5
+2014-03-05,Denmark,Sweden,N,-2
+2014-03-05,England,Italy,N,2
+2014-03-05,Finland,Canada,N,-3
+2014-03-05,France,Scotland,N,0
+2014-03-05,Germany,Iceland,N,5
+2014-03-05,Iceland,Germany,N,-5
+2014-03-05,Netherlands,Australia,N,0
+2014-03-05,Norway,China,N,-1
+2014-03-07,Denmark,Japan,N,-1
+2014-03-07,England,Finland,N,3
+2014-03-07,Finland,England,N,-3
+2014-03-07,France,Australia,N,1
+2014-03-07,Germany,China,N,1
+2014-03-07,Iceland,Norway,N,1
+2014-03-07,Netherlands,Scotland,N,-1
+2014-03-07,Norway,Iceland,N,-1
+2014-03-10,Denmark,United States,N,2
+2014-03-10,England,Canada,N,2
+2014-03-10,Finland,Italy,N,0
+2014-03-10,France,Netherlands,N,3
+2014-03-10,Germany,Norway,N,2
+2014-03-10,Iceland,China,N,1
+2014-03-10,Netherlands,France,N,-3
+2014-03-10,Norway,Germany,N,-2
+2014-03-12,Denmark,China,N,0
+2014-03-12,England,France,N,-2
+2014-03-12,Finland,New Zealand,N,-1
+2014-03-12,France,England,N,2
+2014-03-12,Germany,Japan,N,3
+2014-03-12,Iceland,Sweden,N,1
+2014-03-12,Netherlands,Switzerland,N,3
+2014-03-12,Norway,Russia,N,-1
+2014-04-05,England,Montenegro,H,9
+2014-04-05,Finland,Hungary,A,4
+2014-04-05,France,Kazakhstan,H,7
+2014-04-05,Germany,Republic of Ireland,A,1
+2014-04-05,Iceland,Israel,A,1
+2014-04-05,Netherlands,Greece,A,6
+2014-04-09,France,Austria,H,2
+2014-04-10,Denmark,Switzerland,A,0
+2014-04-10,Finland,Hungary,H,4
+2014-04-10,Germany,Slovenia,H,4
+2014-04-10,Iceland,Malta,A,8
+2014-04-10,Netherlands,Albania,H,9
+2014-04-10,Norway,Belgium,A,1
+2014-04-26,Estonia,Czech Republic,A,-6
+2014-05-07,France,Hungary,H,4
+2014-05-07,Netherlands,Belgium,A,2
+2014-05-07,Norway,Portugal,H,2
+2014-05-08,Denmark,Serbia,H,2
+2014-05-08,England,Ukraine,H,4
+2014-05-08,Estonia,Spain,H,-5
+2014-05-08,Germany,Slovakia,H,8
+2014-05-08,Iceland,Switzerland,A,-3
+2014-06-07,Estonia,Latvia,N,4
+2014-06-08,Estonia,Lithuania,A,3
+2014-06-14,England,Belarus,A,3
+2014-06-14,Finland,Austria,A,-2
+2014-06-14,Norway,Greece,H,6
+2014-06-15,Denmark,Iceland,H,0
+2014-06-15,Estonia,North Macedonia,H,0
+2014-06-15,France,United States,A,-1
+2014-06-15,Iceland,Denmark,A,0
+2014-06-18,Finland,Bulgaria,H,4
+2014-06-18,Norway,Portugal,A,2
+2014-06-19,Denmark,Israel,A,5
+2014-06-19,England,Ukraine,A,1
+2014-06-19,Estonia,Romania,H,-2
+2014-06-19,France,United States,A,0
+2014-06-19,Iceland,Malta,H,5
+2014-08-20,Estonia,Czech Republic,H,-3
+2014-08-20,France,Hungary,A,4
+2014-08-21,Denmark,Iceland,A,1
+2014-08-21,England,Wales,A,4
+2014-08-21,Finland,Bulgaria,A,8
+2014-08-21,Iceland,Denmark,H,-1
+2014-09-13,Denmark,Malta,H,8
+2014-09-13,Estonia,Italy,A,-4
+2014-09-13,Finland,France,H,-2
+2014-09-13,France,Finland,A,2
+2014-09-13,Germany,Russia,A,3
+2014-09-13,Iceland,Israel,H,3
+2014-09-13,Netherlands,Portugal,H,1
+2014-09-13,Norway,Albania,A,11
+2014-09-17,Denmark,Israel,H,-1
+2014-09-17,England,Montenegro,A,10
+2014-09-17,Estonia,Romania,A,3
+2014-09-17,Finland,France,A,-2
+2014-09-17,France,Finland,H,2
+2014-09-17,Germany,Republic of Ireland,H,2
+2014-09-17,Iceland,Serbia,H,8
+2014-09-17,Netherlands,Norway,A,2
+2014-09-17,Norway,Netherlands,H,-2
+2014-10-25,Netherlands,Scotland,A,1
+2014-10-30,Netherlands,Scotland,H,2
+2014-11-22,Netherlands,Italy,H,0
+2014-11-27,Netherlands,Italy,A,1
+2015-02-08,France,United States,H,2
+2015-02-13,England,United States,H,-1
+2015-03-04,Denmark,Japan,N,1
+2015-03-04,England,Finland,N,2
+2015-03-04,Finland,England,N,-2
+2015-03-04,France,Portugal,A,1
+2015-03-04,Germany,Sweden,N,-2
+2015-03-04,Iceland,Switzerland,N,-2
+2015-03-04,Netherlands,Australia,N,-1
+2015-03-04,Norway,United States,N,-1
+2015-03-06,Denmark,France,N,-3
+2015-03-06,England,Australia,N,3
+2015-03-06,Finland,Netherlands,N,0
+2015-03-06,France,Denmark,N,3
+2015-03-06,Germany,China,N,2
+2015-03-06,Iceland,Norway,N,-1
+2015-03-06,Netherlands,Finland,N,0
+2015-03-06,Norway,Iceland,N,1
+2015-03-09,Denmark,Portugal,A,0
+2015-03-09,England,Netherlands,N,0
+2015-03-09,Finland,Australia,N,-3
+2015-03-09,France,Japan,N,2
+2015-03-09,Germany,Brazil,N,2
+2015-03-09,Iceland,United States,N,0
+2015-03-09,Netherlands,England,N,0
+2015-03-09,Norway,Switzerland,N,0
+2015-03-11,Denmark,Norway,N,-3
+2015-03-11,England,Canada,N,1
+2015-03-11,Finland,South Africa,N,1
+2015-03-11,France,United States,N,-2
+2015-03-11,Germany,Sweden,N,1
+2015-03-11,Iceland,Japan,N,-2
+2015-03-11,Netherlands,Scotland,N,-2
+2015-03-11,Norway,Denmark,N,3
+2015-04-09,England,China,H,1
+2015-05-29,England,Canada,A,-1
+2015-06-06,Netherlands,New Zealand,N,1
+2015-06-07,Germany,Ivory Coast,N,10
+2015-06-07,Norway,Thailand,N,4
+2015-06-09,England,France,N,-1
+2015-06-09,France,England,N,1
+2015-06-11,Germany,Norway,N,0
+2015-06-11,Netherlands,China,N,-1
+2015-06-11,Norway,Germany,N,0
+2015-06-13,England,Mexico,N,1
+2015-06-13,France,Colombia,N,-2
+2015-06-15,Germany,Thailand,N,4
+2015-06-15,Netherlands,Canada,A,0
+2015-06-15,Norway,Ivory Coast,N,2
+2015-06-17,England,Colombia,N,1
+2015-06-17,France,Mexico,N,5
+2015-06-20,Germany,Sweden,N,3
+2015-06-21,France,South Korea,N,3
+2015-06-22,England,Norway,N,1
+2015-06-22,Norway,England,N,-1
+2015-06-23,Netherlands,Japan,N,-1
+2015-06-26,France,Germany,N,0
+2015-06-26,Germany,France,N,0
+2015-06-27,England,Canada,A,1
+2015-06-30,Germany,United States,N,-2
+2015-07-01,England,Japan,N,-1
+2015-07-04,England,Germany,N,1
+2015-07-04,Germany,England,N,-1
+2015-08-28,Estonia,Latvia,H,1
+2015-08-30,Estonia,Lithuania,H,0
+2015-09-17,Estonia,Serbia,H,-1
+2015-09-17,Finland,Montenegro,H,1
+2015-09-18,Germany,Hungary,H,12
+2015-09-21,England,Estonia,A,8
+2015-09-21,Estonia,England,H,-8
+2015-09-21,Finland,Republic of Ireland,A,2
+2015-09-22,France,Romania,H,3
+2015-09-22,Germany,Croatia,A,1
+2015-09-22,Iceland,Belarus,H,2
+2015-09-22,Norway,Kazakhstan,A,4
+2015-10-22,Denmark,Moldova,H,4
+2015-10-22,Germany,Russia,H,2
+2015-10-22,Iceland,North Macedonia,A,4
+2015-10-23,England,China,A,-1
+2015-10-23,Estonia,Bosnia and Herzegovina,A,-4
+2015-10-23,Norway,Wales,H,4
+2015-10-25,Germany,Turkey,H,7
+2015-10-26,Iceland,Slovenia,A,6
+2015-10-27,Denmark,Sweden,A,-1
+2015-10-27,England,Australia,N,1
+2015-10-27,Estonia,Serbia,A,-3
+2015-10-27,Finland,Spain,H,-1
+2015-10-27,France,Ukraine,A,3
+2015-11-26,Denmark,Slovakia,A,1
+2015-11-26,England,Germany,A,0
+2015-11-26,Germany,England,H,0
+2015-11-27,France,Albania,A,6
+2015-11-29,England,Bosnia and Herzegovina,H,1
+2015-12-01,France,Greece,A,3
+2016-01-26,France,Norway,N,1
+2016-01-26,Norway,France,N,-1
+2016-03-02,Denmark,Canada,N,1
+2016-03-02,Finland,Wales,N,0
+2016-03-02,Iceland,Belgium,N,1
+2016-03-02,Netherlands,Switzerland,H,1
+2016-03-02,Norway,Sweden,N,-1
+2016-03-03,England,United States,A,-1
+2016-03-03,France,Germany,N,-1
+2016-03-03,Germany,France,N,1
+2016-03-04,Denmark,Iceland,N,-3
+2016-03-04,Finland,Czech Republic,N,-2
+2016-03-04,Iceland,Denmark,N,3
+2016-03-05,Netherlands,Norway,H,-3
+2016-03-05,Norway,Netherlands,A,3
+2016-03-06,England,Germany,N,-1
+2016-03-06,France,United States,A,-1
+2016-03-06,Germany,England,N,1
+2016-03-07,Denmark,Belgium,N,-1
+2016-03-07,Finland,Poland,N,-1
+2016-03-07,Iceland,Canada,N,-1
+2016-03-09,Denmark,Portugal,A,2
+2016-03-09,England,France,N,0
+2016-03-09,Finland,Republic of Ireland,N,-2
+2016-03-09,France,England,N,0
+2016-03-09,Germany,United States,A,-1
+2016-03-09,Iceland,New Zealand,N,0
+2016-03-09,Netherlands,Sweden,H,0
+2016-03-09,Norway,Switzerland,N,-1
+2016-03-11,Estonia,Cyprus,A,-1
+2016-03-13,Estonia,Malta,N,-2
+2016-03-15,Estonia,Israel,N,-2
+2016-03-16,Estonia,Lithuania,N,3
+2016-04-06,Norway,Israel,A,1
+2016-04-07,Denmark,Poland,A,0
+2016-04-07,Netherlands,New Zealand,H,2
+2016-04-08,England,Belgium,H,0
+2016-04-08,France,Romania,A,1
+2016-04-08,Germany,Turkey,A,6
+2016-04-10,Netherlands,Canada,H,-1
+2016-04-10,Norway,Austria,A,1
+2016-04-11,France,Ukraine,H,4
+2016-04-12,England,Bosnia and Herzegovina,A,1
+2016-04-12,Estonia,Belgium,A,-6
+2016-04-12,Finland,Montenegro,A,6
+2016-04-12,Germany,Croatia,H,2
+2016-04-12,Iceland,Belarus,A,5
+2016-06-02,Denmark,Slovakia,H,4
+2016-06-02,Norway,Austria,H,0
+2016-06-03,Estonia,Belgium,H,-5
+2016-06-03,Finland,Republic of Ireland,H,3
+2016-06-03,France,Greece,H,1
+2016-06-03,Iceland,Scotland,A,4
+2016-06-04,England,Serbia,H,7
+2016-06-06,Estonia,Bosnia and Herzegovina,H,-1
+2016-06-07,Denmark,Poland,H,6
+2016-06-07,England,Serbia,A,7
+2016-06-07,Finland,Portugal,H,0
+2016-06-07,Iceland,North Macedonia,H,8
+2016-06-07,Norway,Wales,A,2
+2016-07-16,France,China,H,3
+2016-07-22,Germany,Ghana,H,11
+2016-07-23,France,Canada,H,1
+2016-08-03,France,Colombia,N,4
+2016-08-03,Germany,Zimbabwe,N,5
+2016-08-04,Estonia,Faroe Islands,N,0
+2016-08-05,Estonia,Latvia,A,-2
+2016-08-06,France,United States,N,-1
+2016-08-06,Germany,Australia,N,0
+2016-08-07,Estonia,Lithuania,N,0
+2016-08-09,France,New Zealand,N,3
+2016-08-09,Germany,Canada,N,-1
+2016-08-12,France,Canada,N,-1
+2016-08-12,Germany,China,N,1
+2016-08-16,Germany,Canada,N,2
+2016-08-19,Germany,Sweden,N,1
+2016-09-15,Denmark,Moldova,A,5
+2016-09-15,England,Estonia,H,5
+2016-09-15,Estonia,England,A,-5
+2016-09-15,Norway,Kazakhstan,H,10
+2016-09-16,Finland,Portugal,A,-1
+2016-09-16,France,Brazil,H,0
+2016-09-16,Germany,Russia,A,4
+2016-09-16,Iceland,Slovenia,H,4
+2016-09-19,Netherlands,United States,A,-2
+2016-09-19,Norway,Israel,H,5
+2016-09-20,Denmark,Sweden,H,2
+2016-09-20,England,Belgium,A,2
+2016-09-20,Finland,Spain,A,-5
+2016-09-20,France,Albania,H,6
+2016-09-20,Germany,Hungary,A,1
+2016-09-20,Iceland,Scotland,H,-1
+2016-10-20,Denmark,Uzbekistan,N,1
+2016-10-20,Iceland,China,A,0
+2016-10-21,England,France,H,0
+2016-10-21,France,England,A,0
+2016-10-22,Denmark,Iceland,N,1
+2016-10-22,Germany,Austria,H,2
+2016-10-22,Iceland,Denmark,N,-1
+2016-10-24,Denmark,China,A,-1
+2016-10-24,Iceland,Uzbekistan,N,1
+2016-10-24,Norway,Sweden,H,0
+2016-10-25,England,Spain,A,1
+2016-10-25,Germany,Netherlands,H,2
+2016-10-25,Netherlands,Germany,A,-2
+2016-11-26,France,Spain,H,1
+2016-11-29,England,Netherlands,A,1
+2016-11-29,Germany,Norway,H,0
+2016-11-29,Netherlands,England,H,-1
+2016-11-29,Norway,Germany,A,0
+2017-01-19,Norway,Sweden,N,1
+2017-01-20,Netherlands,Romania,N,6
+2017-01-22,England,Norway,N,-1
+2017-01-22,France,South Africa,H,2
+2017-01-22,Norway,England,N,1
+2017-01-24,England,Sweden,N,0
+2017-01-24,Netherlands,Russia,N,4
+2017-03-01,Denmark,Canada,N,-1
+2017-03-01,England,France,N,-1
+2017-03-01,France,England,N,1
+2017-03-01,Germany,United States,A,-1
+2017-03-01,Iceland,Norway,N,0
+2017-03-01,Netherlands,China,N,1
+2017-03-01,Norway,Iceland,N,0
+2017-03-03,Denmark,Portugal,A,6
+2017-03-03,Iceland,Japan,N,-2
+2017-03-03,Netherlands,Australia,N,-1
+2017-03-03,Norway,Spain,N,-3
+2017-03-04,England,United States,A,1
+2017-03-04,France,Germany,N,0
+2017-03-04,Germany,France,N,0
+2017-03-06,Denmark,Russia,N,5
+2017-03-06,Iceland,Spain,N,0
+2017-03-06,Netherlands,Sweden,N,1
+2017-03-06,Norway,Japan,N,-2
+2017-03-07,England,Germany,N,-1
+2017-03-07,France,United States,A,3
+2017-03-07,Germany,England,N,1
+2017-03-08,Denmark,Australia,N,0
+2017-03-08,Iceland,China,N,1
+2017-03-08,Netherlands,Japan,N,1
+2017-03-08,Norway,Portugal,A,2
+2017-03-11,Estonia,Bahrain,N,3
+2017-03-13,Estonia,Lithuania,N,0
+2017-03-15,Estonia,Latvia,N,0
+2017-04-06,Estonia,Latvia,N,-4
+2017-04-07,England,Italy,H,0
+2017-04-07,France,Netherlands,A,1
+2017-04-07,Netherlands,France,H,-1
+2017-04-08,Estonia,Georgia,A,-1
+2017-04-09,Germany,Canada,H,1
+2017-04-10,England,Austria,H,3
+2017-04-10,Norway,Switzerland,H,1
+2017-04-11,Estonia,Kazakhstan,N,-1
+2017-04-11,Iceland,Netherlands,A,-4
+2017-04-11,Netherlands,Iceland,H,4
+2017-06-09,Netherlands,Japan,H,-1
+2017-06-10,England,Switzerland,A,4
+2017-06-11,Finland,China,A,-2
+2017-06-11,Norway,United States,H,-1
+2017-06-13,Iceland,Brazil,H,-1
+2017-06-13,Netherlands,Austria,H,3
+2017-07-01,Denmark,England,H,-1
+2017-07-01,England,Denmark,A,1
+2017-07-04,Germany,Brazil,H,2
+2017-07-07,France,Belgium,H,2
+2017-07-08,Netherlands,Wales,H,5
+2017-07-11,France,Norway,H,0
+2017-07-11,Norway,France,A,0
+2017-07-16,Denmark,Belgium,N,1
+2017-07-16,Netherlands,Norway,H,1
+2017-07-16,Norway,Netherlands,A,-1
+2017-07-17,Germany,Sweden,N,0
+2017-07-18,France,Iceland,N,1
+2017-07-18,Iceland,France,N,-1
+2017-07-19,England,Scotland,N,6
+2017-07-20,Denmark,Netherlands,A,-1
+2017-07-20,Netherlands,Denmark,H,1
+2017-07-20,Norway,Belgium,N,-2
+2017-07-21,Germany,Italy,N,1
+2017-07-22,France,Austria,N,0
+2017-07-22,Iceland,Switzerland,N,-1
+2017-07-23,England,Spain,N,2
+2017-07-24,Denmark,Norway,N,1
+2017-07-24,Netherlands,Belgium,H,1
+2017-07-24,Norway,Denmark,N,-1
+2017-07-25,Germany,Russia,N,2
+2017-07-26,France,Switzerland,N,0
+2017-07-26,Iceland,Austria,N,-3
+2017-07-27,England,Portugal,N,1
+2017-07-29,Netherlands,Sweden,H,2
+2017-07-30,Denmark,Germany,N,1
+2017-07-30,England,France,N,1
+2017-07-30,France,England,N,-1
+2017-07-30,Germany,Denmark,N,-1
+2017-08-03,Denmark,Austria,N,0
+2017-08-03,England,Netherlands,A,-3
+2017-08-03,Netherlands,England,H,3
+2017-08-04,Estonia,Lithuania,A,0
+2017-08-05,Estonia,Latvia,N,-3
+2017-08-06,Denmark,Netherlands,A,-2
+2017-08-06,Netherlands,Denmark,H,2
+2017-09-15,France,Chile,H,1
+2017-09-15,Norway,Northern Ireland,H,3
+2017-09-16,Germany,Slovenia,H,6
+2017-09-18,France,Spain,H,2
+2017-09-18,Iceland,Faroe Islands,H,8
+2017-09-19,Denmark,Hungary,A,5
+2017-09-19,England,Russia,H,6
+2017-09-19,Germany,Czech Republic,A,1
+2017-09-19,Norway,Slovakia,H,5
+2017-10-19,Netherlands,Austria,A,2
+2017-10-20,Denmark,Sweden,A,-3
+2017-10-20,England,France,A,-1
+2017-10-20,France,England,H,1
+2017-10-20,Germany,Iceland,H,-1
+2017-10-20,Iceland,Germany,A,1
+2017-10-22,Finland,Serbia,H,1
+2017-10-23,France,Ghana,H,8
+2017-10-24,Denmark,Croatia,A,4
+2017-10-24,Germany,Faroe Islands,H,11
+2017-10-24,Iceland,Czech Republic,A,0
+2017-10-24,Netherlands,Norway,H,1
+2017-10-24,Norway,Netherlands,A,-1
+2017-11-24,England,Bosnia and Herzegovina,H,4
+2017-11-24,France,Germany,A,-4
+2017-11-24,Germany,France,H,4
+2017-11-24,Netherlands,Slovakia,A,5
+2017-11-26,Finland,Israel,H,4
+2017-11-27,France,Sweden,H,0
+2017-11-28,England,Kazakhstan,H,5
+2017-11-28,Netherlands,Republic of Ireland,H,0
+2017-11-28,Norway,Canada,N,-1
+2018-01-19,Norway,Scotland,N,3
+2018-01-20,France,Italy,H,0
+2018-01-20,Netherlands,Spain,A,-2
+2018-01-22,Denmark,United States,A,-4
+2018-01-22,Finland,Israel,A,0
+2018-01-23,Iceland,Norway,N,-1
+2018-01-23,Norway,Iceland,N,1
+2018-02-28,Denmark,Iceland,N,0
+2018-02-28,Finland,Wales,N,-1
+2018-02-28,Iceland,Denmark,N,0
+2018-02-28,Netherlands,Japan,N,4
+2018-02-28,Norway,Australia,N,-1
+2018-03-01,England,France,N,3
+2018-03-01,France,England,N,-3
+2018-03-01,Germany,United States,A,-1
+2018-03-02,Denmark,Netherlands,N,-1
+2018-03-02,Finland,Switzerland,N,-4
+2018-03-02,Iceland,Japan,N,-1
+2018-03-02,Netherlands,Denmark,N,1
+2018-03-02,Norway,China,N,2
+2018-03-04,England,Germany,N,0
+2018-03-04,France,United States,A,0
+2018-03-04,Germany,England,N,0
+2018-03-05,Denmark,Japan,N,-2
+2018-03-05,Finland,Italy,N,0
+2018-03-05,Iceland,Netherlands,N,0
+2018-03-05,Netherlands,Iceland,N,0
+2018-03-05,Norway,Portugal,A,-2
+2018-03-07,Denmark,Iceland,N,0
+2018-03-07,England,United States,A,-1
+2018-03-07,Finland,Hungary,N,2
+2018-03-07,France,Germany,N,3
+2018-03-07,Germany,France,N,-3
+2018-03-07,Iceland,Denmark,N,0
+2018-03-07,Norway,South Korea,N,-1
+2018-04-06,England,Wales,H,0
+2018-04-06,Finland,Spain,H,-2
+2018-04-06,France,Nigeria,H,8
+2018-04-06,Iceland,Slovenia,A,2
+2018-04-06,Netherlands,Northern Ireland,H,7
+2018-04-07,Germany,Czech Republic,H,4
+2018-04-09,Denmark,Ukraine,H,1
+2018-04-09,France,Canada,H,1
+2018-04-10,England,Bosnia and Herzegovina,A,2
+2018-04-10,Germany,Slovenia,A,4
+2018-04-10,Iceland,Faroe Islands,A,5
+2018-04-10,Netherlands,Republic of Ireland,A,2
+2018-04-10,Norway,Northern Ireland,A,3
+2018-06-08,Denmark,Ukraine,A,4
+2018-06-08,England,Russia,A,2
+2018-06-08,Finland,Austria,H,-2
+2018-06-08,Netherlands,Northern Ireland,A,5
+2018-06-08,Norway,Republic of Ireland,A,2
+2018-06-10,Germany,Canada,A,1
+2018-06-11,Iceland,Slovenia,H,2
+2018-06-12,Denmark,Hungary,H,4
+2018-06-12,Finland,Serbia,A,2
+2018-06-12,Netherlands,Slovakia,H,1
+2018-06-12,Norway,Republic of Ireland,H,1
+2018-08-30,Denmark,Croatia,H,0
+2018-08-31,England,Wales,A,3
+2018-08-31,Estonia,Lithuania,H,0
+2018-08-31,Finland,Spain,A,-4
+2018-08-31,Norway,Slovakia,A,4
+2018-09-01,France,Mexico,H,4
+2018-09-01,Germany,Iceland,A,2
+2018-09-01,Iceland,Germany,H,-2
+2018-09-02,Estonia,Latvia,H,-2
+2018-09-04,Denmark,Sweden,H,-1
+2018-09-04,England,Kazakhstan,A,6
+2018-09-04,Finland,Austria,A,-3
+2018-09-04,Germany,Faroe Islands,A,8
+2018-09-04,Iceland,Czech Republic,H,0
+2018-09-04,Netherlands,Norway,A,-1
+2018-09-04,Norway,Netherlands,H,1
+2018-10-04,Finland,Thailand,N,2
+2018-10-04,Norway,Sweden,N,-1
+2018-10-05,Denmark,Netherlands,A,-2
+2018-10-05,France,Australia,H,2
+2018-10-05,Netherlands,Denmark,H,2
+2018-10-06,England,Brazil,H,1
+2018-10-06,Finland,China,A,-1
+2018-10-06,Germany,Austria,H,2
+2018-10-08,Finland,Portugal,N,0
+2018-10-09,Denmark,Netherlands,H,-1
+2018-10-09,England,Australia,H,0
+2018-10-09,France,Cameroon,H,6
+2018-10-09,Netherlands,Denmark,A,1
+2018-11-08,England,Austria,A,3
+2018-11-09,Netherlands,Switzerland,H,3
+2018-11-10,France,Brazil,H,2
+2018-11-10,Germany,Italy,H,3
+2018-11-11,England,Sweden,H,-2
+2018-11-11,Norway,Japan,A,-3
+2018-11-13,Germany,Spain,H,0
+2018-11-13,Netherlands,Switzerland,A,0
+2019-01-17,Norway,Scotland,N,2
+2019-01-19,Netherlands,South Africa,A,1
+2019-01-20,France,United States,H,2
+2019-01-21,Denmark,Finland,N,1
+2019-01-21,Finland,Denmark,N,-1
+2019-01-21,Iceland,Scotland,N,1
+2019-01-22,Norway,Canada,N,-1
+2019-02-27,Denmark,Norway,N,-1
+2019-02-27,England,Brazil,N,1
+2019-02-27,Estonia,Malta,N,0
+2019-02-27,Finland,South Africa,N,0
+2019-02-27,Iceland,Canada,N,0
+2019-02-27,Netherlands,Spain,N,-2
+2019-02-27,Norway,Denmark,N,1
+2019-02-28,Estonia,Lithuania,N,1
+2019-02-28,France,Germany,H,-1
+2019-02-28,Germany,France,A,1
+2019-03-01,Finland,Czech Republic,N,-1
+2019-03-01,Norway,China,N,2
+2019-03-02,England,United States,A,0
+2019-03-02,Estonia,Cyprus,A,-1
+2019-03-04,Denmark,China,N,1
+2019-03-04,Finland,North Korea,N,-1
+2019-03-04,France,Uruguay,H,6
+2019-03-04,Iceland,Scotland,N,-3
+2019-03-04,Netherlands,Poland,N,-1
+2019-03-05,England,Japan,N,3
+2019-03-06,Denmark,Scotland,N,-1
+2019-03-06,Finland,South Africa,N,3
+2019-03-06,Iceland,Portugal,A,3
+2019-03-06,Netherlands,China,N,0
+2019-03-06,Norway,Poland,N,3
+2019-04-04,France,Japan,H,2
+2019-04-05,England,Canada,H,-1
+2019-04-05,Netherlands,Mexico,H,2
+2019-04-06,Germany,Sweden,A,1
+2019-04-06,Iceland,South Korea,A,1
+2019-04-08,Denmark,France,A,-4
+2019-04-08,France,Denmark,H,4
+2019-04-09,England,Spain,H,1
+2019-04-09,Germany,Japan,H,0
+2019-04-09,Iceland,South Korea,A,0
+2019-04-09,Netherlands,Chile,H,7
+2019-04-09,Norway,New Zealand,N,-1
+2019-05-25,Denmark,England,A,-2
+2019-05-25,England,Denmark,H,2
+2019-05-25,France,Thailand,H,3
+2019-05-30,Germany,Chile,H,2
+2019-05-31,France,China,H,1
+2019-06-01,England,New Zealand,H,-1
+2019-06-01,Netherlands,Australia,H,3
+2019-06-02,Norway,South Africa,N,5
+2019-06-07,France,South Korea,H,4
+2019-06-08,Germany,China,N,1
+2019-06-08,Norway,Nigeria,N,3
+2019-06-09,England,Scotland,N,1
+2019-06-11,Netherlands,New Zealand,N,1
+2019-06-12,France,Norway,H,1
+2019-06-12,Germany,Spain,N,1
+2019-06-12,Norway,France,A,-1
+2019-06-14,England,Argentina,N,1
+2019-06-14,Estonia,Latvia,A,-3
+2019-06-15,Estonia,Lithuania,N,-2
+2019-06-15,Netherlands,Cameroon,N,2
+2019-06-17,France,Nigeria,H,1
+2019-06-17,Germany,South Africa,N,4
+2019-06-17,Norway,South Korea,N,1
+2019-06-19,England,Japan,N,2
+2019-06-20,Netherlands,Canada,N,1
+2019-06-22,Germany,Nigeria,N,3
+2019-06-22,Norway,Australia,N,0
+2019-06-23,England,Cameroon,N,3
+2019-06-23,France,Brazil,H,1
+2019-06-25,Netherlands,Japan,N,1
+2019-06-27,England,Norway,N,3
+2019-06-27,Norway,England,N,-3
+2019-06-28,France,United States,H,-1
+2019-06-29,Germany,Sweden,N,-1
+2019-06-29,Netherlands,Italy,N,2
+2019-07-02,England,United States,N,-1
+2019-07-03,Netherlands,Sweden,N,1
+2019-07-06,England,Sweden,N,-1
+2019-07-07,Netherlands,United States,N,-2
+2019-08-29,Denmark,Malta,H,8
+2019-08-29,England,Belgium,A,0
+2019-08-29,Iceland,Hungary,H,3
+2019-08-30,Estonia,Netherlands,H,-7
+2019-08-30,Netherlands,Estonia,A,7
+2019-08-30,Norway,Northern Ireland,A,6
+2019-08-31,France,Spain,H,2
+2019-08-31,Germany,Montenegro,H,10
+2019-09-02,Finland,Albania,A,3
+2019-09-02,Iceland,Slovakia,H,1
+2019-09-03,Denmark,Israel,A,3
+2019-09-03,England,Norway,A,-1
+2019-09-03,Estonia,Russia,A,-4
+2019-09-03,Germany,Ukraine,A,8
+2019-09-03,Netherlands,Turkey,H,3
+2019-09-03,Norway,England,H,1
+2019-10-04,Denmark,Bosnia and Herzegovina,H,2
+2019-10-04,Estonia,Turkey,A,0
+2019-10-04,France,Iceland,H,4
+2019-10-04,Iceland,France,A,-4
+2019-10-04,Netherlands,Slovenia,A,2
+2019-10-04,Norway,Belarus,A,6
+2019-10-05,England,Brazil,H,-1
+2019-10-05,Germany,Ukraine,H,8
+2019-10-08,Denmark,Georgia,A,2
+2019-10-08,England,Portugal,A,1
+2019-10-08,Estonia,Kosovo,H,-1
+2019-10-08,Finland,Albania,H,7
+2019-10-08,France,Kazakhstan,A,3
+2019-10-08,Germany,Greece,A,5
+2019-10-08,Iceland,Latvia,A,6
+2019-10-08,Netherlands,Russia,H,2
+2019-10-08,Norway,Faroe Islands,A,13
+2019-11-07,Finland,Cyprus,H,4
+2019-11-08,Netherlands,Turkey,A,8
+2019-11-08,Norway,Northern Ireland,H,6
+2019-11-09,England,Germany,H,-1
+2019-11-09,France,Serbia,H,6
+2019-11-09,Germany,England,A,1
+2019-11-12,Denmark,Georgia,H,14
+2019-11-12,England,Czech Republic,A,1
+2019-11-12,Finland,Portugal,A,0
+2019-11-12,Netherlands,Slovenia,H,3
+2020-03-04,Denmark,Norway,N,-1
+2020-03-04,France,Canada,H,1
+2020-03-04,Germany,Sweden,N,1
+2020-03-04,Iceland,Northern Ireland,N,1
+2020-03-04,Netherlands,Brazil,N,0
+2020-03-04,Norway,Denmark,N,1
+2020-03-05,England,United States,A,-2
+2020-03-05,Finland,Czech Republic,N,0
+2020-03-06,Estonia,Wales,A,-2
+2020-03-07,Denmark,Sweden,N,1
+2020-03-07,France,Brazil,H,1
+2020-03-07,Germany,Norway,N,4
+2020-03-07,Iceland,Scotland,N,-1
+2020-03-07,Netherlands,Canada,N,0
+2020-03-07,Norway,Germany,N,-4
+2020-03-08,England,Japan,N,1
+2020-03-08,Finland,Croatia,N,-1
+2020-03-10,Denmark,Belgium,N,4
+2020-03-10,France,Netherlands,H,0
+2020-03-10,Germany,Italy,N,3
+2020-03-10,Iceland,Ukraine,N,1
+2020-03-10,Netherlands,France,A,0
+2020-03-10,Norway,New Zealand,N,1
+2020-03-11,England,Spain,N,-1
+2020-03-11,Finland,Slovakia,N,2
+2020-09-17,Denmark,Bosnia and Herzegovina,A,4
+2020-09-17,Iceland,Latvia,H,9
+2020-09-18,Estonia,Kosovo,A,-2
+2020-09-18,France,Serbia,A,2
+2020-09-18,Netherlands,Russia,A,1
+2020-09-19,Germany,Republic of Ireland,H,3
+2020-09-22,Denmark,Malta,A,8
+2020-09-22,Estonia,Russia,N,-3
+2020-09-22,France,North Macedonia,A,7
+2020-09-22,Germany,Montenegro,A,3
+2020-09-22,Iceland,Sweden,H,0
+2020-09-22,Norway,Wales,H,1
+2020-10-21,Denmark,Israel,H,4
+2020-10-23,Estonia,Netherlands,A,-7
+2020-10-23,France,North Macedonia,H,11
+2020-10-23,Netherlands,Estonia,H,7
+2020-10-27,Denmark,Italy,A,2
+2020-10-27,Finland,Scotland,H,1
+2020-10-27,France,Austria,A,0
+2020-10-27,Iceland,Sweden,A,-2
+2020-10-27,Netherlands,Kosovo,A,6
+2020-10-27,Norway,Wales,A,1
+2020-11-26,Iceland,Slovakia,A,2
+2020-11-27,Estonia,Turkey,H,-4
+2020-11-27,France,Austria,H,3
+2020-11-27,Germany,Greece,H,6
+2020-11-27,Netherlands,United States,H,-2
+2020-12-01,Denmark,Italy,H,0
+2020-12-01,Estonia,Slovenia,A,-2
+2020-12-01,Finland,Scotland,A,1
+2020-12-01,France,Kazakhstan,H,12
+2020-12-01,Germany,Republic of Ireland,A,2
+2020-12-01,Iceland,Hungary,A,1
+2020-12-01,Netherlands,Kosovo,H,6
+2021-02-18,Netherlands,Belgium,A,5
+2021-02-19,Finland,Portugal,H,1
+2021-02-20,France,Switzerland,H,2
+2021-02-21,Germany,Belgium,H,2
+2021-02-23,England,Northern Ireland,H,6
+2021-02-23,Estonia,Slovenia,H,-9
+2021-02-23,Finland,Cyprus,A,5
+2021-02-23,France,Switzerland,H,2
+2021-02-24,Germany,Netherlands,A,-1
+2021-02-24,Netherlands,Germany,H,1
+2021-04-08,Denmark,Republic of Ireland,A,1
+2021-04-08,Norway,Belgium,A,2
+2021-04-09,England,France,A,-2
+2021-04-09,France,England,H,2
+2021-04-09,Netherlands,Spain,A,-1
+2021-04-10,Germany,Australia,H,3
+2021-04-10,Iceland,Italy,A,-1
+2021-04-11,Finland,Austria,A,0
+2021-04-13,Denmark,Wales,A,0
+2021-04-13,England,Canada,H,-2
+2021-04-13,Germany,Norway,H,2
+2021-04-13,Iceland,Italy,A,0
+2021-04-13,Netherlands,Australia,H,5
+2021-04-13,Norway,Germany,A,-2
+2021-04-14,France,United States,H,-2
+2021-06-10,Denmark,Australia,H,1
+2021-06-10,Estonia,Faroe Islands,N,0
+2021-06-10,France,Germany,H,1
+2021-06-10,Germany,France,A,-1
+2021-06-10,Netherlands,Italy,A,-1
+2021-06-10,Norway,Sweden,A,-1
+2021-06-11,Finland,Poland,N,0
+2021-06-13,Estonia,Latvia,N,3
+2021-06-14,Finland,Russia,N,-1
+2021-06-15,Denmark,Spain,A,-3
+2021-06-15,Germany,Chile,H,0
+2021-06-15,Netherlands,Norway,H,7
+2021-06-15,Norway,Netherlands,A,-7
+2021-07-21,Netherlands,Zambia,N,7
+2021-07-24,Netherlands,Brazil,N,0
+2021-07-27,Netherlands,China,N,6
+2021-07-30,Netherlands,United States,N,0
+2021-09-16,Denmark,Malta,H,7
+2021-09-16,Norway,Armenia,H,10
+2021-09-17,England,North Macedonia,H,8
+2021-09-17,Estonia,Slovenia,H,-4
+2021-09-17,France,Greece,A,10
+2021-09-17,Netherlands,Czech Republic,H,0
+2021-09-18,Germany,Bulgaria,H,7
+2021-09-21,Denmark,Azerbaijan,A,8
+2021-09-21,England,Luxembourg,A,10
+2021-09-21,Estonia,Wales,H,-1
+2021-09-21,Finland,Slovakia,H,1
+2021-09-21,France,Slovenia,A,1
+2021-09-21,Germany,Serbia,H,4
+2021-09-21,Iceland,Netherlands,H,-2
+2021-09-21,Netherlands,Iceland,A,2
+2021-09-21,Norway,Kosovo,A,3
+2021-10-21,Denmark,Bosnia and Herzegovina,H,8
+2021-10-21,Finland,Georgia,A,3
+2021-10-21,Germany,Israel,A,1
+2021-10-21,Norway,Poland,A,0
+2021-10-22,Estonia,France,A,-11
+2021-10-22,France,Estonia,H,11
+2021-10-22,Iceland,Czech Republic,H,4
+2021-10-22,Netherlands,Cyprus,A,8
+2021-10-23,England,Northern Ireland,H,4
+2021-10-26,Denmark,Montenegro,A,4
+2021-10-26,England,Latvia,A,10
+2021-10-26,Estonia,Wales,A,-4
+2021-10-26,Finland,Republic of Ireland,H,-1
+2021-10-26,France,Kazakhstan,A,5
+2021-10-26,Germany,Israel,H,7
+2021-10-26,Iceland,Cyprus,H,5
+2021-10-26,Netherlands,Belarus,A,2
+2021-10-26,Norway,Belgium,H,4
+2021-11-25,Denmark,Bosnia and Herzegovina,A,3
+2021-11-25,Finland,Sweden,A,-1
+2021-11-25,Iceland,Japan,A,2
+2021-11-25,Norway,Albania,A,7
+2021-11-26,Estonia,Slovenia,A,-6
+2021-11-26,France,Kazakhstan,H,6
+2021-11-26,Germany,Turkey,H,8
+2021-11-27,England,Austria,H,1
+2021-11-27,Netherlands,Czech Republic,A,0
+2021-11-29,Netherlands,Japan,H,0
+2021-11-30,England,Latvia,H,20
+2021-11-30,France,Wales,H,2
+2021-11-30,Germany,Portugal,A,2
+2021-11-30,Iceland,Cyprus,A,4
+2021-11-30,Norway,Armenia,A,10
+2022-02-16,Denmark,Italy,N,-1
+2022-02-16,Finland,France,A,-5
+2022-02-16,France,Finland,H,5
+2022-02-16,Netherlands,Brazil,N,0
+2022-02-16,Norway,Portugal,A,-2
+2022-02-17,England,Canada,H,0
+2022-02-17,Germany,Spain,N,0
+2022-02-17,Iceland,New Zealand,N,1
+2022-02-19,Finland,Netherlands,N,-3
+2022-02-19,France,Brazil,H,1
+2022-02-19,Netherlands,Finland,N,3
+2022-02-20,England,Spain,H,0
+2022-02-20,Germany,Canada,N,-1
+2022-02-20,Iceland,Czech Republic,N,1
+2022-02-20,Norway,Italy,N,-1
+2022-02-22,Finland,Brazil,N,0
+2022-02-22,France,Netherlands,H,2
+2022-02-22,Netherlands,France,A,-2
+2022-02-23,England,Germany,H,2
+2022-02-23,Germany,England,A,-2
+2022-02-23,Iceland,United States,A,-5
+2022-02-23,Norway,Portugal,A,2
+2022-04-07,Iceland,Belarus,N,5
+2022-04-07,Norway,Kosovo,H,4
+2022-04-08,Denmark,Malta,A,2
+2022-04-08,England,North Macedonia,A,10
+2022-04-08,Estonia,Greece,H,-2
+2022-04-08,Finland,Slovakia,A,0
+2022-04-08,France,Wales,A,1
+2022-04-08,Netherlands,Cyprus,H,12
+2022-04-09,Germany,Portugal,H,3
+2022-04-12,Denmark,Azerbaijan,H,2
+2022-04-12,England,Northern Ireland,A,5
+2022-04-12,Estonia,Greece,A,-3
+2022-04-12,Finland,Georgia,H,6
+2022-04-12,France,Slovenia,H,1
+2022-04-12,Germany,Serbia,A,-1
+2022-04-12,Iceland,Czech Republic,A,1
+2022-04-12,Netherlands,South Africa,H,4
+2022-04-12,Norway,Poland,H,1
+2022-06-12,Denmark,Austria,A,1
+2022-06-16,England,Belgium,H,3
+2022-06-24,Denmark,Brazil,H,1
+2022-06-24,England,Netherlands,H,4
+2022-06-24,Germany,Switzerland,H,7
+2022-06-24,Netherlands,England,A,-4
+2022-06-25,France,Cameroon,H,4
+2022-06-25,Norway,New Zealand,H,2
+2022-06-27,Finland,Japan,H,-4
+2022-06-28,Estonia,Kazakhstan,H,2
+2022-06-28,Netherlands,Belarus,H,3
+2022-06-29,Denmark,Norway,N,-1
+2022-06-29,Norway,Denmark,N,1
+2022-06-30,England,Switzerland,A,4
+2022-07-01,France,Vietnam,H,7
+2022-07-02,Finland,Netherlands,A,-2
+2022-07-02,Netherlands,Finland,H,2
+2022-07-06,England,Austria,H,1
+2022-07-07,Norway,Northern Ireland,N,3
+2022-07-08,Denmark,Germany,N,-4
+2022-07-08,Finland,Spain,N,-3
+2022-07-08,Germany,Denmark,N,4
+2022-07-09,Netherlands,Sweden,N,0
+2022-07-10,France,Italy,N,4
+2022-07-10,Iceland,Belgium,N,0
+2022-07-11,England,Norway,H,8
+2022-07-11,Norway,England,A,-8
+2022-07-12,Denmark,Finland,N,1
+2022-07-12,Finland,Denmark,N,-1
+2022-07-12,Germany,Spain,N,2
+2022-07-13,Netherlands,Portugal,N,1
+2022-07-14,France,Belgium,N,1
+2022-07-14,Iceland,Italy,N,0
+2022-07-15,England,Northern Ireland,H,5
+2022-07-15,Norway,Austria,N,-1
+2022-07-16,Denmark,Spain,N,-1
+2022-07-16,Finland,Germany,N,-3
+2022-07-16,Germany,Finland,N,3
+2022-07-17,Netherlands,Switzerland,N,3
+2022-07-18,France,Iceland,N,0
+2022-07-18,Iceland,France,N,0
+2022-07-20,England,Spain,H,1
+2022-07-21,Germany,Austria,N,2
+2022-07-23,France,Netherlands,N,1
+2022-07-23,Netherlands,France,N,-1
+2022-07-26,England,Sweden,H,4
+2022-07-27,France,Germany,N,-1
+2022-07-27,Germany,France,N,1
+2022-07-31,England,Germany,H,1
+2022-07-31,Germany,England,A,-1
+2022-09-01,Denmark,Montenegro,H,4
+2022-09-01,Finland,Republic of Ireland,A,-1
+2022-09-02,Estonia,France,H,-9
+2022-09-02,France,Estonia,A,9
+2022-09-02,Iceland,Belarus,H,6
+2022-09-02,Netherlands,Scotland,H,1
+2022-09-02,Norway,Belgium,A,1
+2022-09-03,England,Austria,A,2
+2022-09-03,Germany,Turkey,A,3
+2022-09-06,England,Luxembourg,H,10
+2022-09-06,Estonia,Kazakhstan,A,2
+2022-09-06,Finland,Sweden,H,-5
+2022-09-06,France,Greece,H,4
+2022-09-06,Germany,Bulgaria,A,8
+2022-09-06,Iceland,Netherlands,A,-1
+2022-09-06,Netherlands,Iceland,H,1
+2022-09-06,Norway,Albania,H,5
+2022-10-06,Estonia,Lithuania,H,3
+2022-10-07,England,United States,H,1
+2022-10-07,France,Germany,A,-1
+2022-10-07,Germany,France,H,1
+2022-10-07,Norway,Brazil,H,-3
+2022-10-09,Estonia,Faroe Islands,H,2
+2022-10-11,Denmark,Australia,H,-2
+2022-10-11,England,Czech Republic,H,0
+2022-10-11,France,Sweden,A,-3
+2022-10-11,Iceland,Portugal,A,-3
+2022-10-11,Netherlands,Norway,H,-2
+2022-10-11,Norway,Netherlands,A,2
+2022-11-11,Denmark,Switzerland,A,1
+2022-11-11,England,Japan,N,4
+2022-11-11,France,Norway,N,1
+2022-11-11,Germany,United States,A,1
+2022-11-11,Netherlands,Costa Rica,H,4
+2022-11-11,Norway,France,N,-1
+2022-11-12,Finland,Wales,N,0
+2022-11-13,Germany,United States,A,-1
+2022-11-15,Denmark,Netherlands,A,-2
+2022-11-15,England,Norway,N,0
+2022-11-15,Netherlands,Denmark,H,2
+2022-11-15,Norway,England,N,0
+2023-02-15,Denmark,France,A,-1
+2023-02-15,Estonia,Kosovo,N,-1
+2023-02-15,France,Denmark,H,1
+2023-02-15,Iceland,Scotland,N,2
+2023-02-15,Norway,Uruguay,N,1
+2023-02-16,England,South Korea,H,4
+2023-02-16,Finland,Croatia,N,3
+2023-02-17,Netherlands,Austria,N,-1
+2023-02-18,Denmark,Norway,N,2
+2023-02-18,France,Uruguay,H,4
+2023-02-18,Iceland,Wales,N,0
+2023-02-18,Norway,Denmark,N,-2
+2023-02-19,England,Italy,H,1
+2023-02-19,Finland,Hungary,N,8
+2023-02-21,Denmark,Uruguay,N,1
+2023-02-21,Estonia,North Macedonia,N,0
+2023-02-21,France,Norway,H,0
+2023-02-21,Germany,Sweden,H,0
+2023-02-21,Iceland,Philippines,N,5
+2023-02-21,Netherlands,Austria,N,4
+2023-02-21,Norway,France,A,0
+2023-02-22,England,Belgium,H,5
+2023-02-22,Finland,Romania,N,4
+2023-04-06,England,Brazil,H,0
+2023-04-06,Norway,Spain,A,-2
+2023-04-07,Denmark,Sweden,A,1
+2023-04-07,Estonia,Malta,H,-1
+2023-04-07,Finland,Slovakia,A,1
+2023-04-07,France,Colombia,H,3
+2023-04-07,Germany,Netherlands,A,1
+2023-04-07,Iceland,New Zealand,N,0
+2023-04-07,Netherlands,Germany,H,-1
+2023-04-10,Finland,Slovakia,A,2
+2023-04-11,Denmark,Japan,H,1
+2023-04-11,England,Australia,H,-2
+2023-04-11,Estonia,Ukraine,H,-1
+2023-04-11,France,Canada,H,1
+2023-04-11,Germany,Brazil,H,-1
+2023-04-11,Iceland,Switzerland,A,1
+2023-04-11,Netherlands,Poland,H,3
+2023-04-11,Norway,Sweden,A,0
+2023-06-24,Germany,Vietnam,H,1
+2023-07-01,England,Portugal,H,0
+2023-07-02,Netherlands,Belgium,H,5
+2023-07-05,Denmark,Spain,H,-2
+2023-07-06,France,Republic of Ireland,A,3
+2023-07-07,Germany,Zambia,H,-1
+2023-07-14,Finland,Iceland,A,1
+2023-07-14,France,Australia,A,-1
+2023-07-14,Iceland,Finland,H,-1
+2023-07-18,Finland,Scotland,H,-1
+2023-07-18,Iceland,Austria,A,1
+2023-07-20,Norway,New Zealand,A,-1
+2023-07-22,Denmark,China,N,1
+2023-07-22,England,Haiti,N,1
+2023-07-23,France,Jamaica,N,0
+2023-07-23,Netherlands,Portugal,N,1
+2023-07-24,Germany,Morocco,N,6
+2023-07-25,Norway,Switzerland,N,0
+2023-07-27,Netherlands,United States,N,0
+2023-07-28,Denmark,England,N,-1
+2023-07-28,England,Denmark,N,1
+2023-07-29,France,Brazil,N,1
+2023-07-30,Germany,Colombia,N,-1
+2023-07-30,Norway,Philippines,N,6
+2023-08-01,Denmark,Haiti,N,2
+2023-08-01,England,China,N,5
+2023-08-01,Netherlands,Vietnam,N,7
+2023-08-02,France,Panama,N,3
+2023-08-03,Germany,South Korea,N,0
+2023-08-05,Norway,Japan,N,-2
+2023-08-06,Netherlands,South Africa,N,2
+2023-08-07,Denmark,Australia,A,-2
+2023-08-07,England,Nigeria,N,0
+2023-08-08,France,Morocco,N,4
+2023-08-11,Netherlands,Spain,N,-1
+2023-08-12,England,Colombia,N,1
+2023-08-12,France,Australia,A,0
+2023-08-16,England,Australia,A,2
+2023-08-20,England,Spain,N,-1
+2023-09-22,Denmark,Germany,H,2
+2023-09-22,England,Scotland,H,1
+2023-09-22,Estonia,Kazakhstan,H,0
+2023-09-22,Finland,Slovakia,H,4
+2023-09-22,France,Portugal,H,2
+2023-09-22,Germany,Denmark,A,-2
+2023-09-22,Iceland,Wales,H,1
+2023-09-22,Netherlands,Belgium,A,-1
+2023-09-22,Norway,Austria,H,0
+2023-09-26,Denmark,Wales,A,4
+2023-09-26,England,Netherlands,A,-1
+2023-09-26,Estonia,Israel,H,-5
+2023-09-26,Finland,Romania,A,1
+2023-09-26,France,Austria,A,1
+2023-09-26,Germany,Iceland,H,4
+2023-09-26,Iceland,Germany,A,-4
+2023-09-26,Netherlands,England,H,1
+2023-09-26,Norway,Portugal,A,-1
+2023-10-27,Denmark,Iceland,A,1
+2023-10-27,England,Belgium,H,1
+2023-10-27,Estonia,Armenia,A,3
+2023-10-27,Finland,Croatia,H,3
+2023-10-27,France,Norway,A,1
+2023-10-27,Germany,Wales,H,4
+2023-10-27,Iceland,Denmark,H,-1
+2023-10-27,Netherlands,Scotland,H,4
+2023-10-27,Norway,France,H,-1
+2023-10-31,Denmark,Wales,H,1
+2023-10-31,England,Belgium,A,-1
+2023-10-31,Estonia,Armenia,H,4
+2023-10-31,Finland,Croatia,A,2
+2023-10-31,France,Norway,H,0
+2023-10-31,Germany,Iceland,A,2
+2023-10-31,Iceland,Germany,H,-2
+2023-10-31,Netherlands,Scotland,A,1
+2023-10-31,Norway,France,A,0
+2023-11-30,Finland,Romania,H,6
+2023-12-01,Denmark,Germany,A,-3
+2023-12-01,England,Netherlands,H,1
+2023-12-01,Estonia,Kazakhstan,A,1
+2023-12-01,France,Austria,H,3
+2023-12-01,Germany,Denmark,H,3
+2023-12-01,Iceland,Wales,A,1
+2023-12-01,Netherlands,England,A,-1
+2023-12-01,Norway,Portugal,H,4
+2023-12-05,Denmark,Iceland,H,-1
+2023-12-05,England,Scotland,A,6
+2023-12-05,Estonia,Israel,N,-3
+2023-12-05,Finland,Slovakia,A,0
+2023-12-05,France,Portugal,A,1
+2023-12-05,Germany,Wales,A,0
+2023-12-05,Iceland,Denmark,A,1
+2023-12-05,Netherlands,Belgium,H,4
+2023-12-05,Norway,Austria,A,-1
+2024-02-21,Estonia,India,N,-1
+2024-02-21,Finland,Philippines,N,4
+2024-02-23,England,Austria,N,5
+2024-02-23,France,Germany,H,1
+2024-02-23,Germany,France,A,-1
+2024-02-23,Iceland,Serbia,A,0
+2024-02-23,Netherlands,Spain,A,-3
+2024-02-23,Norway,Croatia,A,3
+2024-02-24,Estonia,Kosovo,N,-3
+2024-02-24,Finland,Slovenia,N,1
+2024-02-27,England,Italy,N,4
+2024-02-27,Estonia,Hong Kong,N,1
+2024-02-27,Finland,Scotland,N,0
+2024-02-27,Iceland,Serbia,H,1
+2024-02-27,Norway,Croatia,H,5
+2024-02-28,Denmark,Austria,N,0
+2024-02-28,France,Spain,A,-2
+2024-02-28,Germany,Netherlands,A,2
+2024-02-28,Netherlands,Germany,H,-2
+2024-04-05,Denmark,Czech Republic,A,2
+2024-04-05,England,Sweden,H,0
+2024-04-05,Finland,Norway,A,-4
+2024-04-05,France,Republic of Ireland,H,1
+2024-04-05,Germany,Austria,A,1
+2024-04-05,Iceland,Poland,H,3
+2024-04-05,Netherlands,Italy,A,-2
+2024-04-05,Norway,Finland,H,4
+2024-04-09,Denmark,Belgium,H,2
+2024-04-09,England,Republic of Ireland,A,2
+2024-04-09,Estonia,Albania,A,-2
+2024-04-09,Finland,Italy,H,1
+2024-04-09,France,Sweden,A,1
+2024-04-09,Germany,Iceland,H,2
+2024-04-09,Iceland,Germany,A,-2
+2024-04-09,Netherlands,Norway,H,1
+2024-04-09,Norway,Netherlands,A,-1
+2024-05-31,Denmark,Spain,H,-2
+2024-05-31,England,France,H,-1
+2024-05-31,Estonia,Albania,H,-1
+2024-05-31,Finland,Netherlands,A,-1
+2024-05-31,France,England,A,1
+2024-05-31,Germany,Poland,H,3
+2024-05-31,Iceland,Austria,A,0
+2024-05-31,Netherlands,Finland,H,1
+2024-05-31,Norway,Italy,H,0
+2024-06-04,Denmark,Spain,A,-1
+2024-06-04,England,France,A,1
+2024-06-04,Finland,Netherlands,H,0
+2024-06-04,France,England,H,-1
+2024-06-04,Germany,Poland,A,2
+2024-06-04,Iceland,Austria,H,1
+2024-06-04,Netherlands,Finland,A,0
+2024-06-04,Norway,Italy,A,0
+2024-07-12,Denmark,Belgium,A,3
+2024-07-12,England,Republic of Ireland,H,1
+2024-07-12,Estonia,Luxembourg,A,0
+2024-07-12,Finland,Norway,H,0
+2024-07-12,France,Sweden,H,1
+2024-07-12,Germany,Iceland,A,-3
+2024-07-12,Iceland,Germany,H,3
+2024-07-12,Netherlands,Italy,H,0
+2024-07-12,Norway,Finland,A,0
+2024-07-16,Denmark,Czech Republic,H,2
+2024-07-16,England,Sweden,A,0
+2024-07-16,Estonia,Luxembourg,H,0
+2024-07-16,Finland,Italy,A,-4
+2024-07-16,France,Republic of Ireland,A,-2
+2024-07-16,Germany,Austria,H,4
+2024-07-16,Iceland,Poland,A,1
+2024-07-16,Netherlands,Norway,A,0
+2024-07-16,Norway,Netherlands,H,0
+2024-07-25,France,Colombia,H,1
+2024-07-25,Germany,Australia,N,3
+2024-07-28,France,Canada,H,-1
+2024-07-28,Germany,United States,N,-3
+2024-07-31,France,New Zealand,H,1
+2024-07-31,Germany,Zambia,N,3
+2024-08-03,France,Brazil,H,-1
+2024-08-03,Germany,Canada,N,0
+2024-08-06,Germany,United States,N,-1
+2024-08-09,Germany,Spain,N,1
+2024-10-24,Estonia,Lithuania,N,0
+2024-10-24,Iceland,United States,A,-2
+2024-10-25,Denmark,South Africa,H,5
+2024-10-25,England,Germany,H,-1
+2024-10-25,Finland,Montenegro,A,1
+2024-10-25,France,Jamaica,H,3
+2024-10-25,Germany,England,A,1
+2024-10-25,Netherlands,Indonesia,H,15
+2024-10-25,Norway,Albania,A,5
+2024-10-27,Estonia,Latvia,A,1
+2024-10-27,Iceland,United States,A,-2
+2024-10-28,Germany,Australia,H,-1
+2024-10-29,Denmark,Netherlands,H,-1
+2024-10-29,England,South Africa,H,1
+2024-10-29,Finland,Montenegro,H,5
+2024-10-29,France,Switzerland,A,-1
+2024-10-29,Netherlands,Denmark,A,1
+2024-10-29,Norway,Albania,H,9
+2024-11-29,Estonia,Kosovo,A,-8
+2024-11-29,Finland,Scotland,A,0
+2024-11-29,Germany,Switzerland,A,6
+2024-11-29,Iceland,Canada,N,0
+2024-11-29,Netherlands,China,H,3
+2024-11-29,Norway,Northern Ireland,A,4
+2024-11-30,England,United States,H,0
+2024-11-30,France,Nigeria,H,1
+2024-12-02,Denmark,Iceland,N,2
+2024-12-02,Estonia,Kosovo,A,1
+2024-12-02,Germany,Italy,H,-1
+2024-12-02,Iceland,Denmark,N,-2
+2024-12-03,England,Switzerland,H,1
+2024-12-03,Finland,Scotland,H,2
+2024-12-03,France,Spain,H,-2
+2024-12-03,Netherlands,United States,H,-1
+2024-12-03,Norway,Northern Ireland,H,3
+2025-02-20,Estonia,Puerto Rico,N,-1
+2025-02-21,Denmark,Sweden,H,-1
+2025-02-21,England,Portugal,A,0
+2025-02-21,Finland,Serbia,A,-1
+2025-02-21,France,Norway,H,1
+2025-02-21,Germany,Netherlands,A,0
+2025-02-21,Iceland,Switzerland,A,0
+2025-02-21,Netherlands,Germany,H,0
+2025-02-21,Norway,France,A,-1
+2025-02-25,Denmark,Italy,A,2
+2025-02-25,Estonia,Israel,N,-2
+2025-02-25,Finland,Hungary,A,1
+2025-02-25,France,Iceland,H,1
+2025-02-25,Germany,Austria,H,3
+2025-02-25,Iceland,France,A,-1
+2025-02-25,Netherlands,Scotland,A,1
+2025-02-25,Norway,Switzerland,H,1
+2025-02-26,England,Spain,H,1
+2025-04-04,Denmark,Wales,A,1
+2025-04-04,England,Belgium,H,5
+2025-04-04,Estonia,Bulgaria,H,0
+2025-04-04,Finland,Belarus,N,0
+2025-04-04,France,Switzerland,A,2
+2025-04-04,Germany,Scotland,A,4
+2025-04-04,Iceland,Norway,H,0
+2025-04-04,Netherlands,Austria,H,2
+2025-04-04,Norway,Iceland,A,0
+2025-04-08,Denmark,Italy,H,-3
+2025-04-08,England,Belgium,A,-1
+2025-04-08,Estonia,Latvia,A,0
+2025-04-08,Finland,Hungary,H,3
+2025-04-08,France,Norway,A,2
+2025-04-08,Germany,Scotland,H,5
+2025-04-08,Iceland,Switzerland,H,0
+2025-04-08,Netherlands,Austria,A,2
+2025-04-08,Norway,France,H,-2
+2025-05-30,Denmark,Wales,H,1
+2025-05-30,England,Portugal,H,6
+2025-05-30,Estonia,Israel,H,-3
+2025-05-30,Finland,Belarus,N,3
+2025-05-30,France,Switzerland,H,4
+2025-05-30,Germany,Netherlands,H,4
+2025-05-30,Iceland,Norway,A,0
+2025-05-30,Netherlands,Germany,A,-4
+2025-05-30,Norway,Iceland,H,0
+2025-06-03,Denmark,Sweden,A,-5
+2025-06-03,England,Spain,A,-1
+2025-06-03,Estonia,Bulgaria,A,1
+2025-06-03,Finland,Serbia,H,0
+2025-06-03,France,Iceland,A,2
+2025-06-03,Germany,Austria,A,6
+2025-06-03,Iceland,France,H,-2
+2025-06-03,Netherlands,Scotland,H,0
+2025-06-03,Norway,Switzerland,A,1
+2025-06-20,France,Belgium,H,5
+2025-06-26,Finland,Netherlands,A,-1
+2025-06-26,Netherlands,Finland,H,1
+2025-06-26,Norway,Sweden,H,-2
+2025-06-27,France,Brazil,H,1
+2025-06-27,Iceland,Serbia,A,2
+2025-06-28,Estonia,Kosovo,H,-1
+2025-06-29,England,Jamaica,H,7
+2025-07-01,Estonia,Kosovo,H,0
+2025-07-02,Finland,Iceland,N,1
+2025-07-02,Iceland,Finland,N,-1
+2025-07-02,Norway,Switzerland,A,1
+2025-07-04,Denmark,Sweden,N,-1
+2025-07-04,Germany,Poland,N,2
+2025-07-05,England,France,N,-1
+2025-07-05,France,England,N,1
+2025-07-05,Netherlands,Wales,N,3
+2025-07-06,Finland,Norway,N,-1
+2025-07-06,Iceland,Switzerland,A,-2
+2025-07-06,Norway,Finland,N,1
+2025-07-08,Denmark,Germany,N,-1
+2025-07-08,Germany,Denmark,N,1
+2025-07-09,England,Netherlands,N,4
+2025-07-09,France,Wales,N,3
+2025-07-09,Netherlands,England,N,-4
+2025-07-10,Finland,Switzerland,A,0
+2025-07-10,Iceland,Norway,N,-1
+2025-07-10,Norway,Iceland,N,1
+2025-07-12,Denmark,Poland,N,-1
+2025-07-12,Germany,Sweden,N,-3
+2025-07-13,England,Wales,N,5
+2025-07-13,France,Netherlands,N,3
+2025-07-13,Netherlands,France,N,-3
+2025-07-16,Norway,Italy,N,-1
+2025-07-17,England,Sweden,N,0
+2025-07-19,France,Germany,N,0
+2025-07-19,Germany,France,N,0
+2025-07-22,England,Italy,N,1
+2025-07-23,Germany,Spain,N,-1
+2025-07-27,England,Spain,N,0
+2025-10-24,Denmark,Finland,A,5
+2025-10-24,Estonia,Latvia,N,-1
+2025-10-24,Finland,Denmark,H,-5
+2025-10-24,France,Germany,A,-1
+2025-10-24,Germany,France,H,1
+2025-10-24,Iceland,Northern Ireland,A,2
+2025-10-24,Netherlands,Poland,A,0
+2025-10-25,England,Brazil,H,-1
+2025-10-27,Estonia,Faroe Islands,N,2
+2025-10-28,Denmark,Finland,H,2
+2025-10-28,England,Australia,H,3
+2025-10-28,Finland,Denmark,A,-2
+2025-10-28,France,Germany,H,0
+2025-10-28,Germany,France,A,0
+2025-10-28,Netherlands,Canada,H,1
+2025-10-28,Norway,Japan,N,2
+2025-10-29,Iceland,Northern Ireland,H,3
+2025-11-27,Finland,Austria,N,0
+2025-11-28,France,Sweden,H,1
+2025-11-28,Germany,Spain,H,0
+2025-11-28,Netherlands,Portugal,A,1
+2025-11-28,Norway,Brazil,N,2
+2025-11-29,England,China,H,8
+2025-11-29,Estonia,Lithuania,H,-2
+2025-12-01,Denmark,Norway,N,0
+2025-12-01,Finland,Belgium,N,0
+2025-12-01,Norway,Denmark,N,0
+2025-12-02,England,Ghana,H,2
+2025-12-02,France,Sweden,A,0
+2025-12-02,Germany,Spain,A,-3
+2025-12-02,Netherlands,South Korea,H,5

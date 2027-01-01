@@ -1,0 +1,1672 @@
+{
+ "categories": [
+  [
+   "Seurat ja järjestöt",
+   "Clubs and associations"
+  ],
+  [
+   "Liikuntapaikat",
+   "Sports facilities"
+  ],
+  [
+   "Arkiliikunta",
+   "Active travel"
+  ],
+  [
+   "Hyvinvointi",
+   "Wellbeing"
+  ],
+  [
+   "Urheilu",
+   "Sport"
+  ]
+ ],
+ "tools": [
+  {
+   "id": 21,
+   "key": "tukilovi",
+   "name": "Tukilovi",
+   "category": 0,
+   "question": [
+    "Keihin avustusleikkaus kasautuu?",
+    "How concentrated could a grant cut be?"
+   ],
+   "fields": [
+    [
+     "org",
+     "s",
+     "Saajatunnus",
+     "Recipient code"
+    ],
+    [
+     "stream",
+     "s",
+     "Avustuslaji",
+     "Grant stream"
+    ],
+    [
+     "amount",
+     "pos",
+     "Myönnetty summa",
+     "Amount awarded"
+    ]
+   ],
+   "params": [
+    {
+     "key": "cut",
+     "label": [
+      "Kokonaisleikkaus",
+      "Total cut"
+     ],
+     "unit": "%",
+     "min": 1,
+     "max": 35,
+     "step": 1,
+     "default": 10
+    },
+    {
+     "key": "loss",
+     "label": [
+      "Suuren menetyksen raja",
+      "Large loss threshold"
+     ],
+     "unit": "%",
+     "min": 5,
+     "max": 90,
+     "step": 5,
+     "default": 20
+    },
+    {
+     "key": "grid",
+     "label": [
+      "Jaon tarkkuus",
+      "Allocation step"
+     ],
+     "unit": "choice",
+     "min": 0,
+     "max": 4,
+     "step": 1,
+     "default": 0,
+     "choices": [
+      [
+       "Jatkuva",
+       "Continuous"
+      ],
+      [
+       "0,01 €",
+       "€0.01"
+      ],
+      [
+       "1 €",
+       "€1"
+      ],
+      [
+       "100 €",
+       "€100"
+      ],
+      [
+       "1 000 €",
+       "€1,000"
+      ]
+     ]
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 3000,
+   "extras": []
+  },
+  {
+   "id": 22,
+   "key": "hakukaanne",
+   "name": "Hakukäänne",
+   "category": 0,
+   "question": [
+    "Voiko hakemusten jakauma kääntää vertailun?",
+    "Could a change in the application mix reverse the result?"
+   ],
+   "fields": [
+    [
+     "stream",
+     "s",
+     "Avustuslaji",
+     "Grant stream"
+    ],
+    [
+     "early_n",
+     "n+",
+     "Alun hakemukset",
+     "Applications before"
+    ],
+    [
+     "early_yes",
+     "n",
+     "Alun myönteiset",
+     "Positive before"
+    ],
+    [
+     "late_n",
+     "n+",
+     "Lopun hakemukset",
+     "Applications after"
+    ],
+    [
+     "late_yes",
+     "n",
+     "Lopun myönteiset",
+     "Positive after"
+    ]
+   ],
+   "params": [
+    {
+     "key": "budget",
+     "label": [
+      "Siirrettävä osuus enintään",
+      "Maximum share to move"
+     ],
+     "unit": "%",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 15
+    },
+    {
+     "key": "protect",
+     "label": [
+      "Säilytä yhteisestä osuudesta",
+      "Keep of common share"
+     ],
+     "unit": "%",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 50
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 300
+  },
+  {
+   "id": 23,
+   "key": "roolivara",
+   "name": "Roolivara",
+   "category": 0,
+   "question": [
+    "Mihin tehtävään tarvitaan varahenkilö?",
+    "Which role needs a trained backup?"
+   ],
+   "fields": [
+    [
+     "person",
+     "s",
+     "Vapaaehtoisen koodi",
+     "Volunteer code"
+    ],
+    [
+     "role",
+     "s",
+     "Tehtävä",
+     "Role"
+    ],
+    [
+     "need",
+     "n+",
+     "Tarve yhteensä",
+     "Total required"
+    ]
+   ],
+   "params": [
+    {
+     "key": "absent",
+     "label": [
+      "Poissa samanaikaisesti",
+      "Absent at once"
+     ],
+     "unit": "",
+     "min": 1,
+     "max": 2,
+     "step": 1,
+     "default": 1
+    }
+   ],
+   "sourceKind": "synthetic",
+   "limit": 800
+  },
+  {
+   "id": 24,
+   "key": "vuorojousto",
+   "name": "Vuorojousto",
+   "category": 0,
+   "question": [
+    "Kestääkö vakiovuoro yhden peruutuksen?",
+    "Can the weekly practice plan absorb a cancellation?"
+   ],
+   "fields": [
+    [
+     "week",
+     "n+",
+     "Viikko",
+     "Week"
+    ],
+    [
+     "minute",
+     "minute",
+     "Aloitusminuutti",
+     "Start minute"
+    ]
+   ],
+   "params": [
+    {
+     "key": "preferred",
+     "label": [
+      "Toiveaika",
+      "Preferred time"
+     ],
+     "unit": "clock",
+     "min": 0,
+     "max": 1430,
+     "step": 10,
+     "default": 1080
+    },
+    {
+     "key": "change",
+     "label": [
+      "Aikasiirron paino",
+      "Time change weight"
+     ],
+     "unit": "×",
+     "min": 0,
+     "max": 4,
+     "step": 0.5,
+     "default": 1.5
+    },
+    {
+     "key": "nextWeek",
+     "label": [
+      "Myös seuraava viikko saa muuttua",
+      "Allow changing the following week"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "sourceKind": "synthetic",
+   "limit": 500,
+   "extras": []
+  },
+  {
+   "id": 25,
+   "key": "taukakaiku",
+   "name": "Taukakaiku",
+   "category": 0,
+   "question": [
+    "Palaako ryhmä tauon jälkeen?",
+    "Will the group return after a break?"
+   ],
+   "fields": [
+    [
+     "day",
+     "date",
+     "Päivä",
+     "Date"
+    ],
+    [
+     "open",
+     "bin?",
+     "Harjoitus pidettiin",
+     "Session held"
+    ],
+    [
+     "members",
+     "n+?",
+     "Ryhmäkoko",
+     "Group size"
+    ],
+    [
+     "visits",
+     "n?",
+     "Osallistujia",
+     "Attendees"
+    ]
+   ],
+   "params": [
+    {
+     "key": "k",
+     "label": [
+      "Vertailukertoja",
+      "Neighbour sessions"
+     ],
+     "unit": "",
+     "min": 3,
+     "max": 28,
+     "step": 1,
+     "default": 10
+    },
+    {
+     "key": "gapWeight",
+     "label": [
+      "Välipäivien paino",
+      "Days off weight"
+     ],
+     "unit": "×",
+     "min": 0,
+     "max": 4,
+     "step": 0.25,
+     "default": 1.5
+    },
+    {
+     "key": "next",
+     "label": [
+      "Päiviä aineiston lopusta seuraavaan kertaan",
+      "Days from data end to next session"
+     ],
+     "unit": "d",
+     "min": 1,
+     "max": 35,
+     "step": 1,
+     "default": 2
+    },
+    {
+     "key": "margin",
+     "label": [
+      "Vaadittu etu lohkovirheinä",
+      "Required gain in block errors"
+     ],
+     "unit": "×",
+     "min": 0,
+     "max": 2,
+     "step": 0.5,
+     "default": 0
+    },
+    {
+     "key": "breakDays",
+     "label": [
+      "Pitkä tauko parivertailussa",
+      "Long gap in matched comparison"
+     ],
+     "unit": "d",
+     "min": 1,
+     "max": 21,
+     "step": 1,
+     "default": 4
+    }
+   ],
+   "sourceKind": "synthetic",
+   "limit": 4000,
+   "optionalColumns": [
+    "members"
+   ],
+   "extras": []
+  },
+  {
+   "id": 26,
+   "key": "kenttakato",
+   "name": "Kenttäkato",
+   "category": 1,
+   "question": [
+    "Entä jos kaksi lähikenttää suljetaan?",
+    "What if two nearby pitches close together?"
+   ],
+   "fields": [
+    [
+     "id",
+     "s",
+     "Kohdetunnus",
+     "Location code"
+    ],
+    [
+     "x",
+     "km",
+     "Itä km",
+     "Easting km"
+    ],
+    [
+     "y",
+     "km",
+     "Pohjoinen km",
+     "Northing km"
+    ],
+    [
+     "people",
+     "n",
+     "Asukkaita",
+     "Residents"
+    ],
+    [
+     "kind",
+     "s",
+     "Tyyppi",
+     "Kind"
+    ]
+   ],
+   "params": [
+    {
+     "key": "radius",
+     "label": [
+      "Etäisyysraja",
+      "Distance limit"
+     ],
+     "unit": "km",
+     "min": 0.5,
+     "max": 12,
+     "step": 0.5,
+     "default": 2
+    },
+    {
+     "key": "error",
+     "label": [
+      "Sijaintiepävarmuus",
+      "Location uncertainty"
+     ],
+     "unit": "km",
+     "min": 0,
+     "max": 1.5,
+     "step": 0.01,
+     "default": 0.71
+    },
+    {
+     "key": "cluster",
+     "label": [
+      "Yhdistä lähekkäiset kentät",
+      "Merge nearby pitches"
+     ],
+     "unit": "m",
+     "min": 0,
+     "max": 400,
+     "step": 50,
+     "default": 0
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 12000
+  },
+  {
+   "id": 27,
+   "key": "rajavuoro",
+   "name": "Rajavuoro",
+   "category": 1,
+   "question": [
+    "Missä naapurikunnat hyötyvät toisistaan?",
+    "Which towns benefit from sharing sports halls?"
+   ],
+   "fields": [
+    [
+     "id",
+     "s",
+     "Kohdetunnus",
+     "Location code"
+    ],
+    [
+     "x",
+     "km",
+     "Itä km",
+     "Easting km"
+    ],
+    [
+     "y",
+     "km",
+     "Pohjoinen km",
+     "Northing km"
+    ],
+    [
+     "people",
+     "n",
+     "Asukkaita",
+     "Residents"
+    ],
+    [
+     "kind",
+     "s",
+     "Tyyppi",
+     "Kind"
+    ],
+    [
+     "city",
+     "s",
+     "Kunta",
+     "Municipality"
+    ]
+   ],
+   "params": [
+    {
+     "key": "quota",
+     "label": [
+      "Paikkoja kumpaankin suuntaan",
+      "Places in each direction"
+     ],
+     "unit": "",
+     "min": 10,
+     "max": 5000,
+     "step": 10,
+     "default": 500
+    },
+    {
+     "key": "error",
+     "label": [
+      "Sijaintiepävarmuus",
+      "Location uncertainty"
+     ],
+     "unit": "km",
+     "min": 0,
+     "max": 1.5,
+     "step": 0.01,
+     "default": 0.71
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 12000
+  },
+  {
+   "id": 28,
+   "key": "lajilenkki",
+   "name": "Lajilenkki",
+   "category": 1,
+   "question": [
+    "Mahtuvatko uinti ja ulkosali samalle lenkille?",
+    "Can one outing include a swim and an outdoor gym?"
+   ],
+   "fields": [
+    [
+     "id",
+     "s",
+     "Kohdetunnus",
+     "Location code"
+    ],
+    [
+     "x",
+     "km",
+     "Itä km",
+     "Easting km"
+    ],
+    [
+     "y",
+     "km",
+     "Pohjoinen km",
+     "Northing km"
+    ],
+    [
+     "people",
+     "n",
+     "Asukkaita",
+     "Residents"
+    ],
+    [
+     "kind",
+     "s",
+     "Tyyppi",
+     "Kind"
+    ]
+   ],
+   "params": [
+    {
+     "key": "loop",
+     "label": [
+      "Lenkin enimmäispituus",
+      "Maximum loop length"
+     ],
+     "unit": "km",
+     "min": 1,
+     "max": 30,
+     "step": 0.5,
+     "default": 6
+    },
+    {
+     "key": "error",
+     "label": [
+      "Sijaintiepävarmuus",
+      "Location uncertainty"
+     ],
+     "unit": "km",
+     "min": 0,
+     "max": 1.5,
+     "step": 0.01,
+     "default": 0.71
+    },
+    {
+     "key": "sectors",
+     "label": [
+      "Tarkista myös ruudun osat",
+      "Also check subareas"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 90000,
+   "extras": [
+    [
+     "from",
+     "s?",
+     "Yhteyden alku",
+     "Link from"
+    ],
+    [
+     "to",
+     "s?",
+     "Yhteyden loppu",
+     "Link to"
+    ],
+    [
+     "length",
+     "u?",
+     "Verkkomatka km",
+     "Network km"
+    ]
+   ]
+  },
+  {
+   "id": 29,
+   "key": "maksuaukko",
+   "name": "Maksuaukko",
+   "category": 1,
+   "question": [
+    "Minkä kentän maksutieto kannattaa selvittää?",
+    "Which pitch fee should be verified first?"
+   ],
+   "fields": [
+    [
+     "id",
+     "s",
+     "Kohdetunnus",
+     "Location code"
+    ],
+    [
+     "x",
+     "km",
+     "Itä km",
+     "Easting km"
+    ],
+    [
+     "y",
+     "km",
+     "Pohjoinen km",
+     "Northing km"
+    ],
+    [
+     "people",
+     "n",
+     "Asukkaita",
+     "Residents"
+    ],
+    [
+     "kind",
+     "s",
+     "Tyyppi",
+     "Kind"
+    ],
+    [
+     "free",
+     "s?",
+     "Maksuton",
+     "Free of charge"
+    ]
+   ],
+   "params": [
+    {
+     "key": "radius",
+     "label": [
+      "Etäisyysraja",
+      "Distance limit"
+     ],
+     "unit": "km",
+     "min": 0.5,
+     "max": 12,
+     "step": 0.5,
+     "default": 2
+    },
+    {
+     "key": "audits",
+     "label": [
+      "Tarkistettavia tietoja",
+      "Number of checks"
+     ],
+     "unit": "",
+     "min": 1,
+     "max": 2,
+     "step": 1,
+     "default": 2
+    },
+    {
+     "key": "freeRate",
+     "label": [
+      "Oletus maksuttomista",
+      "Assumed free share"
+     ],
+     "unit": "%",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 50
+    },
+    {
+     "key": "expected",
+     "label": [
+      "Painota keskiarvoa takuun sijaan",
+      "Prioritise mean over guarantee"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 12000,
+   "extras": []
+  },
+  {
+   "id": 30,
+   "key": "tuntisiirto",
+   "name": "Tuntisiirto",
+   "category": 2,
+   "question": [
+    "Riittääkö kellonaikojen muutos selittämään eron?",
+    "Can a change in timing explain the gap?"
+   ],
+   "fields": [
+    [
+     "hour",
+     "hour",
+     "Tunti",
+     "Hour"
+    ],
+    [
+     "reference",
+     "u",
+     "Vertailumäärä",
+     "Reference count"
+    ],
+    [
+     "observed",
+     "u",
+     "Havaittu määrä",
+     "Observed count"
+    ]
+   ],
+   "params": [
+    {
+     "key": "window",
+     "label": [
+      "Sallittu siirtymä",
+      "Allowed time shift"
+     ],
+     "unit": "h",
+     "min": 0,
+     "max": 12,
+     "step": 1,
+     "default": 2
+    },
+    {
+     "key": "wrap",
+     "label": [
+      "Salli siirto yli keskiyön",
+      "Allow shifts across midnight"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "drift",
+     "label": [
+      "Viereiselle tunnille enintään",
+      "Allow adjacent-hour error up to"
+     ],
+     "unit": "%",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 24,
+   "extras": []
+  },
+  {
+   "id": 31,
+   "key": "sohjojalki",
+   "name": "Sohjojälki",
+   "category": 2,
+   "question": [
+    "Näkyykö eilinen lumi tämän päivän pyöräilyssä?",
+    "Does past snow help explain today’s cycling volume?"
+   ],
+   "fields": [
+    [
+     "day",
+     "date",
+     "Päivä",
+     "Date"
+    ],
+    [
+     "temp",
+     "temp",
+     "Lämpötila",
+     "Temperature"
+    ],
+    [
+     "rain",
+     "u",
+     "Sademäärä mm",
+     "Precipitation mm"
+    ],
+    [
+     "snow",
+     "u",
+     "Lumensyvyys cm",
+     "Snow depth cm"
+    ],
+    [
+     "count",
+     "u?",
+     "Ohituksia",
+     "Crossings"
+    ]
+   ],
+   "params": [
+    {
+     "key": "maxDays",
+     "label": [
+      "Lumimuistin pisin puoliintumisaika",
+      "Longest snow half-life"
+     ],
+     "unit": "d",
+     "min": 1,
+     "max": 14,
+     "step": 1,
+     "default": 7
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 8000
+  },
+  {
+   "id": 32,
+   "key": "paluukaiku",
+   "name": "Paluukaiku",
+   "category": 2,
+   "question": [
+    "Vastaako illan paluu juuri saman aamun liikennettä?",
+    "Do evening flows mirror that particular morning?"
+   ],
+   "fields": [
+    [
+     "day",
+     "date",
+     "Päivä",
+     "Date"
+    ],
+    [
+     "route",
+     "s",
+     "Reitti",
+     "Route"
+    ],
+    [
+     "morning",
+     "n",
+     "Menot aamulla",
+     "Morning outbound"
+    ],
+    [
+     "evening",
+     "n",
+     "Paluut illalla",
+     "Evening reverse"
+    ]
+   ],
+   "params": [
+    {
+     "key": "minDays",
+     "label": [
+      "Vähintään vertailupäiviä",
+      "Minimum comparable days"
+     ],
+     "unit": "d",
+     "min": 5,
+     "max": 60,
+     "step": 1,
+     "default": 20
+    },
+    {
+     "key": "withinMonth",
+     "label": [
+      "Vain saman kuukauden illat",
+      "Same calendar month only"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 30000
+  },
+  {
+   "id": 33,
+   "key": "kiertovara",
+   "name": "Kiertovara",
+   "category": 2,
+   "question": [
+    "Kuinka monta pyörää tarvitaan päivän alussa?",
+    "How many bikes are needed at opening time?"
+   ],
+   "fields": [
+    [
+     "station",
+     "s",
+     "Asema",
+     "Station"
+    ],
+    [
+     "minute",
+     "minute",
+     "Minuutti",
+     "Minute"
+    ],
+    [
+     "leaves",
+     "n",
+     "Lähtöjä",
+     "Departures"
+    ],
+    [
+     "arrives",
+     "n",
+     "Palautuksia",
+     "Returns"
+    ]
+   ],
+   "params": [
+    {
+     "key": "delay",
+     "label": [
+      "Palautuksen käsittelyaika",
+      "Turnaround time"
+     ],
+     "unit": "min",
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "default": 10
+    },
+    {
+     "key": "clock",
+     "label": [
+      "Kellon epätarkkuus",
+      "Clock error"
+     ],
+     "unit": "min",
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "default": 1
+    },
+    {
+     "key": "faults",
+     "label": [
+      "Lisäviiveitä per asema",
+      "Extra delays per station"
+     ],
+     "unit": "",
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "default": 1
+    },
+    {
+     "key": "repair",
+     "label": [
+      "Lisäviiveen pituus",
+      "Extra delay"
+     ],
+     "unit": "min",
+     "min": 5,
+     "max": 120,
+     "step": 5,
+     "default": 30
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 90000,
+   "extras": [
+    [
+     "docks",
+     "n+?",
+     "Telakoita",
+     "Dock capacity"
+    ],
+    [
+     "add",
+     "n?",
+     "Tuotu käyttöön",
+     "Added ready bikes"
+    ],
+    [
+     "remove",
+     "n?",
+     "Viety huoltoon",
+     "Removed bikes"
+    ]
+   ]
+  },
+  {
+   "id": 34,
+   "key": "ikaviive",
+   "name": "Ikäviive",
+   "category": 3,
+   "question": [
+    "Auttaako viidennen luokan tulos kolmen vuoden päähän?",
+    "Does the grade 5 result help three years later?"
+   ],
+   "fields": [
+    [
+     "area",
+     "s",
+     "Alue",
+     "Area"
+    ],
+    [
+     "year",
+     "year",
+     "Vuosi",
+     "Year"
+    ],
+    [
+     "grade5",
+     "pct?",
+     "Viides luokka %",
+     "Grade 5 %"
+    ],
+    [
+     "grade8",
+     "pct?",
+     "Kahdeksas luokka %",
+     "Grade 8 %"
+    ]
+   ],
+   "params": [
+    {
+     "key": "ridge",
+     "label": [
+      "Painojen vakautus",
+      "Weight stabilisation"
+     ],
+     "unit": "",
+     "min": 0,
+     "max": 50,
+     "step": 1,
+     "default": 8
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 12000
+  },
+  {
+   "id": 35,
+   "key": "peittoraja",
+   "name": "Peittoraja",
+   "category": 3,
+   "question": [
+    "Kestääkö muutoksen suunta puuttuvat kuntatiedot?",
+    "Is the direction robust to missing municipalities?"
+   ],
+   "fields": [
+    [
+     "area",
+     "s",
+     "Kunta",
+     "Municipality"
+    ],
+    [
+     "year",
+     "year",
+     "Vuosi",
+     "Year"
+    ],
+    [
+     "percent",
+     "pct?",
+     "Osuus %",
+     "Share %"
+    ]
+   ],
+   "params": [
+    {
+     "key": "step",
+     "label": [
+      "Muutosraja puuttuvalle parille",
+      "Change cap for missing pairs"
+     ],
+     "unit": "pp",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 100
+    },
+    {
+     "key": "exceptions",
+     "label": [
+      "Muutosrajan sallittuja poikkeuksia",
+      "Exceptions to change cap"
+     ],
+     "unit": "",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 12000,
+   "extras": []
+  },
+  {
+   "id": 36,
+   "key": "kyselykolmio",
+   "name": "Kyselykolmio",
+   "category": 3,
+   "question": [
+    "Minkä kahden kysymyksen ristiintaulukko auttaisi eniten?",
+    "Which pair of survey items is most useful to tabulate?"
+   ],
+   "fields": [
+    [
+     "area",
+     "s",
+     "Alue",
+     "Area"
+    ],
+    [
+     "below_hour",
+     "pct",
+     "Alle tunti liikuntaa %",
+     "Below one hour %"
+    ],
+    [
+     "short_sleep",
+     "pct",
+     "Lyhyt uni %",
+     "Short sleep %"
+    ],
+    [
+     "lonely",
+     "pct",
+     "Yksinäisyys %",
+     "Loneliness %"
+    ]
+   ],
+   "params": [
+    {
+     "key": "rounding",
+     "label": [
+      "Ristiosuuden virhemarginaali",
+      "Joint share tolerance"
+     ],
+     "unit": "pp",
+     "min": 0,
+     "max": 25,
+     "step": 0.5,
+     "default": 1
+    },
+    {
+     "key": "goal",
+     "label": [
+      "Tavoiteltu välin kavennus",
+      "Target interval reduction"
+     ],
+     "unit": "pp",
+     "min": 0.5,
+     "max": 50,
+     "step": 0.5,
+     "default": 10
+    },
+    {
+     "key": "marginal",
+     "label": [
+      "Lähtöosuuksien virhemarginaali",
+      "Input share tolerance"
+     ],
+     "unit": "pp",
+     "min": 0,
+     "max": 10,
+     "step": 0.5,
+     "default": 0
+    }
+   ],
+   "sourceKind": "finland",
+   "limit": 1000,
+   "extras": [
+    [
+     "ab",
+     "pct?",
+     "Yhteinen A ja B %",
+     "A and B %"
+    ],
+    [
+     "bc",
+     "pct?",
+     "Yhteinen B ja C %",
+     "B and C %"
+    ],
+    [
+     "ca",
+     "pct?",
+     "Yhteinen C ja A %",
+     "C and A %"
+    ],
+    [
+     "label_a",
+     "s?",
+     "Mittarin A nimi",
+     "Label A"
+    ],
+    [
+     "label_b",
+     "s?",
+     "Mittarin B nimi",
+     "Label B"
+    ],
+    [
+     "label_c",
+     "s?",
+     "Mittarin C nimi",
+     "Label C"
+    ]
+   ]
+  },
+  {
+   "id": 37,
+   "key": "vastapari",
+   "name": "Vastapari",
+   "category": 4,
+   "question": [
+    "Miltä joukkueet näyttävät samoja vastustajia vastaan?",
+    "How do two teams compare against shared opponents?"
+   ],
+   "fields": [
+    [
+     "day",
+     "date",
+     "Päivä",
+     "Date"
+    ],
+    [
+     "team",
+     "s",
+     "Joukkue",
+     "Team"
+    ],
+    [
+     "opponent",
+     "s",
+     "Vastustaja",
+     "Opponent"
+    ],
+    [
+     "venue",
+     "s",
+     "Pelipaikka",
+     "Venue"
+    ],
+    [
+     "margin",
+     "int",
+     "Maaliero",
+     "Goal difference"
+    ]
+   ],
+   "params": [
+    {
+     "key": "days",
+     "label": [
+      "Otteluparin aikaraja",
+      "Maximum day gap"
+     ],
+     "unit": "d",
+     "min": 30,
+     "max": 1080,
+     "step": 30,
+     "default": 360
+    },
+    {
+     "key": "cap",
+     "label": [
+      "Maalieron katto",
+      "Goal margin cap"
+     ],
+     "unit": "",
+     "min": 1,
+     "max": 10,
+     "step": 1,
+     "default": 4
+    }
+   ],
+   "sourceKind": "national",
+   "limit": 7500
+  },
+  {
+   "id": 38,
+   "key": "tasoitusikkuna",
+   "name": "Tasoitusikkuna",
+   "category": 4,
+   "question": [
+    "Kuinka usein joukkue tasoittaa pian takaiskun jälkeen?",
+    "How often does the team equalise soon after falling behind?"
+   ],
+   "fields": [
+    [
+     "game",
+     "s",
+     "Ottelu",
+     "Match"
+    ],
+    [
+     "minute",
+     "goal",
+     "Maaliminuutti",
+     "Goal minute"
+    ],
+    [
+     "own",
+     "bin",
+     "Oman joukkueen maali",
+     "Scored by focal team"
+    ]
+   ],
+   "params": [
+    {
+     "key": "window",
+     "label": [
+      "Aika tasoitukseen",
+      "Equaliser window"
+     ],
+     "unit": "min",
+     "min": 3,
+     "max": 35,
+     "step": 1,
+     "default": 15
+    }
+   ],
+   "sourceKind": "national",
+   "limit": 35000,
+   "extras": [
+    [
+     "fixture",
+     "s?",
+     "Yhteinen ottelutunnus",
+     "Shared match ID"
+    ]
+   ]
+  },
+  {
+   "id": 39,
+   "key": "leimavarjo",
+   "name": "Leimavarjo",
+   "category": 4,
+   "question": [
+    "Oliko rastiväli hidas vai siirtyikö leimausaika?",
+    "A slow orienteering leg or a shifted timestamp?"
+   ],
+   "fields": [
+    [
+     "runner",
+     "s",
+     "Suunnistajan koodi",
+     "Runner code"
+    ],
+    [
+     "leg",
+     "n+",
+     "Rastiväli",
+     "Leg"
+    ],
+    [
+     "seconds",
+     "pos",
+     "Aika s",
+     "Time s"
+    ]
+   ],
+   "params": [
+    {
+     "key": "threshold",
+     "label": [
+      "Pienin aikapoikkeama",
+      "Minimum timing deviation"
+     ],
+     "unit": "s",
+     "min": 5,
+     "max": 90,
+     "step": 5,
+     "default": 30
+    },
+    {
+     "key": "cancel",
+     "label": [
+      "Vähintään kumoutuu",
+      "Minimum cancellation"
+     ],
+     "unit": "%",
+     "min": 30,
+     "max": 95,
+     "step": 5,
+     "default": 65
+    },
+    {
+     "key": "noise",
+     "label": [
+      "Vähimmäispoikkeama suhteessa kohinaan",
+      "Minimum noise multiple"
+     ],
+     "unit": "×",
+     "min": 0,
+     "max": 4,
+     "step": 0.25,
+     "default": 0
+    },
+    {
+     "key": "weighted",
+     "label": [
+      "Painota tarkempaa väliaikaa",
+      "Weight by leg precision"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "ranked",
+     "label": [
+      "Opetettu malli (koe)",
+      "Trained model (trial)"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "review",
+     "label": [
+      "Erillinen tarkistuslista, enintään",
+      "Separate review list, up to"
+     ],
+     "unit": "",
+     "min": 0,
+     "max": 40,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "reviewMin",
+     "label": [
+      "Listan vähimmäispisteet",
+      "Minimum score for the queue"
+     ],
+     "unit": "",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "sourceKind": "synthetic",
+   "limit": 25000,
+   "extras": []
+  },
+  {
+   "id": 40,
+   "key": "tahtipoimu",
+   "name": "Tahtipoimu",
+   "category": 4,
+   "question": [
+    "Missä kohtaa luisteluryhmän yhteinen tahti hajoaa?",
+    "Where does the skating team lose synchrony?"
+   ],
+   "fields": [
+    [
+     "skater",
+     "s",
+     "Luistelijan koodi",
+     "Skater code"
+    ],
+    [
+     "cue",
+     "n+",
+     "Liikkeen numero",
+     "Cue"
+    ],
+    [
+     "scheduled",
+     "u",
+     "Suunniteltu aika ms",
+     "Planned time ms"
+    ],
+    [
+     "observed",
+     "u",
+     "Havaittu aika ms",
+     "Observed time ms"
+    ]
+   ],
+   "params": [
+    {
+     "key": "threshold",
+     "label": [
+      "Tarkistusraja",
+      "Review threshold"
+     ],
+     "unit": "ms",
+     "min": 20,
+     "max": 250,
+     "step": 10,
+     "default": 100
+    },
+    {
+     "key": "span",
+     "label": [
+      "Peräkkäisiä liikkeitä",
+      "Consecutive cues"
+     ],
+     "unit": "",
+     "min": 1,
+     "max": 6,
+     "step": 1,
+     "default": 2
+    },
+    {
+     "key": "external",
+     "label": [
+      "Vertaa suoraan ulkoiseen kelloon",
+      "Use an external reference clock"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "smooth",
+     "label": [
+      "Kolmen liikkeen mediaani",
+      "Three-cue median"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "episodes",
+     "label": [
+      "Sovita poikkeamajaksot",
+      "Fit shift intervals"
+     ],
+     "unit": "bool",
+     "min": 0,
+     "max": 1,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "instrument",
+     "label": [
+      "Jaksojen mittauskohina (0 = arvio)",
+      "Noise for intervals (0 = estimate)"
+     ],
+     "unit": "ms",
+     "min": 0,
+     "max": 150,
+     "step": 1,
+     "default": 0
+    },
+    {
+     "key": "rho",
+     "label": [
+      "Mittausvirheiden riippuvuus (ρ)",
+      "Error autocorrelation (ρ)"
+     ],
+     "unit": "",
+     "min": 0,
+     "max": 0.9,
+     "step": 0.05,
+     "default": 0
+    }
+   ],
+   "sourceKind": "synthetic",
+   "limit": 10000,
+   "extras": [
+    [
+     "offset_ms",
+     "int?",
+     "Kellokorjaus ms",
+     "Calibration ms"
+    ],
+    [
+     "clock_ms",
+     "int?",
+     "Kellon yhteinen virhe ms",
+     "Shared clock error ms"
+    ]
+   ]
+  }
+ ]
+}

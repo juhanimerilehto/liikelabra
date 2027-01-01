@@ -1,0 +1,2058 @@
+<!doctype html>
+<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-qAzNaZnoSUhSeMV4SvkZBVWhWRNaCnto2+p0NDR4fN0='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#11034a"><link rel="icon" href="data:,"><title>Liikelabra · Hakukäänne</title><style>*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#150950;--navy:#10034a;--type:#29273f;--sub:#625f75;--brand:#dc155a;--deep:#b10b4a;--teal:#006960;--aqua:#caf2e6;--linen:#f7f8fb;--paper:#fff;--line:#dedee9;--round:15px;--soft:#f2f1f8;font-family:"Segoe UI",Inter,Arial,sans-serif;font-variant-numeric:tabular-nums;color:var(--type);background:var(--linen);font-synthesis:none}
+html{scroll-padding-top:18px}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;line-height:1.55}
+body:has(dialog[open]){overflow:hidden}
+main{flex:1}
+main:focus,main#content:focus-visible{outline:none}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,b,strong{color:var(--ink)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.032em}
+h1{font-size:clamp(36px,4.4vw,55px);font-weight:750;letter-spacing:-.049em}
+h2{font-size:26px;font-weight:700}
+h3{font-size:20px;font-weight:670}
+p{line-height:1.55;overflow-wrap:anywhere}
+p+p{margin-top:11px}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--deep)}
+button,input,textarea,select{font:inherit;color:inherit}
+button{border:0;background:transparent;padding:0;cursor:pointer;text-align:inherit}
+input,select,textarea{min-width:0}
+input[type="search"]::-webkit-search-cancel-button{cursor:pointer}
+button:disabled{opacity:.48;cursor:default}
+button,a{touch-action:manipulation}
+button,a,summary{transition:color .17s,background-color .17s,border-color .17s,box-shadow .17s,transform .17s}
+:is(button,a,summary,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #009b91;outline-offset:3px}
+svg{display:block;flex-shrink:0}
+a svg{display:inline-block;vertical-align:middle}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";display:inline-block;width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg);margin:0 5px 3px auto}
+details[open]>summary:after{transform:rotate(225deg);margin-bottom:-3px}
+.wrap{width:min(1200px,91.5%);margin-inline:auto}
+.skip{position:absolute;top:-99px;background:white;padding:10px 24px;z-index:5}
+.skip:focus{top:0}
+header{background:var(--navy);color:white}
+.mast,.brand,.utility,.mast nav,.lang,.offline,.foot,.footlinks{display:flex;align-items:center}
+.mast{min-height:78px;justify-content:space-between;gap:40px}
+.brand{gap:15px;align-items:center;text-decoration:none;color:white}
+.brand:hover{color:white}
+
+.mastname{font-size:21px;font-weight:690;letter-spacing:-.055em;padding-left:0}
+.mast nav{margin-right:auto;gap:29px;height:78px}
+.mast nav a{position:relative;text-decoration:none;font-size:14px;font-weight:560;color:#d4cee9;height:100%;display:flex;align-items:center}
+.mast nav a:hover,.mast nav a.active{color:#fff}
+.mast nav a.active:after{position:absolute;height:3px;background:#ff367b;bottom:0;left:0;right:0;content:""}
+.utility{gap:23px;margin-left:auto}
+.offline{gap:7px;font-size:13px;color:#cfcde1}
+.offline svg{color:#82d8c8}
+.lang{margin-left:auto;background:#ffffff11;border:1px solid #ffffff3d;border-radius:22px;padding:3px}
+.lang button{border-radius:18px;font-size:12px;padding:4px 11px;text-align:center;font-weight:700;color:#e5e3f0}
+.lang button[aria-pressed=true]{background:white;color:var(--ink)}
+.lang button[aria-pressed=false]:hover{background:#ffffff1a}
+header :is(a,button):focus-visible{outline-color:#a6f1dc}
+footer{border-top:1px solid var(--line);margin-top:62px;background:white}
+.foot{font-size:13px;color:var(--sub);justify-content:space-between;padding-block:28px;gap:20px;flex-wrap:wrap}
+.footlinks{gap:26px;flex-wrap:wrap}
+.foot a{color:var(--ink)}
+.foot a:hover{color:var(--deep)}
+.hero{display:grid;grid-template-columns:45% 55%;margin-top:30px;border-radius:20px;overflow:hidden;background:#e2f2eb;min-height:336px}
+.intro{padding:42px clamp(25px,3.8vw,60px);align-self:center}
+.kicker,.overline,.eyebrow{display:flex;align-items:center;gap:10px;font-size:11.5px;line-height:1.4;font-weight:690;text-transform:uppercase;letter-spacing:.105em;color:var(--teal)}
+.kicker i,.overline i{display:inline-block;width:24px;height:3px;background:var(--brand);border-radius:3px;flex-shrink:0}
+.intro h1{font-size:clamp(43px,4.7vw,68px);font-weight:750;line-height:1;letter-spacing:-.048em;margin:19px 0 16px}
+:lang(en) .intro h1{font-size:clamp(39px,4.05vw,58px)}
+.intro p{font-size:16px;max-width:397px;line-height:1.5;color:#2d3f4a}
+.actions{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.intro .actions{margin-top:25px}
+.primary,.secondary,.textbutton,.quiet,.icon,.back,.steps a,.tabs button,.cat,.readmore{display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1.3;font-weight:640;text-decoration:none;color:var(--ink)}
+.primary,.secondary,.textbutton{font-size:14px}
+.primary,.secondary{padding:13px 20px;min-height:44px;border-radius:8px}
+.primary{background:var(--ink);color:white;gap:14px}
+.primary:hover:not(:disabled){background:#34267e;color:#fff}
+.secondary{background:white;border:1px solid #c8c8d8}
+.secondary:hover:not(:disabled),.tabs button:hover,.cat:hover,.steps a:hover{background:#ebebf3}
+.quiet,.textbutton{padding:6px 0}
+.quiet{font-size:12.5px;gap:5px}
+.textbutton:hover,.quiet:hover:not(:disabled),.back:hover{color:var(--deep)}
+.icon{width:34px;height:34px;border-radius:50%;background:#f1f0f8}
+.icon:hover{background:#e8e7f2}
+.landscape{display:block;width:100%;height:100%;min-height:100%;object-fit:cover;object-position:49% 53%}
+.directory{padding-top:35px}
+.titles{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.titles h2{display:flex;align-items:baseline;gap:12px;font-size:29px}
+#total{font-size:14px;font-weight:550;letter-spacing:0;color:var(--sub)}
+.search{display:flex;align-items:center;gap:9px;color:var(--sub);border:1px solid #d6d7e3;border-radius:9px;background:#fff;padding-inline:13px;width:283px}
+.search input{appearance:none;outline:none!important;width:100%;height:41px;border:0;background:transparent;color:var(--type);font-size:14px}
+.search input::placeholder{color:#67657b}
+.search:focus-within{box-shadow:0 0 0 3px #007b7633;border-color:var(--teal)}
+.cats{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:15px 0 22px}
+.cat{padding:9px 16px;border:1px solid #dadbe6;color:#44415c;border-radius:24px;font-weight:590;font-size:13.5px}
+.cat[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.cards,.priorities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
+.toolcard,.pick{position:relative;background:white;padding:23px 25px 19px;border-radius:var(--round);border:1px solid #dfdfe9;display:flex;flex-direction:column;text-decoration:none;color:var(--type);overflow:hidden}
+.toolcard:hover,.pick:hover{transform:translateY(-3px);border-color:#bcb9d0;color:var(--ink);box-shadow:0 12px 22px rgba(32,14,92,.065)}
+.eyebrow{color:var(--sub);font-size:11px;letter-spacing:.08em}
+.number{color:var(--teal);border-radius:5px;padding:4px 7px;background:#e4f4ed;font-weight:700;font-size:12px;letter-spacing:.01em}
+.move{display:inline-flex;color:var(--ink);margin-left:auto}
+.toolcard:hover .move{color:var(--brand)}
+.toolcard h3,.pick h2{font-size:25px;margin:17px 0 6px;letter-spacing:-.039em}
+.toolcard p,.pick p{font-size:15px;line-height:1.47;color:#49475c;max-width:34ch}
+.minigraph{margin-top:auto;padding:21px 0 15px}
+.minigraph svg{width:100%;height:58px;pointer-events:none}
+.metadata{display:flex;align-items:center;justify-content:space-between;gap:4px;padding-top:12px;font-size:12px;font-weight:500;line-height:1.35;color:var(--sub);border-top:1px solid #efeff5}
+.metadata span:last-child{text-align:right}
+.empty{grid-column:1/-1;background:white;padding:30px;border-radius:var(--round)}
+.empty p{margin-bottom:20px}
+.endnote,.note{font-size:13px;color:var(--sub);line-height:1.5}
+.endnote{padding:22px 0 0}
+.reading{padding-top:55px;max-width:1060px}
+.reading h1{margin-top:20px;max-width:940px}
+.reading .lead{font-size:19px;color:#514e68;max-width:740px;margin-top:18px}
+.reading h2{margin-block:33px 17px}
+.priorities{margin:31px 0 25px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pick{border-top:4px solid var(--teal)}
+.pick:first-child{border-top-color:var(--brand)}
+.pick h2{margin:20px 0 10px}
+.readmore{font-size:14px;padding-top:22px;margin-top:auto;justify-content:flex-start}
+.entry{display:grid;grid-template-columns:230px 1fr 30px;align-items:center;gap:10px;color:#434157;text-decoration:none;padding:17px 14px;border-bottom:1px solid var(--line);font-size:15px}
+.entry:hover{background:white}
+.go{text-align:right}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 35px;margin:27px 0}
+.paragraph h3,.notebook h3{margin:0 0 11px;font-size:19px}
+.paragraph p{font-size:15.5px;max-width:77ch}
+.paragraph{padding:7px 0}
+.more{margin-block:14px 28px;display:grid;gap:9px;font-size:14px;overflow-wrap:anywhere}
+.more a{width:fit-content}
+.license{font-size:12px;color:var(--sub);white-space:nowrap;margin-left:3px}
+.notebook{border-top:1px solid var(--line);padding-top:22px}
+.studyhead{display:flex;align-items:center;gap:17px;font-size:14px;color:var(--sub)}
+.tag{display:inline-flex;color:var(--teal);font-size:13px;font-weight:690;padding:6px 12px;background:#dff3ea;border-radius:7px}
+.caution{background:#eaeaf6;border-radius:10px;padding:20px 23px}
+.caution p{max-width:none}
+.notebook .secondary{margin-top:12px}
+.breadcrumbs,.steps,.tooltitle,.tabs,.panelTop,.sourcetag,.controlname,.ends,.resulttop,.fighead,.pager,.modalTop,.modalFoot,.filebox,.fileinfo{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.breadcrumbs{padding-top:25px;justify-content:flex-start;gap:20px;font-size:13px;font-weight:530;color:var(--sub)}
+.breadcrumbs>.back{border-right:1px solid #d6d5e0;padding-right:19px}
+.steps{gap:8px;margin-left:auto}
+.steps a{font-size:13px;padding:8px 10px;border-radius:6px;gap:5px}
+.tooltitle{margin:21px 0 25px;align-items:flex-end;gap:18px}
+.tooltitle h1{font-size:clamp(35px,3.8vw,48px)}
+.tooltitle p{margin-top:7px;line-height:1.35;color:#4f4b65;font-size:18px}
+.tabs{background:#e8e8f1;border-radius:10px;padding:4px;gap:3px;flex-shrink:0}
+.tabs button{font-size:13px;letter-spacing:-.006em;min-height:36px;border-radius:7px;padding:9px 14px}
+.tabs button[aria-pressed=true]{background:white;box-shadow:0 2px 6px #17164b15}
+.analysis{display:grid;grid-template-columns:clamp(288px,27.5%,350px) minmax(0,1fr);gap:22px;align-items:start}
+.panel,.results,.block,.resultbox{min-width:0}
+.panel,.resultbox,.fold,.alert{border:1px solid var(--line);border-radius:var(--round);background:white}
+.block{padding:21px 23px}
+.block+.block{border-top:1px solid var(--line)}
+.block h2,.fighead h2{font-size:18px;letter-spacing:-.025em}
+.panelTop{margin-bottom:13px}
+.panelTop h2{font-size:18px}
+.block p{font-size:13.5px;color:#56546b;margin-top:8px}
+.sourcetag{justify-content:flex-start;gap:6px;font-size:12px;color:var(--sub)}
+.sourcetag svg,.sourcetag strong{color:var(--teal)}
+.sourcetag strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sourcetag span{flex-shrink:0}
+.drop{width:100%;margin:16px 0 8px;padding:14px 15px;display:flex;align-items:center;gap:13px;background:#f8f8fc;border:1px dashed #aaa8c4;border-radius:10px;justify-content:flex-start;font-size:14px;color:var(--ink);text-align:left}
+.drop small,.filebox small,.mapRow small{display:block;font-size:12px;color:var(--sub);margin-top:1px;line-height:1.4;overflow-wrap:anywhere}
+.drop:hover,.hot{border-color:var(--teal)!important;background:#e8f6f2!important}
+.block summary,.paste summary,.fold summary{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.4;color:var(--ink);font-weight:620;padding:8px 0}
+summary:hover{color:var(--deep)}
+.datafields{margin-top:10px;font-size:12.5px}
+.datafields>div{display:flex;align-items:baseline;gap:5px 9px;border-bottom:1px solid #e8e8ef;padding:7px 0;flex-wrap:wrap}
+.datafields code{color:var(--teal);font-size:12px}
+.datafields small{margin-left:auto;color:var(--sub)}
+.control{margin-top:17px}
+.control+.control{margin-top:19px}
+.controlname{gap:6px;font-size:13.5px;font-weight:560}
+.controlname label{line-height:1.35}
+.control output{background:#edecf8;color:var(--ink);border-radius:5px;padding:4px 8px;font-size:13px;font-weight:690;white-space:nowrap}
+.control input{display:block;width:100%;cursor:pointer;margin:8px 0 1px;height:21px;appearance:none;background:none;accent-color:var(--ink)}
+.control input::-webkit-slider-runnable-track{height:5px;background:linear-gradient(to right,#28136a var(--pct),#e2e1ed var(--pct));border-radius:5px}
+.control input::-webkit-slider-thumb{appearance:none;width:17px;height:17px;background:#fff;margin-top:-6px;border:4px solid #29176d;border-radius:50%;box-shadow:0 1px 3px #16094e3d}
+.control input::-moz-range-track{height:5px;background:linear-gradient(to right,#28136a var(--pct),#e2e1ed var(--pct));border-radius:5px}
+.control input::-moz-range-thumb{background:white;border:4px solid #28136a;border-radius:100%;width:10px;height:10px}
+.ends{font-size:11.5px;color:var(--sub)}
+.localnote{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;line-height:1.5;color:var(--sub)}
+.localnote svg{margin-top:2px;color:var(--teal)}
+.panel .localnote{border-top:1px solid #ebeaf0;padding:16px 22px}
+.resultbox{padding:21px 29px 23px}
+.resulttop .actions{gap:17px;flex-shrink:0}
+.overline{font-size:11px;letter-spacing:.08em;overflow-wrap:anywhere}
+.overline i{height:8px;width:8px;background:#00867c;border-radius:100%}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:20px 0 20px}
+.metric{min-width:0;padding:1px 12px 3px 21px;border-left:1px solid #e3e3ed;line-height:1.2}
+.metric:first-child{padding-left:0;border-left:none}
+.metric:last-child{padding-right:0}
+.metric div{font-size:13px;font-weight:540;min-height:23px;color:var(--sub)}
+.metric strong{display:inline-block;font-size:clamp(23px,2.4vw,36px);font-weight:705;letter-spacing:-.04em;line-height:1.15;overflow-wrap:anywhere}
+.metric:first-child strong{color:var(--deep)}
+.metric span{font-size:13px;color:var(--sub)}
+.metric.long strong{font-size:clamp(19px,1.8vw,26px)}
+.takeaway{font-size:15px;line-height:1.54;padding:14px 18px;background:#eaf6f2;border-radius:9px;color:#153f42;font-weight:480}
+.fighead{padding:24px 0 12px}
+.fighead h2{font-size:16.5px;line-height:1.28}
+.fighead small{font-weight:500;font-size:.87em;color:var(--sub)}
+.fighead button{flex-shrink:0}
+#plot{max-width:100%;overflow:auto;scrollbar-width:thin}
+#plot>svg{overflow:visible}
+#plot [data-hint]:hover{cursor:crosshair}
+figure figcaption{font-size:12.5px;color:var(--sub);line-height:1.45;margin-top:8px}
+.notice,.alert{display:flex;align-items:flex-start;gap:10px;font-size:13.5px;color:#544f68}
+.notice{padding:17px 6px;overflow-wrap:anywhere}
+.notice svg{margin-top:2px;color:var(--ink)}
+.alert{padding:30px}
+.alert h2{font-size:20px;margin-bottom:14px}
+.alert .actions{margin-top:20px}
+.fold{border-radius:11px;padding:0 21px}
+.fold+.fold{margin-top:10px}
+.fold summary{padding:16px 0;font-size:15px}
+.fold[open]{padding-bottom:18px}
+.fold p{font-size:14px;max-width:83ch}
+.fold p+.textbutton{margin-top:10px}
+.badge{font-size:12px;background:#f0f0f6;color:var(--sub);padding:2px 7px;border-radius:5px}
+.tablewrap{overflow:auto;max-height:520px}
+table{width:100%;font-size:13px;line-height:1.4;border-spacing:0;border-collapse:separate}
+td,th{border-bottom:1px solid #e8e7f0;text-align:left}
+td{padding:10px 12px;min-width:78px;max-width:340px;overflow-wrap:anywhere;vertical-align:top}
+td.numeric{text-align:right;white-space:nowrap}
+th{font-weight:650;font-size:12px;color:var(--ink);background:#f2f2f8;position:sticky;top:0;z-index:1}
+th button{display:block;padding:11px 12px;white-space:nowrap;width:100%}
+th button:hover{background:#e7e5f4}
+.pager{padding-top:12px;font-size:13px}
+dialog{border:none;border-radius:17px;padding:0;width:min(596px,92vw);max-height:90vh;color:var(--type);box-shadow:0 20px 90px #130a4d47}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#10083473;backdrop-filter:blur(3px)}
+.modalTop,.modalFoot{padding:19px 25px;flex-shrink:0}
+.modalTop h2{font-size:24px}
+.modalTop{border-bottom:1px solid var(--line)}
+.modalFoot{border-top:1px solid var(--line)}
+.modalBody{padding:19px 25px;overflow-y:auto;min-height:0;font-size:14px;scroll-padding:12px}
+.filebox{border:1px dashed #bbb8cf;padding:17px;background:#f9f9fd;border-radius:12px;margin:17px 0 12px}
+.filebox>div{margin-right:auto}
+#excelPanel{background:var(--pale,#e6f5f0);padding:13px 15px;border-radius:12px;margin:12px 0}
+.bookFields{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:14px}
+.bookFields label{font-size:13px;font-weight:650;min-width:0}
+.bookFields select,.bookFields input{margin-top:5px;width:100%;height:40px;font-size:15px;font-weight:400;background:white;color:var(--ink,#10034a);border:1px solid #c7c9d6;border-radius:8px;padding:0 10px}
+#sheetMessage{font-size:13px;line-height:1.5;margin:8px 0 0}
+#sheetMessage:empty{display:none}
+@media(max-width:500px){.bookFields{grid-template-columns:1fr;gap:8px}.bookFields input,.bookFields select{font-size:16px}}
+.filebox svg{color:var(--teal)}
+.filebox .secondary{padding:9px 13px;font-size:13px}
+.paste summary{font-size:14px;padding-block:12px}
+.paste{margin-bottom:10px}
+textarea,select{width:100%;background:#fff;border:1px solid #c9c8d7;border-radius:7px;padding:9px 10px;font-size:14px}
+textarea{margin-top:9px;font-family:Consolas,monospace;font-size:13px;resize:vertical;max-height:35vh}
+select{max-width:100%}
+select[aria-invalid=true]{border-color:#c21457}
+.inputError{padding:11px 16px;border-radius:8px;margin:12px 0;background:#fff0f2;color:#8f1432;font-size:14px}
+.fileinfo{padding:10px 13px;margin:12px 0;background:#e2f5ee;color:var(--teal);border-radius:8px}
+.fileinfo strong{color:var(--teal);margin-right:auto;overflow-wrap:anywhere}
+.fileinfo span{white-space:nowrap}
+#mapping h3{margin:18px 0 6px;font-size:18px}
+.mapRows{display:grid;gap:11px;margin:15px 0}
+.mapRow{display:grid;grid-template-columns:44% minmax(0,1fr);align-items:center;gap:13px}
+.mapRow label{font-weight:580;line-height:1.35}
+.mapRow small{font-weight:400;margin-top:4px}
+.tooltip,#toast{position:fixed;z-index:15;pointer-events:none;background:#160e45;color:#fff;padding:9px 12px;border-radius:7px;box-shadow:0 3px 12px #16094e24;font-size:13px;max-width:min(360px,92vw);overflow-wrap:anywhere;line-height:1.4}
+#toast{left:50%;transform:translateX(-50%);bottom:22px;font-size:14px;padding:14px 20px}
+.printMeta{display:none}
+.results[aria-busy=true]{opacity:.72}
+[hidden]{display:none!important}
+@media(max-width:1110px){
+ .wrap{width:93%}.mast{gap:26px}.mast nav{gap:21px}.offline{display:none}
+ .intro{padding:33px 30px}.intro p{font-size:15px}.hero{grid-template-columns:47% 53%}.intro .actions{gap:13px}
+ .analysis{gap:16px}.block{padding:17px 18px}.resultbox{padding:18px 20px}
+ .metric{padding:0 10px 0 14px}.metric div{font-size:12px}
+ .toolcard,.pick{padding:20px}.cards,.priorities{gap:15px}.toolcard h3{font-size:23px}
+ .foot{font-size:12px}.footlinks{gap:16px}
+}
+
+.outlook{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#e8e8f7;padding:18px 22px;margin-bottom:12px;border-radius:12px}
+.outlook h2{font-size:17px}
+.outlook p{font-size:14px;max-width:63ch;margin-top:8px}
+.outlook .actions{gap:4px;flex-shrink:0;align-items:flex-start;flex-direction:column}
+.modes{display:flex;gap:8px;margin-bottom:14px}
+.modes .secondary{padding:7px 12px;min-height:33px;font-size:13px}
+.modes button[aria-pressed=true]{background:var(--ink);color:white}
+@media(max-width:680px){.outlook{display:block}.outlook .actions{flex-direction:row;margin-top:9px;gap:15px}}
+@media print{.outlook .actions{display:none}.outlook{break-inside:avoid;padding:8px 0;background:white}.outlook h2{font-size:11pt}.outlook p{font-size:9pt}}
+
+.try{background:#f6f5fb;padding:16px 21px;border-top:1px solid var(--line);font-size:13px;grid-column:1/-1}
+.try p{margin:4px 0;color:#504e68}
+.try .quiet{color:var(--teal)}
+.try .quiet:hover{color:var(--deep)}
+.baseline{display:block;color:var(--sub);font-size:12px;line-height:1.35;margin-top:8px}
+@media(min-width:591px) and (max-width:750px){.try{display:grid;grid-template-columns:1fr auto;align-items:center}.try p{grid-column:1}.try .quiet{grid-column:2;grid-row:1/3}}
+@media(max-width:590px){.try{border-radius:0 0 var(--round) var(--round)}}
+.units{display:flex;align-items:center;gap:14px;font-weight:600;margin:12px 0}
+.units select{width:auto;max-width:50%;margin-left:auto;font-weight:400}
+@media(max-width:930px){
+ .brand{gap:8px}.mastname{font-size:19px}.mast nav{gap:18px}.mast{gap:22px}
+ .intro .actions{align-items:flex-start;flex-direction:column;gap:7px}.intro{padding:28px}.hero{min-height:278px}.intro h1{font-size:46px}
+ .cards,.priorities{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .analysis{grid-template-columns:259px minmax(0,1fr)}
+ .tooltitle{display:grid;align-items:start;gap:14px}.tabs{width:fit-content}
+ .resulttop{align-items:flex-start;flex-wrap:wrap;gap:8px}.resultbox{padding:19px 16px}
+ .metric strong{font-size:23px}.metric div{min-height:34px}.metric.long strong{font-size:18px}
+ .metrics{margin:17px 0}.fighead{padding-top:18px}.takeaway{font-size:14px}
+ .split{gap:18px 25px}.entry{grid-template-columns:185px 1fr 22px}
+ .block{padding-inline:15px}.panelTop h2{font-size:16px}.quiet{font-size:12px}
+ .drop{padding:11px;gap:10px}.panel .localnote{padding:14px}.sourcetag{gap:5px;font-size:11.5px}
+}
+@media(max-width:750px){
+ .wrap{width:calc(100% - 34px)}.mast{display:grid;grid-template-columns:1fr auto;grid-template-areas:"brand lang" "menu menu";row-gap:0;padding:5px 0 0}
+ .brand{grid-area:brand;width:fit-content}.utility{grid-area:lang}
+ .mast nav{height:45px;gap:23px;grid-area:menu;flex-wrap:wrap}.mast nav a{font-size:13px}
+ .hero{margin-top:19px;display:flex;flex-direction:column;min-height:auto;border-radius:15px}.intro{padding:25px;align-self:stretch}
+ .intro h1,:lang(en) .intro h1{font-size:43px;margin:13px 0}.intro h1 br{display:none}.intro h1 br:after{content:" "}.intro h1{max-width:470px}
+ .intro p{max-width:470px}.intro .actions{align-items:center;flex-direction:row;gap:18px;margin-top:18px}
+ .landscape{width:100%;height:auto;max-height:230px;min-height:140px;aspect-ratio:2.5/1}
+ .directory{padding-top:26px}.titles h2{font-size:26px}.search{width:229px}
+ .cats{gap:5px}.cat{font-size:12.5px;padding:8px 11px}.eyebrow{font-size:10px;gap:7px;letter-spacing:.065em}
+ .toolcard h3{font-size:21px}.toolcard p{font-size:14px}.metadata{font-size:11.5px}.toolcard,.pick{padding:18px}.minigraph{padding-top:15px}
+ .minigraph svg{height:48px}
+ .analysis{display:flex;flex-direction:column;gap:16px}.panel,.results{width:100%}.panel{display:grid;grid-template-columns:1fr 1fr}
+ .block+.block{border:0;border-left:1px solid var(--line)}.panel .localnote{grid-column:1/-1}
+ .resulttop{align-items:center}.block{padding:18px}.resultbox{padding:20px}
+ .metric strong{font-size:27px}.metric div{min-height:27px}
+ .breadcrumbs{gap:13px;padding-top:17px}.steps a{padding:5px}.steps .previous{display:none}
+ .tooltitle{margin-top:13px;margin-bottom:18px}.tooltitle p{font-size:16px}.reading{padding-top:32px}
+ .split{grid-template-columns:1fr;gap:13px}.reading .lead{font-size:17px}.reading h1{font-size:37px}.entry{font-size:14px}
+ .footlinks{gap:14px}.foot{flex-direction:column;align-items:flex-start;gap:14px}
+ footer{margin-top:37px}
+}
+@media(max-width:590px){
+ .cards,.priorities{grid-template-columns:1fr}.titles{flex-wrap:wrap}.search{width:100%}.toolcard p{max-width:none}
+ .toolcard h3{font-size:23px;margin-top:12px}.hero .intro{padding:23px 20px 20px}.intro .actions{gap:12px}
+ .intro h1,:lang(en) .intro h1{font-size:39px}.intro h1 br{display:initial}
+ .primary,.secondary{padding:12px 14px;font-size:13px}.textbutton{font-size:13px}.kicker{font-size:10.5px;letter-spacing:.07em}
+ .entry{display:flex;flex-wrap:wrap;gap:6px;padding:15px 3px}.entry>strong{flex:1}.entry>span:not(.go){order:3;flex-basis:100%}
+ .panel{display:block}.block+.block{border:0;border-top:1px solid var(--line)}.block{padding:16px 18px}
+ .panel .localnote{display:none}.block p{font-size:13px;line-height:1.45}.control{margin-top:13px}.control+.control{margin-top:12px}
+ .breadcrumbs>span{display:none}.tabs button{padding:9px 10px;font-size:12.5px;gap:6px}
+ .resultbox{padding:16px 14px}.takeaway{font-size:13.6px;padding:12px 14px}
+ .overline{font-size:10.5px}.resulttop .actions{gap:16px}.resulttop{gap:6px}
+ .metrics{margin-top:15px;gap:0;grid-template-columns:1fr 1fr}
+ .metric:first-child{grid-column:1/-1;padding-bottom:10px;margin-bottom:11px;border-bottom:1px solid #e8e8f3}
+ .metric:nth-child(2){border-left:0;padding-left:0}
+ .metric div{min-height:0;margin-bottom:5px}
+ .metric strong{font-size:24px}.metric:first-child strong{font-size:30px}
+ .fighead{gap:5px;flex-wrap:wrap}.fighead h2{font-size:16px}
+ .filebox{flex-wrap:wrap;gap:8px;padding:13px}.filebox .secondary{width:100%}
+ .modalTop,.modalFoot,.modalBody{padding:16px 18px}.modalTop h2{font-size:21px}
+ .mapRow label{font-size:13px}.mapRow select{font-size:13px}.mapRow small{font-size:11px}
+ .fold{padding:0 14px}.fold summary{font-size:14px}.notice{font-size:13px}
+ .footlinks{flex-direction:column;align-items:flex-start;gap:10px}
+}
+@media(max-width:375px){
+ .wrap{width:calc(100% - 24px)}.intro h1,:lang(en) .intro h1{font-size:35px}.mast nav{gap:14px}.mast nav a{font-size:12px}
+ .tabs button{padding-inline:8px}.tabs button svg{display:none}
+ .tooltitle h1{font-size:32px}.controlname{font-size:13px}.block{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@page{size:A4 portrait;margin:13mm}
+@media print{
+ html,body{background:white!important;display:block;font-size:10pt;color:#222;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ header,footer,.skip,.steps,.back,.tabs,.panel,.fold,.resulttop .actions,.fighead button,.tooltip,#toast,dialog,.secondary,.primary,.search,.cats,.endnote{display:none!important}
+ .wrap{width:100%;max-width:none}.breadcrumbs{padding:0;display:block}.breadcrumbs>span{display:block}
+ .breadcrumbs:before{content:"Liikelabra  /  ";font-weight:bold;color:var(--ink)}.tooltitle{margin:10pt 0 9pt}
+ .tooltitle h1{font-size:28pt}.tooltitle p{font-size:13pt}.analysis{display:block}.resultbox{border:0;padding:0}
+ .metric:first-child{grid-column:auto;border:0;padding-bottom:0;margin:0}.metrics{grid-template-columns:repeat(3,minmax(0,1fr));margin:10pt 0}
+ .printMeta{display:block;font-size:9.5pt;margin:0 0 12pt;overflow-wrap:anywhere}
+ .overline{font-size:8pt}.metric strong,.metric:first-child strong{font-size:19pt}.metric div{min-height:auto;margin-bottom:5px}
+ .takeaway{font-size:10.5pt}.fighead{padding:14pt 0 9pt}.fighead h2{font-size:12pt}.notice,figcaption{font-size:9pt}
+ #plot{overflow:visible}#plot>svg{max-width:100%;height:auto;max-height:102mm}figure,.paragraph,.toolcard,.pick{break-inside:avoid}
+ .paragraph p,.more{font-size:10pt}.paragraph h3{font-size:13pt}.split{grid-template-columns:1fr 1fr;gap:9pt 18pt}.notebook{padding-top:5pt}.foot{display:none}
+ .hero{display:flex;flex-direction:row}.intro{width:50%;padding:15pt}.intro h1{font-size:25pt}.intro p{font-size:10pt}.intro .actions{display:none}.landscape{width:50%;height:160pt}
+ .cards{grid-template-columns:1fr 1fr}.toolcard{padding:10pt}.toolcard h3{font-size:14pt}.toolcard p{font-size:10pt}.minigraph{display:none}
+}
+.otherCases{margin:14px 0;padding-top:12px;border-top:1px solid var(--line);font-size:.77rem;color:var(--sub)}
+.caseList{display:grid;gap:6px;margin-top:5px}
+.caseButton{display:flex;align-items:center;gap:8px;min-height:37px;text-align:left;background:#f1f7f6;color:var(--teal);font-size:.845rem;font-weight:600;line-height:1.35;border:1px solid #d5e8e4;padding:8px 11px;border-radius:9px}
+.caseButton:hover,.caseButton.chosen{background:#dff4ee;border-color:#accfc8}
+.save{border-top:1px solid var(--line);margin-top:14px;padding-top:9px}
+.save small{display:block;color:var(--sub);font-size:.76rem;line-height:1.45}
+.extraReports{border:1px solid var(--line);background:white;border-radius:var(--round);padding:16px 21px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.extraReports h2{font-size:.98rem;letter-spacing:-.02em;margin:0 auto 0 0}
+.reportList,.modes,.filterrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.modes button,.reportList button{padding:8px 11px;font-size:.81rem;text-align:left;line-height:1.35;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.modes button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#tableNote:not(:empty){font-size:.91rem;margin:14px 0;color:var(--sub);overflow-wrap:anywhere}
+.filterrow{margin:15px 0 13px;justify-content:space-between}
+.tablefilter{display:flex;background:var(--linen);color:var(--sub);align-items:center;gap:7px;border-radius:9px;padding:7px 10px;border:1px solid var(--line);font-size:.875rem;width:230px;max-width:100%}
+.tablefilter input{background:none;border:none;color:var(--type);width:100%;min-width:0}
+.tablefilter input:focus{outline:none}
+.tablefilter:focus-within{outline:2px solid var(--teal)}
+@media(max-width:700px){.extraReports{padding:12px 14px;gap:9px}.modes{gap:6px}.filterrow{gap:2px}.tablefilter{width:100%}}
+@media print{.extraReports,.filterrow,.caseList,.save{display:none!important}}
+.figsave{display:flex;flex-shrink:0;gap:14px}
+.fighead{flex-wrap:wrap}
+.results:focus-visible{outline-offset:6px;border-radius:12px}
+.undoData{display:flex;width:fit-content;margin-top:5px;text-align:left;white-space:normal}
+.control.inactive{color:#655f78;background:#f4f3f8;border-radius:10px;padding:8px}
+.control.inactive input{cursor:not-allowed;opacity:.5}
+@media print{.undoData{display:none!important}}
+
+.directoryTools{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px}
+.directoryTools .secondary{font-size:14px;min-height:43px;padding:9px 16px}
+.candidate{display:flex;align-items:center;justify-content:space-between;background:#eff7f5;border:1px solid #d6e8e3;border-radius:11px;width:100%;margin:8px 0;gap:8px;padding:14px;text-align:left;color:var(--ink);font-size:15px}
+.candidate:hover{background:#e4f6ee;border-color:var(--teal)}
+.candidate small{display:block;color:var(--type);font-size:13px;font-weight:400;margin-top:3px}
+.candidate svg{flex-shrink:0;color:var(--teal)}
+#findStatus{overflow-wrap:anywhere;display:block;margin:10px 0 15px}
+#findTools h3{margin:12px 0;font-size:16px;line-height:1.42}
+#findTools .fold{margin-top:12px}
+@media(max-width:884px){.titles{flex-wrap:wrap}.directoryTools{justify-content:flex-start}.directoryTools .search{max-width:234px}}
+@media(max-width:676px){.directoryTools{display:grid;grid-template-columns:1fr auto;width:100%;gap:8px}.directoryTools .secondary{font-size:13px;padding:9px 12px}.directoryTools .search{grid-area:1/1;min-width:0;max-width:none;width:100%}.directoryTools .search input{min-width:0;font-size:13px}}
+@media(max-width:435px){.directoryTools{grid-template-columns:1fr}.directoryTools .search input{font-size:16px}}
+@media print{.directoryTools{display:none!important}}
+td.wordCell{min-width:120px}
+td.nameCell{min-width:182px}
+td.wideCell{min-width:254px}
+.viewBar,.tableView,.rowOrder,.viewChoice,.resultEntry h3{display:flex;align-items:center}
+.viewBar{justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tableView{gap:2px;background:var(--soft);border-radius:11px;padding:3px}
+.viewChoice{min-height:32px;gap:6px;justify-content:center;line-height:1.2;font-size:13px;font-weight:620;padding:6px 11px;color:var(--sub);border-radius:8px}
+.viewChoice[aria-pressed=true]{color:var(--navy);box-shadow:0 1px 5px #15095018;background:white}
+.viewChoice:hover:not(:disabled){color:var(--deep)}
+.rowOrder{gap:6px;max-width:100%;min-width:0}
+.rowOrder select,.rowOrder button{background:white;border:1px solid var(--line);border-radius:8px;height:36px;color:var(--ink);font-size:13px}
+.rowOrder select{min-width:0;padding:4px 7px;max-width:min(222px,calc(100% - 44px));text-overflow:ellipsis}
+.rowOrder button{width:37px;font-size:17px}
+.resultRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,324px),1fr));align-items:start;gap:12px;max-height:590px;overflow:auto;overscroll-behavior:auto;padding-right:3px}
+.resultEntry{border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px;min-width:0;color:var(--ink);font-variant-numeric:tabular-nums}
+.resultEntry h3{margin:0;background:#f1f3fc;padding:10px 13px;color:var(--sub);font-size:12px;font-weight:590;gap:15px;justify-content:space-between;line-height:1.35}
+.resultEntry h3 span{max-width:75%;text-align:right;color:var(--ink);font-weight:680;overflow-wrap:anywhere;font-size:14px}
+.resultEntry dl,.resultEntry dd,.resultEntry dt{margin:0}
+.resultEntry dl{padding:1px 13px 3px}
+.resultEntry dl>div{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);align-items:baseline;gap:9px;padding:7px 0;overflow-wrap:anywhere;line-height:1.35}
+.resultEntry dl>div+div{border-top:1px solid #eaeaf4}
+.resultEntry dt{color:var(--sub);font-size:13px}
+.resultEntry dd{font-weight:580;text-align:right}
+.resultEntry dl>div.longPair{grid-template-columns:1fr;gap:3px}
+.resultEntry .longPair dd{text-align:left}
+@media(max-width:540px){
+ .rowOrder,.rowOrder select,.tableView,.tableView button{flex-grow:1}
+ .rowOrder select{font-size:15px;max-width:calc(100% - 44px)}
+ .pager{gap:6px}.pager button{font-size:12px;gap:2px}.pager span{font-size:12px;text-align:center}
+}
+</style></head><body><a class="skip" href="#content">Siirry sisältöön / Skip to main content</a><header id="head"></header><main id="content" tabindex="-1"></main><footer id="foot"></footer><dialog id="dialog" aria-labelledby="modalHeading"></dialog><div class="tooltip" id="tip" hidden></div><div role="status" id="toast" hidden></div><noscript>Ota JavaScript käyttöön paikallista laskentaa varten. Enable JavaScript for local analysis.</noscript><script>'use strict';
+(()=>{
+const config={"cases":{"22":[{"file":"22-extra.csv","name":["Viisi tukilajia","Five grant schemes"],"data":["Helsingin vuosien 2024 ja 2025 yhteiset liikunta-avustuslajit, joista kummaltakin vuodelta vähintään kymmenen riviä.","Helsinki sports grant schemes with ten or more rows in both 2024 and 2025."],"options":{},"csv":"stream,early_n,early_yes,late_n,late_yes\nKohdeavustus,33,11,29,15\nMuiden liikuntaa edistävien yhteisöjen avustus,33,28,34,31\nTapahtuma-avustus,53,41,65,52\nTilankäyttöavustus,242,231,233,224\nToiminta-avustus,291,282,283,274\n"},{"file":"22-swaps.csv","name":["Helsinki · luokitusvaihdot","Helsinki · label swaps"],"data":["Helsingin liikunta-avustukset 2023 ja 2024. Vähintään kymmenen riviä kumpanakin vuonna. Lisätulokset näyttävät, kuinka monta kuvitteellista päätösluokkien vaihtoa muuttaisi suunnan.","Helsinki sports grants in 2023 and 2024. At least ten records in each year. See how many hypothetical label swaps could reverse the comparison."],"options":{"budget":15},"csv":"stream,early_n,early_yes,late_n,late_yes\nMuiden liikuntaa edistävien yhteisöjen avustus,18,15,33,28\nMuu,40,18,80,49\nTapahtuma-avustus,55,38,53,41\nTilankäyttöavustus,260,247,242,231\nToiminta-avustus,315,307,291,282\n"}]},"sources":{"hel":{"name":"Helsingin kaupunki · Avustukset","url":"https://avoindata.suomi.fi/data/fi/dataset/helsingin-kaupungin-avustukset"}},"notes":{"22":{"kind":"bounds","sources":["hel"],"action":["Seuratuen arvioija näkee, riippuuko myönteisten päätösten osuuden muutos siitä, millaisia hakemuksia tuli.","A funding analyst can check whether an apparent change in approval rates depends on the application mix."],"data":["Helsinki 2023 ja 2025. Neljä yhteistä liikunta-avustuslajia, joissa on kumpanakin vuonna vähintään kymmenen riviä.","Helsinki, 2023 and 2025. Four shared sport grant streams with at least ten records in each year."],"how":["Laske muutos lajeittain ja anna kummallekin vuodelle sama keskimääräinen lajijakauma. Siirrä sallittu paino pienimmän tai suurimman muutoksen suuntaan ja säilytä valittu osuus kummankin vuoden yhteisestä pohjasta.","Compute changes by stream and apply the same average mix to both years. Shift weight toward the smallest or largest change while preserving a chosen fraction of each stream’s smaller share."],"known":["Vakiointi ja Simpsonin paradoksi kuvaavat ryhmäjakauman vaikutusta kokonaislukuun. Rajoitetun kokonaisvaihteluetäisyyden ääriarvot tunnetaan myös optimoinnissa.","Standardisation and Simpson’s paradox explain the role of mix in an aggregate comparison. Extremes under a total variation budget are also established in optimisation."],"proposal":["Suojaa osa lajien painosta ja laske, paljonko painoa pitäisi siirtää tasatulokseen. Lisäkokeessa hakemusmäärät ja myöntöjen vuosisummat säilyvät. Kuinka monta myönteisen ja kielteisen kirjauksen vaihtoa tarvitaan, jos samaa korjausta vaaditaan kaikilla vuosipainoilla? Jos paino on ensin tiedossa, sama määrä tai yksi vaihto vähemmän riittää pahimmassakin tapauksessa.","Protect a share of each weight and find the minimum shift for a tie. The additional test holds application counts and each year’s total approvals fixed. How many label swaps would work for every annual mix? When the weight is known first, the worst case requires that many swaps or one fewer."],"pilot":["Helsingissä 2023–2024 suunta vaihtui 17 vaihdolla jollakin vuosipainolla, 29 vaihdolla keskellä ja 36 vaihdolla kaikilla vuosipainoilla. Kun paino tiedettiin, 35 riitti pahimmillaan. Kahdessa muussa vuosiparissa suunta säilyi. Vaihtoehdot tarkistettiin 12 252 vertailussa, joissa lähtötilanteella oli suunta.","In Helsinki in 2023–2024 a reversal took 17 label swaps for some mix, 29 at the midpoint and 36 for a common plan covering every mix. With the weight known first, 35 sufficed in the worst case. Two other year pairs resisted reversal. Checks included 12,252 comparisons with a non-tied starting point."],"test":["Valitse Helsinki · luokitusvaihdot ja avaa Päätösten vaihdot. Etsi viimeisestä esimerkistä äärijakauma. Vaihda siirtoraja yhteen prosenttiin. Tarkista taulukosta erikseen tasatulos ja suunnan vaihtuminen. Päätaulukko sallii muitakin painoja kuin vuosijakaumien sekoitukset.","Choose Helsinki · label swaps and open Decision swaps. Find the extreme allocation in the last example. Set the shift limit to 1%. Check ties and sign reversals separately. The main table also allows weights outside the set of annual mixtures."],"limit":["Yksi vaihto muuttaa kahden saman vuoden hakemuksen luokitusta eri lajeissa. Tämä on herkkyyskoe. Se ei havaitse virheitä eikä arvioi päätösten oikeudenmukaisuutta. Positiivinen summa tulkitaan myönnöksi. Sama hakija voi toistua.","A swap changes two applications in different streams within one year. It is a sensitivity test. It cannot diagnose errors or assess fairness. A positive amount counts as an approval. Applicants can occur more than once."],"schema":["Yksi rivi kutakin molempina vuosina mukana ollutta lajia kohti. Anna hakemusten ja myönteisten päätösten lukumäärät samoilla rajauksilla.","Supply one row per shared stream, with application and approval counts under consistent inclusion rules."],"verdict":["Tarkka erityistulos kahden vuoden luokitusvaihdoille. Jälkikäteen valittavan vaihtotavan hyöty on rajattu yhteen vaihtoon, kun verrataan pahinta sallittua vuosipainoa ja kaikille yhteistä korjausta.","A bounded result for label swaps across two annual tables. Under the annual mixtures, the worst-case benefit of adjusting the swap plan to a known weight is at most one swap."],"primarySources":["hel"]}},"literature":[{"id":22,"title":"Extremum Problems with Total Variation Distance and their Applications","url":"https://arxiv.org/abs/1301.4763"},{"id":22,"title":"Resolution of Simpson’s paradox via the common cause principle","url":"https://papers.neurips.cc/paper_files/paper/2025/file/3f66d5cdbe032bb750f2dc523357b7a5-Paper-Conference.pdf"},{"id":22,"title":"Sensitivity Analysis for Binary Outcome Misclassification in Randomization Tests via Integer Programming","url":"https://arxiv.org/abs/2201.03111"},{"id":22,"title":"The quantification of Simpson’s paradox and other contributions to contingency table theory","url":"https://doi.org/10.1371/journal.pone.0262502"},{"id":22,"title":"Adjustability in robust linear optimization","url":"https://doi.org/10.1007/s10107-023-02049-w"},{"id":22,"title":"Hypothesis Testing and the Neyman-Pearson Lemma","url":"https://stat210a.berkeley.edu/fall-2025/reader/hypothesis-testing.html"}],"figures":{},"cover":null,"license":"MIT License\n\nCopyright (c) 2026 Juhani Merilehto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n","scenarios":{"22":{"options":{"protect":0},"text":["Poista avustuslajien vähimmäispainot.","Remove the minimum weight for each stream."]}}};
+const makeLab=(()=>{const module={exports:{}};
+/* Liikelabra. The same code runs locally in Node and in a browser. */
+'use strict';
+function makeLab(specs, solvers, examples={},models={},caseData=()=>undefined) {
+  const num=(a,b)=>a-b, sum=a=>a.reduce((s,v)=>s+v,0), avg=a=>sum(a)/a.length;
+  const median=a=>{const b=[...a].sort(num), n=b.length;return (b[(n-1)>>1]+b[n>>1])/2};
+  const group=(a,fn)=>{const m=new Map();for(const r of a){const key=typeof fn==='string'?r[fn]:fn(r);if(!m.has(key))m.set(key,[]);m.get(key).push(r)}return m};
+  const unique=a=>[...new Set(a)], clamp=(x,lo,hi)=>Math.max(lo,Math.min(hi,x));
+  const index=(a,b)=>String(a)<String(b)?-1:String(a)>String(b)?1:0;
+  const rnd=(x,p=4)=>typeof x==='number'?Number(x.toFixed(p)):x;
+  const frac=(a,b)=>b?a/b:0,ratio=(a,b)=>100*frac(a,b);
+  const day=d=>Date.parse(d+'T00:00:00Z')/86400000;
+  const keyOf=s=>String(s).trim().toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/[^a-z0-9]/g,'');
+  const label=(lang,fi,en)=>lang==='en'?en:fi;
+  function find(id){const k=keyOf(id), spec=specs.tools.find(d=>String(d.id)===String(id)||d.key===k||keyOf(d.name)===k);if(!spec)throw Error('Tuntematon työkalu / Unknown tool');return spec}
+  function parse(text,lang='fi'){
+    const t=(a,b)=>label(lang,a,b);
+    if(typeof text!=='string'||text.length>12*1024*1024)throw Error(t('Käytä alle 12 Mt:n CSV-tiedostoa.','Use a CSV file under 12 MB.'));
+    let s=text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').replace(/\n+$/,'');
+    if(s.includes('\0'))throw Error(t('Tallenna taulukko UTF-8 CSV -muodossa.','Save the table in UTF-8 CSV format.'));
+    let sep=s.match(/^sep=([,;\t])\n/i)?.[1];if(sep)s=s.slice(6);
+    const head=s.split('\n',1)[0].replace(/"(?:[^"]|"")*"/g,'');
+    if(!sep)sep=[';',',','\t'].sort((a,b)=>head.split(b).length-head.split(a).length)[0];
+    const records=[];let q=false,afterQuote=false,cell='',row=[];
+    const fail=()=>{throw Error(t('Tarkista CSV-rivin lainausmerkit. Rivi ','Check quotation marks on CSV row ')+(records.length+1))};
+    const push=()=>{if(cell.length>2048||row.length>99)throw Error(t('Liian leveä CSV tai liian pitkä kenttä.','Too many columns or a field is too long.'));row.push(cell.trim());cell='';afterQuote=false};
+    for(let i=0;i<=s.length;i++){
+      const c=s[i]??'\n';
+      if(q){if(c==='"'){if(s[i+1]==='"'){cell+='"';i++}else{q=false;afterQuote=true}}else cell+=c;continue}
+      if(c===sep)push();
+      else if(c==='\n'){push();if(row.some(v=>v!==''))records.push(row);row=[];if(records.length>90001)throw Error(t('Enintään 90 000 havaintoa.','At most 90,000 records.'))}
+      else if(c==='"'){if(cell.trim()||afterQuote)fail();q=true;cell=''}
+      else if(afterQuote){if(!/\s/.test(c))fail()}
+      else cell+=c;
+    }
+    if(q)fail();
+    const headers=records.shift();
+    if(!headers||headers.length<2||!records.length)throw Error(t('Tarvitaan otsikkorivi ja havaintoja. Erota sarakkeet pilkulla, puolipisteellä tai sarkaimella.','Include a header and records, separated by commas, semicolons or tabs.'));
+    if(headers.some(x=>!x)||unique(headers.map(a=>a.toLowerCase())).length!==headers.length)throw Error(t('Anna jokaiselle sarakkeelle eri otsikko.','Every column must have a unique, non-empty name.'));
+    const bad=records.findIndex(r=>r.length!==headers.length);
+    if(bad>=0)throw Error(t('Väärä sarakemäärä rivillä ','Different column count on row ')+(bad+2)+'.');
+    return {headers,records,separator:sep};
+  }
+  function csv(rows,sep=',',decimalComma=false){
+    return rows.map(row=>row.map(v=>{
+      if(v===null||v===undefined)return '';
+      let text=typeof v==='number'&&decimalComma?String(v).replace('.',','):String(v);
+      if(typeof v==='string'&&/^[\u0000-\u0020]*[=+@-]/.test(v))text="'"+text;
+      return text.includes(sep)||/["\r\n]/.test(text)?'"'+text.replace(/"/g,'""')+'"':text;
+    }).join(sep)).join('\r\n')+'\r\n';
+  }
+  function columns(id){const x=find(id);return x.fields.concat(x.extras||[])}
+  function required(id,ix){const s=find(id);return ix<s.fields.length&&!s.optionalColumns?.includes(s.fields[ix][0])}
+  function guess(id,headers,withOptions=false){
+    return (withOptions?columns(id):find(id).fields).map(([name,,fi,en])=>{
+      let n=headers.findIndex(x=>x===name);if(n>=0)return n;
+      const opts=[name,fi,en].map(keyOf);
+      const idx=headers.map((h,i)=>opts.includes(keyOf(h))?i:-1).filter(i=>i>=0);
+      return idx.length===1?idx[0]:-1;
+    });
+  }
+// Suggest by distinct named columns only. Final validation belongs to run().
+  function suggest(input,lang='fi'){
+    const {headers,records}=typeof input==='string'?parse(input,lang):input;
+    if(!Array.isArray(headers)||!Array.isArray(records))throw Error('Missing headers or records');
+    const result=[];
+    for(const s of specs.tools){
+      const ix=guess(s.id,headers,true),fields=columns(s.id),seen=new Set(),missing=[];
+      let matched=0,needed=0;
+      for(let j=0;j<ix.length;j++){
+        const ok=ix[j]>=0&&!seen.has(ix[j]);
+        if(ok)seen.add(ix[j]);
+        if(!required(s.id,j))continue;
+        needed++;
+        if(ok)matched++;else missing.push(fields[j][0]);
+      }
+      if(!matched||matched<Math.min(2,needed))continue;
+      let compatible=true;
+      if(s.id>=26&&s.id<=29&&ix[4]>=0){
+        const kinds=new Set(records.map(r=>keyOf(r[ix[4]])));
+        const water=['swim','uinti','gym','ulkosali','link','yhteys'].some(k=>kinds.has(k));
+        const sites=['site','kentta','sali'].some(k=>kinds.has(k));
+        if((s.id===28&&sites)||(s.id!==28&&water))compatible=false;
+      }
+      result.push({id:s.id,key:s.key,name:s.name,matched,needed,missing,
+        extra:seen.size-matched,complete:!missing.length&&compatible&&records.length<=s.limit,compatible,limit:s.limit});
+    }
+    return result.sort((a,b)=>Number(b.complete)-Number(a.complete)||Number(b.compatible)-Number(a.compatible)||
+      b.matched/b.needed-a.matched/a.needed||b.matched-a.matched||b.extra-a.extra||a.id-b.id);
+  }
+  function fromParsed(id,parsed,map,lang='fi'){
+    const spec=find(id);map=map??guess(id,parsed.headers,true);
+    const fields=columns(id),selected=map.filter(i=>i>=0);
+    if(![spec.fields.length,fields.length].includes(map.length)||map.some((i,j)=>!Number.isInteger(i)||i<(required(id,j)?0:-1)||i>=parsed.headers.length)||unique(selected).length!==selected.length)
+      throw Error(label(lang,'Yhdistä pakolliset kentät eri sarakkeisiin.','Map required fields to distinct columns.'));
+    const pairs=map.flatMap((i,j)=>i<0?[]:[[fields[j][0],i]]);
+    return parsed.records.map(r=>Object.fromEntries(pairs.map(([k,i])=>[k,r[i]])));
+  }
+  function validate(id,input,lang='fi'){
+    const spec=find(id),t=(a,b)=>label(lang,a,b);
+    if(typeof input==='string') input=fromParsed(id,parse(input,lang),null,lang);
+    if(!Array.isArray(input)||!input.length||input.length>spec.limit)throw Error(t('Sallittu rivimäärä on 1–','Allowed number of rows is 1–')+spec.limit+'.');
+    const bounds={n:[0,1e8], 'n+':[1,1e8], bin:[0,1],int:[-1000,1000],hour:[0,23],minute:[0,1439],goal:[1,90],year:[1800,2300],pct:[0,100],km:[-30000,30000],temp:[-100,100],pos:[1e-8,1e11],u:[0,1e11]};
+    const integers=['n','n+','bin','int','hour','minute','goal','year'];
+    const defined=columns(id);
+    return input.map((row,j)=>{
+      const result={};
+      defined.forEach(([key,kind,fi,en],ix)=>{
+        if(ix>=spec.fields.length&&!Object.hasOwn(row??{},key))return;
+        const type=kind.replace('?',''),val=Object.hasOwn(row??{},key)?row[key]:null;
+        let s=String(val??'').trim();
+        const bad=(a,b)=>{throw Error(t('Rivi ','Row ')+(j+2)+' · '+t(fi,en)+' — '+t(a,b))};
+        if(type==='bin'&&typeof val==='boolean')s=val?'1':'0';
+        if(!s&&kind.endsWith('?')){result[key]=type==='s'?'':null;return}
+        if(!s)bad('arvo puuttuu','missing value');
+        if(type==='s'){
+          if(typeof val==='object'||s.length>110||/[\u0000-\u001f]/.test(s))bad('käytä lyhyttä tekstitunnusta','use a short text identifier');
+          // Translate only reserved fields. Never change an organisation or person code.
+          if(key==='kind')s=new Map([['koti','home'],['ruutu','home'],['home','home'],['kentta','site'],['sali','site'],['site','site'],['uinti','swim'],['swim','swim'],['ulkosali','gym'],['gym','gym'],['yhteys','link'],['link','link']]).get(keyOf(s))??s;
+          if(key==='free')s=new Map([['kylla','yes'],['ei','no'],['yes','yes'],['no','no'],['unknown','unknown'],['tuntematon','unknown'],['eitietoa','unknown']]).get(keyOf(s))??s;
+          if(key==='venue'){
+            const code=new Map([['h','H'],['home','H'],['koti','H'],['a','A'],['away','A'],['vieras','A'],['n','N'],['neutral','N'],['neutraali','N']]).get(keyOf(s));
+            if(!code)bad('käytä H, A tai N','use H, A or N');
+            s=code;
+          }
+          result[key]=s;return;
+        }
+        if(type==='date'){
+          const finnish=s.match(/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/);
+          if(finnish)s=finnish[3]+'-'+finnish[2].padStart(2,'0')+'-'+finnish[1].padStart(2,'0');
+          if(!/^\d{4}-\d\d-\d\d$/.test(s)||!Number.isFinite(day(s))||new Date(s+'T00:00:00Z').toISOString().slice(0,10)!==s)bad('käytä muotoa VVVV-KK-PP','use YYYY-MM-DD');
+          result[key]=s;return
+        }
+        if(type==='minute'&&/^([01]?\d|2[0-3]):[0-5]\d$/.test(s)){
+          const [h,m]=s.split(':').map(Number);s=String(h*60+m);
+        }
+        if(type==='pct')s=s.replace(/\s*%$/,'');
+        if(key==='amount')s=s.replace(/\s*€$/,'');
+        s=s.replace(',','.').replace(/^(-?\d{1,3}(?:[ \u00a0\u202f]\d{3})+)(?=\.|$)/,x=>x.replace(/\s/g,''));
+        if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(s))bad('odotettiin lukua','expected a number');
+        const x=Number(s),[lo,hi]=bounds[type],whole=integers.includes(type);
+        if(!Number.isFinite(x)||x<lo||x>hi||(whole&&!Number.isSafeInteger(x)))bad((whole?'kokonaisluku ':'arvo ')+lo+'…'+hi,(whole?'integer ':'value ')+lo+'…'+hi);
+        result[key]=x;
+      });return result
+    });
+  }
+  function run(id,rows,opts={},lang='fi'){
+    const spec=find(id);
+    const t=(a,b)=>label(lang,a,b),fmt=(x,p=1)=>Number(x).toLocaleString(lang==='fi'?'fi-FI':'en-GB',{maximumFractionDigits:p});
+    const check=(v,a,b)=>{if(!v)throw Error(t(a,b))};
+    const options={};
+    for(const k of Object.keys(opts))check(spec.params.some(x=>x.key===k),'Tuntematon asetus.','Unknown parameter.');
+    for(const p of spec.params){
+      let x=opts[p.key]??p.default;
+      if(p.unit==='bool'&&typeof x==='boolean')x=Number(x);
+      check(typeof x==='number'&&Number.isFinite(x)&&x>=p.min&&x<=p.max&&Math.abs((x-p.min)/p.step-Math.round((x-p.min)/p.step))<1e-6,
+        'Tarkista asetus '+p.label[0]+'.','Check '+p.label[1]+'.');options[p.key]=x
+    }
+    const a=validate(id,rows,lang);
+    const distinct=(data,keys)=>{const set=new Set();for(const r of data){const k=JSON.stringify(keys.map(x=>r[x]));
+      check(!set.has(k),'Päällekkäinen havainto kentissä '+keys.join(', ')+'.','Duplicate observation for '+keys.join(', ')+'.');set.add(k)}};
+    const metric=(label,value,unit='',digits=1)=>({label,value,unit:unit==='pp'?t('pp','pp'):unit,digits});
+    const chart=(type,title,labels,data,extra={})=>({type,title,labels,data,...extra});
+    const pack=(metrics,summary,chart,headers,rows,audit={})=>({id:spec.id,key:spec.key,n:a.length,options,metrics,summary,chart,table:{headers,rows},audit});
+    const spatial=(allowed,points=a)=>{
+      distinct(points,['id']);
+      const homes=points.filter(r=>r.kind==='home'),sites=points.filter(r=>r.kind!=='home');
+      check(homes.length&&sites.length&&points.every(r=>allowed.includes(r.kind)&&((r.kind==='home')===(r.people>0))),
+            'Tarkista kohdetyypit ja asukasmäärät. Vain home-riveillä on asukkaita.','Check location kinds and population. Only home rows may have residents.');
+      check(homes.length*sites.length<=3000000,'Liian monta ruudun ja kohteen yhdistelmää.','Too many cell and venue combinations.');
+      const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+      return {homes,sites,distance,pop:sum(homes.map(x=>x.people))}
+    };
+    const H={t,check,lang,distinct,fmt,metric,pack,chart,group,avg,sum,median,unique,num,index,frac,ratio,day,rnd,clamp,spatial,model:models[spec.id]};
+    const out=solvers[spec.id](a,options,H);
+    for(const table of [out.outlook,...(out.reports||[])].filter(Boolean)){
+      check(typeof table.title==='string'&&table.headers.length&&table.rows.every(r=>r.length===table.headers.length&&r.every(x=>typeof x==='string'||x===null||Number.isFinite(x))),'Lisätaulukon laskenta epäonnistui.','Cannot compute the additional table.');
+    }
+    check(out.metrics.every(m=>typeof m.value==='string'||Number.isFinite(m.value))&&out.table.rows.every(r=>r.length===out.table.headers.length&&r.every(x=>typeof x==='string'||x===null||Number.isFinite(x))), 'Tulos ei ole määritelty tälle aineistolle.','Undefined result for these data.');
+    return out;
+  }
+  function example(id){return fromParsed(id,parse(examples[find(id).id]))}
+  // Mapped, validated fields only. Excludes user filenames, ignored columns and computed values.
+  const version='1.0.0',format='liikelabra/work-1',bytes=32*1024*1024;
+  // A work file can claim a bundled case only if all mapped rows, in order, still agree.
+  function origin(id,rows,requested,lang){
+    if(requested===undefined||requested==='import')return 'import';
+    if(typeof requested!=='string'||! /^(primary|case[0-9])$/.test(requested))throw Error(label(lang,'Tuntematon aineistotyyppi.','Unknown data source type.'));
+    const ref=requested==='primary'?examples[id]:caseData(id,Number(requested.slice(4)));
+    if(!ref||JSON.stringify(rows)!==JSON.stringify(validate(id,ref,lang)))return 'import';
+    return requested;
+  }
+  function saveWork(id,data,options={},lang='fi',source='import'){
+    const spec=find(id),rows=validate(spec.id,data,lang);
+    const solved=run(spec.id,rows,options,lang);
+    const keys=columns(spec.id).map(a=>a[0]).filter(k=>rows.some(r=>Object.hasOwn(r,k)));
+    const document={format,version,source:origin(spec.id,rows,source,lang),id:spec.id,tool:spec.key,options:solved.options,columns:keys,records:rows.map(r=>keys.map(k=>r[k]??null))};
+    const out=JSON.stringify(document)+'\n';
+    if(new TextEncoder().encode(out).length>bytes)throw Error(label(lang,'Työ ylittää 32 Mt:n rajan.','Work file exceeds 32 MB.'));
+    return out;
+  }
+  function loadWork(id,str,lang='fi'){
+    const spec=find(id);
+    const invalid=()=>{throw Error(label(lang,'Valitse Liikelabran tallentama työtiedosto.','Choose a work file saved by Liikelabra.'))};
+    if(typeof str!=='string'||str.length>bytes||new TextEncoder().encode(str).length>bytes)invalid();
+    let x;
+    try{x=JSON.parse(str.replace(/^\uFEFF/,''))}catch{invalid()}
+    if(!x||x.format!==format)invalid();
+    if(x.version!==version)throw Error(label(lang,'Tarvitaan sama ohjelmaversio ','Use files saved with version ')+version+'.');
+    if(x.id!==spec.id||x.tool!==spec.key)throw Error(label(lang,'Työ on tallennettu eri työkalulla. Avaa se alkuperäisessä työkalussa.','This work was saved with a different tool. Open it in the original tool.'));
+    const {options,columns:keys,records}=x;
+    // The first local 1.0 file format stored the two original clock options.
+    if(spec.id===30&&options&&typeof options==='object'&&!Array.isArray(options)&&
+       Object.keys(options).length===2&&Object.hasOwn(options,'window')&&Object.hasOwn(options,'wrap'))options.drift=0;
+    if(!options||typeof options!=='object'||Array.isArray(options)||Object.keys(options).length!==spec.params.length||
+        spec.params.some(p=>!Object.hasOwn(options,p.key)||!Number.isFinite(options[p.key])))invalid();
+    const allowed=columns(spec.id).map(c=>c[0]);
+    if(!Array.isArray(keys)||keys.length>allowed.length||keys.some(k=>!allowed.includes(k))||unique(keys).length!==keys.length||
+       spec.fields.some(([k])=>!keys.includes(k))||!Array.isArray(records)||!records.length||records.length>spec.limit)invalid();
+    const rows=records.map(r=>{
+       if(!Array.isArray(r)||r.length!==keys.length||r.some(v=>v!==null&&typeof v!=='string'&&!Number.isFinite(v)))invalid();
+       return Object.fromEntries(keys.map((k,i)=>[k,r[i]]));
+    });
+    const data=validate(spec.id,rows,lang);
+    const result=run(spec.id,data,options,lang);
+    return {rows:data,options:result.options,source:origin(spec.id,data,x.source,lang),version};
+  }
+  return {version,saveWork,loadWork,columns,required,tools:specs.tools,categories:specs.categories,describe:find,guess,suggest,parse,fromParsed,validate,run,csv,example,exampleCSV:id=>examples[find(id).id]};
+}
+module.exports=makeLab;
+
+return module.exports})();
+const drawFigure=(()=>{const module={exports:{}};
+'use strict';
+// A single static SVG, also usable when saved outside this app. No external dependencies.
+function drawFigure(c,lang='fi',container=760,mini=false){
+ const t=(f,e)=>lang==='en'?e:f;
+ const esc=x=>String(x).replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
+ const R=x=>Math.round(x*100)/100;
+ const f=(v,d=1)=>Number(v).toLocaleString(lang==='fi'?'fi-FI':'en-GB',{maximumFractionDigits:d});
+ const clock=v=>String(Math.floor(v/60)).padStart(2,'0')+':'+String(Math.floor(v%60)).padStart(2,'0');
+ const {type,labels,data}=c;
+ const name=(v,n)=>{let x=String(v).replace(/^L\d+ · /,'');return x.length>n?x.slice(0,n-1).trimEnd()+'…':x};
+ const ink='#170d49',soft='#504e68',light='#dedfe9',pale='#f2f3f8',navy='#291b70',pink='#d71c5d',teal='#007b76';
+ const col=type==='map'?['#c4cbd9','#62b7ad',pink]:type==='range'?[teal,pink,navy]:type==='heat'?[teal,pink]:[navy,pink,teal];
+ const w=mini?300:Math.max(284,Math.min(type==='heat'?8200:1260,Math.floor(container))),mobile=w<495;
+ let h=mini?58:300,svg='',top=0;
+ const line=(x,y,u,v,color=light,width=1,attr='')=>svg+='<line x1="'+R(x)+'" y1="'+R(y)+'" x2="'+R(u)+'" y2="'+R(v)+'" stroke="'+color+'" stroke-width="'+width+'" '+attr+'/>';
+ function rect(x,y,a,b,color,r=0,attr=''){svg+='<rect x="'+R(x)+'" y="'+R(y)+'" width="'+R(Math.max(0,a))+'" height="'+R(Math.max(0,b))+'" rx="'+r+'" fill="'+color+'" '+attr+'/>'}
+ function dot(x,y,r,color,attr=''){svg+='<circle cx="'+R(x)+'" cy="'+R(y)+'" r="'+r+'" fill="'+color+'" '+attr+'/>'}
+ const txt=(x,y,s,size=12,color=soft,anchor='start',weight=500,attr='')=>svg+='<text x="'+R(x)+'" y="'+R(y)+'" text-anchor="'+anchor+'" font-size="'+size+'" fill="'+color+'" font-weight="'+weight+'" '+attr+'>'+esc(s)+'</text>';
+ function group(s){svg+='<g data-hint="'+esc(s)+'"><title>'+esc(s)+'</title>'}
+ function end(){svg+='</g>'}
+ function mark(x,y,i,sz=4){
+   if(i===1)rect(x-sz,y-sz,2*sz,2*sz,col[i],1);
+   else if(i===2)svg+='<path d="M'+R(x)+' '+R(y-sz-1)+' l'+(sz+1)+' '+(sz+1)+' l-'+(sz+1)+' '+(sz+1)+' l-'+(sz+1)+' -'+(sz+1)+'Z" fill="'+col[i]+'"/>';
+   else dot(x,y,sz,col[i]);
+ }
+ if(!mini){
+  let x=9,y=15;
+  for(let i=0;i<labels.length;i++){
+    const label=labels[i],s=q=>q.length*6.35+33;
+    if(x>9&&x+s(label)>w){x=9;y+=22}
+    const shown=name(label,Math.max(16,Math.floor((w-x-22)/6.7)));
+    group(label);mark(x,y-4,i,4.7);txt(x+12,y,shown,12,ink);end();x+=s(shown)
+  }
+  top=y+19;
+ }
+ if(!data.length){
+   h=110;txt(w/2,top+36,t('Ei vertailtavia kohteita','Nothing to compare'),12,soft,'middle');
+ }else if(type==='line'){
+   const xs=data.map(r=>r[0]),ys=data.flatMap(r=>r.slice(1)).filter(Number.isFinite);
+   if(c.markerY!=null)ys.push(c.markerY);
+   let lo=Math.min(...ys),hi=Math.max(...ys);
+   if(c.unit==='pp'||hi-lo<.001||(!c.clock&&lo<.12*hi))lo=Math.min(lo,0);
+   if(hi-lo<.001)hi=lo+1;
+   let step=(hi-lo)/4;
+   if(c.clock){step=[10,20,30,60,90,120,180,240,360,480].find(s=>s>=step)||480}
+   else{const p=10**Math.floor(Math.log10(step));step=([1,1.5,2,2.5,3,4,5,6,8,10].find(s=>p*s>=step)||10)*p}
+   const floor=Math.floor(lo/step)*step,ceiling=Math.ceil(hi/step)*step;
+   const numbers=v=>c.clock?clock((v+1440)%1440):f(v,step>=1?1:step<.05?3:2);
+   const L=mini?3:Math.max(46,numbers(ceiling).length*7.7+12,numbers(floor).length*7.7+12);
+   const Rg=w-(mini?4:c.labelsX?44:c.xUnit?35:18),ty=mini?4:top+10,bt=ty+(mini?49:mobile?175:205);
+   const minx=Math.min(...xs),maxx=Math.max(...xs),X=x=>minx===maxx?(L+Rg)/2:L+(x-minx)/(maxx-minx)*(Rg-L),Y=y=>bt-(y-floor)/(ceiling-floor)*(bt-ty);
+   h=mini?58:bt+34;
+   if(!mini){
+    for(let i=0;i<=Math.round((ceiling-floor)/step);i++){
+     const v=floor+i*step,yy=Y(v);line(L,yy,Rg,yy,Math.abs(v)<1e-8?'#9395a8':light);
+     txt(L-9,yy+4,numbers(Math.abs(v)<1e-9?0:v)+(c.unit==='%'?'%':''),11,soft,'end');
+    }
+    const ticks=Math.min(xs.length,Math.max(2,Math.floor((Rg-L)/(c.labelsX?100:58))+1));
+    for(let i=0;i<ticks;i++){
+      const j=ticks===1?0:Math.round((xs.length-1)*i/(ticks-1));
+      txt(X(xs[j]),bt+21,c.labelsX?.[j]??f(xs[j],0),11,soft,'middle');
+    }
+    if(c.xUnit)txt(w-2,bt+21,c.xUnit,10,soft,'end');
+    if(c.markerY!=null)line(L,Y(c.markerY),Rg,Y(c.markerY),teal,1.5,'stroke-dasharray="4 4"');
+    if(c.marker!=null)line(X(c.marker),ty,X(c.marker),bt,'#65607b',1.5,'stroke-dasharray="3 4"');
+   }
+   for(let j=labels.length-1;j>=0;j--){
+     const pts=data.filter(r=>Number.isFinite(r[j+1]));
+     svg+='<polyline stroke="'+col[j]+'" stroke-width="'+(mini?2:2.6)+'" fill="none" stroke-linejoin="round" stroke-linecap="round" points="'+pts.map(r=>R(X(r[0]))+','+R(Y(r[j+1]))).join(' ')+'"/>';
+     if(!mini&&data.length<=25)for(const r of pts)mark(X(r[0]),Y(r[j+1]),j,3);
+   }
+   if(!mini)for(let i=0;i<data.length;i++){
+     const r=data[i],x=X(r[0]),start=i?(X(xs[i-1])+x)/2:L-4,stop=i+1<xs.length?(X(xs[i+1])+x)/2:Rg+4;
+     group([c.labelsX?.[i]??r[0],...labels.map((l,k)=>l+' '+(c.clock?clock(r[k+1]):f(r[k+1],2)))].join(' · '));
+     rect(start,ty-4,stop-start,bt-ty+8,'transparent');end()
+   }
+ }else if(type==='range'||type==='bars'){
+   const isRange=type==='range',yy=data.flatMap(r=>r.slice(1)).filter(Number.isFinite);
+   let lo=Math.min(0,...yy),hi=Math.max(0,...yy);
+   if(hi===lo)hi=lo+1;
+   const labW=mini?0:mobile?0:Math.min(Math.floor(w*.38),Math.max(72,...data.map(r=>String(r[0]).length*6.5+14)),247);
+   // Quantities in percentage points are compared with the table even for long bars.
+   const digits=c.unit==='pp'||c.unit==='%'||hi-lo<4?2:hi-lo<=25?1:0;
+   const cap=mini?1:(isRange?(mobile?0:Math.max(...data.map(r=>(f(r[1],digits)+' – '+f(r[2],digits)).length*7+18))):Math.max(30,...yy.map(v=>f(v,digits).length*7+14)));
+   const left=mini?2:labW+(lo<0&&!isRange?cap+4:6),right=w-cap-6;
+   const x=v=>left+(v-lo)/(hi-lo)*(right-left);
+   const lines=mini?data.slice(0,12):data;
+   const row=mini?54/lines.length:(mobile?19:0)+(isRange?29:Math.max(29,13*labels.length+11)),r0=mini?2:top;
+   h=mini?58:r0+row*lines.length+7;
+   if(lo<0&&!mini&&!mobile)line(x(0),r0,x(0),h-5,'#b1b2c3');
+   lines.forEach((v,i)=>{
+     const center=r0+row*(i+.5)+(mobile&&!mini?9:0),hint=[v[0],...labels.map((l,k)=>l+' '+f(v[k+1],2))].join(' · ');
+     if(!mini){
+      group(hint);rect(0,r0+row*i,w,row,'transparent');
+      const space=mobile?w-(isRange?138:4):labW-8;
+      txt(1,mobile?r0+row*i+12:center+4,name(v[0],Math.max(9,Math.floor(space/6.7))),12,ink,'start',540,'data-width="'+space+'"');
+      if(i)line(0,r0+row*i,w,r0+row*i,pale);
+     }
+     if(isRange){
+       const a=x(v[1]),b=x(v[2]);line(left,center,right,center,pale,mini?1:3);
+       line(a,center,b,center,'#84909e',mini?1.7:3);
+       if(mini){dot(a,center,1.8,col[0]);dot(b,center,1.8,col[1])}
+       else{
+        mark(a,center,0,4);mark(b,center,1,4);
+        if(Number.isFinite(v[3]))mark(x(v[3]),center,2,3);
+        txt(w-3,mobile?r0+row*i+12:center+4,f(v[1],digits)+' – '+f(v[2],digits),11.5,ink,'end',650)
+       }
+     }else{
+       const bw=mini?Math.max(.7,row/(labels.length+1)-.5):8,gap=mini?.45:4;
+       for(let j=0;j<labels.length;j++){
+        const val=v[j+1],xx=x(val),y=center+(j-(labels.length-1)/2)*(bw+gap);
+        rect(Math.min(xx,x(0)),y-bw/2,Math.abs(xx-x(0)),bw,col[j],mini?.5:2.3);
+        if(!mini)txt(xx+(val<0?-5:5),y+3.6,f(val,digits),11,ink,val<0?'end':'start',600);
+       }
+     }
+     if(!mini)end();
+   })
+ }else if(type==='map'){
+   const focus=c.focus||[],all=data.concat(focus),xs=all.map(r=>r[0]),ys=all.map(r=>r[1]);
+   const xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(...ys),ymax=Math.max(...ys);
+   const height=mini?56:mobile?298:345,pad=mini?4:20;
+   h=mini?58:top+height+6;
+   const hasDetail=!mini&&focus.length>0&&w>535;
+   const panel=(start,width,xc,yc,spanX,spanY,label,idx)=>{
+     const scale=Math.min((width-2*pad)/Math.max(spanX,.02),(height-2*pad)/Math.max(spanY,.02));
+     const X=x=>start+width/2+(x-xc)*scale,Y=y=>top+height/2+(yc-y)*scale;
+     if(!mini){
+      rect(start,top,width,height,'#f3f6fa',9);
+      let unit=[.01,.05,.1,.2,.5,1,2,5,10,20,50,100,500,1000,5000].filter(x=>x*scale<width*.24).pop();
+      if(unit){line(start+13,top+height-13,start+13+unit*scale,top+height-13,ink,2);txt(start+20+unit*scale,top+height-10,f(unit,2)+' km',10,soft)}
+      txt(start+11,top+18,label,11,ink,'start',650);
+      txt(start+width-10,top+18,'N ↑',11,ink,'end',650);
+     }
+     const sorted=[...data].sort((a,b)=>a[3]-b[3]);
+     for(const [x,y,p,j,id] of sorted){
+       const xx=X(x),yy=Y(y);if(xx<start+6||xx>start+width-6||yy<top+7||yy>top+height-7)continue;
+       if(!mini)group(id+' · '+f(p,0)+' · '+labels[j]);
+       const v=mini?.95:Math.min(5,Math.max(1.6,Math.log2(1+p)*.39));
+       dot(xx,yy,v,col[j],j===2?'stroke="#fff" stroke-width=".45"':'');
+       if(!mini)end()
+     }
+     if(!mini)for(const [x,y,id] of focus){
+       group(id);const a=X(x),b=Y(y);dot(a,b,6.6,'white');dot(a,b,5.6,ink);line(a-3,b,a+3,b,'white',1.6);line(a,b-3,a,b+3,'white',1.6);end();
+     }
+   };
+   const half=hasDetail?(w-12)/2:w;
+   panel(0,half,(xmin+xmax)/2,(ymin+ymax)/2,xmax-xmin,ymax-ymin,t('Koko alue','Full area'));
+   if(hasDetail){
+     const x=focus.map(r=>r[0]),y=focus.map(r=>r[1]),low=Math.min(...x),high=Math.max(...x),south=Math.min(...y),north=Math.max(...y);
+     panel(half+12,half,(high+low)/2,(north+south)/2,high-low+6,north-south+6,t('Kenttäparin ympäristö','Around the selected pair'));
+   }
+ }else if(type==='heat'){
+   const L=mini?1:Math.min(w*.24,112,Math.max(33,...data.map(r=>r[0].length*7+8))),size=(w-L-4)/c.cues.length;
+   const rh=mini?54/data.length:Math.max(15,Math.min(28,255/data.length)),y0=mini?2:top+19;
+   const flagged=new Set(c.found.map(r=>JSON.stringify(r)));
+   h=mini?58:y0+rh*data.length+7;
+   if(!mini)for(let j=0;j<c.cues.length;j+=Math.max(1,Math.ceil(28/size)))txt(L+size*(j+.5),y0-7,c.cues[j],10,soft,'middle');
+   data.forEach((row,i)=>{
+    const y=y0+rh*i;
+    if(!mini)txt(0,y+rh*.5+4,name(row[0],Math.floor((L-3)/7)),11,ink,'start',500,'data-width="'+(L-4)+'"');
+    for(let j=0;j<c.cues.length;j++){
+      const val=row[j+1],key=JSON.stringify([row[0],c.cues[j]]);
+      if(!mini)group(row[0]+' · '+c.cues[j]+' · '+(val==null?t('Puuttuu','Missing'):f(val)+' ms'));
+      const x=L+j*size;
+      if(val!=null)rect(x+.3,y+.5,Math.max(.1,size-.65),rh-1,val>0?pink:teal,mini?0:Math.min(size/6,2),'fill-opacity="'+R(Math.min(1,.08+.87*Math.abs(val)/c.threshold))+'"');
+      if(!mini){
+        if(flagged.has(key))rect(x+.8,y+1,Math.max(.1,size-1.6),rh-2,'none',1,'stroke="'+ink+'" stroke-width="1.5"');
+        if(val===null)line(x+1,y+rh-2,x+size-1,y+2,light,1.2);
+        end()
+      }
+    }
+   })
+ }
+ const title=esc(c.title+(c.unit?' ('+c.unit+')':''));
+ return '<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+title+'" width="'+w+'" height="'+R(h)+'" viewBox="0 0 '+w+' '+R(h)+'" font-family="Segoe UI, Arial, sans-serif"><title>'+title+'</title>'+svg+'</svg>';
+}
+if(typeof module!=='undefined')module.exports=drawFigure;
+
+return module.exports})();
+const openExcel=(()=>{const module={exports:{}};
+'use strict';
+// A small read-only OOXML reader for flat, tabular .xlsx sheets. Browser only.
+// It reads a selected sheet, never evaluates formulas, follows no external
+// relationships and writes no files. All numeric display conversions are explicit.
+module.exports=async function openExcel(buffer,lang='fi'){
+ const text=(fi,en)=>lang==='en'?en:fi;
+ const fail=(fi,en)=>{throw Error(text(fi,en))};
+ const invalid=()=>fail('Tarkista, että tiedosto on tavallinen, suojaamaton XLSX-työkirja.','Check that the file is a standard, unencrypted XLSX workbook.');
+ const large=()=>fail('Työkirja on liian suuri. Kopioi tarvittava taulukko omaan tiedostoon.','This workbook is too large. Copy just the needed table to a new file.');
+ const decoder=new TextDecoder('utf-8',{fatal:true});
+ const decode=a=>{try{return decoder.decode(a)}catch{invalid()}};
+ const v=new DataView(buffer);
+ const b=new Uint8Array(buffer);
+ const u16=i=>i<0||i+2>b.length?invalid():v.getUint16(i,true);
+ const u32=i=>i<0||i+4>b.length?invalid():v.getUint32(i,true);
+ if(b.length>12*1024*1024)large();
+ if(b.length<22||u32(0)!==0x04034b50)invalid();
+ let end=b.length-22;
+ while(end>=Math.max(0,b.length-65557)&&(u32(end)!==0x06054b50||end+22+u16(end+20)!==b.length))end--;
+ if(end<0||u32(end)!==0x06054b50||u16(end+4)||u16(end+6))invalid();
+ const count=u16(end+10),directory=u32(end+16);
+ if(count>4096)large();
+ if(directory+u32(end+12)!==end||u16(end+8)!==count)invalid();
+ const files=new Map();
+ let pos=directory;
+ for(let j=0;j<count;j++){
+  if(u32(pos)!==0x02014b50)invalid();
+  const start=u32(pos+42),method=u16(pos+10),compressed=u32(pos+20),size=u32(pos+24),crc=u32(pos+16);
+  const nameLength=u16(pos+28);
+  const name=decode(b.subarray(pos+46,pos+46+nameLength));
+  if(!name||name.includes('\\')||name.startsWith('/')||name.split('/').includes('..')||files.has(name)||u16(pos+8)&1)invalid();
+  if(/vbaProject\.bin$/i.test(name))fail('Käytä makrotonta XLSX-tiedostoa.','Use a macro-free XLSX file.');
+  files.set(name,{start,method,compressed,size,crc});
+  pos+=46+nameLength+u16(pos+30)+u16(pos+32);
+ }
+ if(pos!==end)invalid();
+ const lookup=Array.from({length:256},(_,i)=>{let x=i;for(let j=0;j<8;j++)x=(x>>>1)^((x&1)?0xedb88320:0);return x});
+ async function entry(name,limit){
+  const item=files.get(name);if(!item)invalid();
+  const {start,method,compressed,size,crc}=item;
+  if(size>limit)large();
+  if(u32(start)!==0x04034b50||u16(start+8)!==method||u16(start+6)&1)invalid();
+  const offset=start+30+u16(start+26)+u16(start+28);
+  if(offset+compressed>directory||name!==decode(b.subarray(start+30,start+30+u16(start+26))))invalid();
+  const bytes=b.subarray(offset,offset+compressed);
+  let out;
+  if(method===0)out=bytes;
+  else if(method===8){
+   let stream;
+   try{stream=new DecompressionStream('deflate-raw')}
+   catch{fail('Selain ei voi avata pakattua Excel-tiedostoa. Kokeile CSV-tiedostoa.','This browser cannot decompress Excel files. Try CSV.')}
+   const reader=new Blob([bytes]).stream().pipeThrough(stream).getReader();
+   out=new Uint8Array(size);
+   let i=0;
+   for(;;){
+    let chunk;
+    try{chunk=await reader.read()}catch{invalid()}
+    if(chunk.done)break;
+    if(i+chunk.value.length>size){await reader.cancel();invalid()}
+    out.set(chunk.value,i);i+=chunk.value.length;
+   }
+   if(i!==size)invalid();
+  }else invalid();
+  if(size!==out.length)invalid();
+  let sum=-1;
+  for(let i=0;i<out.length;i++)sum=(sum>>>8)^lookup[(sum^out[i])&255];
+  if(((sum^-1)>>>0)!==crc)invalid();
+  return decode(out);
+ }
+ const tags=(n,k)=>n.getElementsByTagNameNS('*',k);
+ const first=(n,k)=>tags(n,k)[0];
+ const attr=(n,k)=>n?.getAttribute(k);
+ async function xml(name,limitMB=1){
+  const s=await entry(name,limitMB*1024*1024);
+  if(/<!\s*(?:DOCTYPE|ENTITY)\b/i.test(s))invalid();
+  const doc=new DOMParser().parseFromString(s,'application/xml');
+  if(first(doc,'parsererror'))invalid();
+  return doc;
+ }
+ const book=await xml('xl/workbook.xml');
+ const rel=await xml('xl/_rels/workbook.xml.rels');
+ const paths=new Map();
+ for(const r of tags(rel,'Relationship')){
+  if(attr(r,'TargetMode')==='External'||!attr(r,'Type')?.endsWith('/worksheet'))continue;
+  const target=attr(r,'Target')||'';
+  const file=target.startsWith('/')?target.slice(1):'xl/'+target.replace(/^\.\//,'');
+  if(!/^xl\/worksheets\/[^/\\]+\.xml$/i.test(file)||!files.has(file))continue;
+  paths.set(attr(r,'Id'),file);
+ }
+ const dated1904=['1','true'].includes(attr(first(book,'workbookPr'),'date1904'));
+ const sheets=[];
+ for(const node of tags(book,'sheet')){
+  if(['hidden','veryHidden'].includes(attr(node,'state')))continue;
+  const id=Array.from(node.attributes).find(a=>a.localName==='id')?.value;
+  if(paths.has(id))sheets.push({name:attr(node,'name'),path:paths.get(id)});
+ }
+ if(!sheets.length)fail('Työkirjassa ei ole näkyviä taulukoita.','There are no visible worksheets.');
+ const styles=[];
+ if(files.has('xl/styles.xml')){
+  const doc=await xml('xl/styles.xml',3);
+  const codes=new Map(Array.from(tags(doc,'numFmt'),f=>[Number(attr(f,'numFmtId')),attr(f,'formatCode')]));
+  const styleList=first(doc,'cellXfs');
+  if(styleList)for(const xf of tags(styleList,'xf')){
+   const id=Number(attr(xf,'numFmtId'));
+   const code=(codes.get(id)||'').replace(/"[^"]*"|\\.|_.|\*.|\[[^\]]*\]/g,'').split(';')[0];
+   const percent=[9,10].includes(id)||code.includes('%');
+   const date=(id>=14&&id<=17)||id===22||(id>=27&&id<=36)||(id>=50&&id<=58)||/[dy]/i.test(code);
+   const clock=(id>=18&&id<=21)||[45,46,47].includes(id)||/[hs]/i.test(code);
+   const pad=/^0{2,25}$/.test(code)?code.length:0;
+   styles.push({percent,date,clock,pad});
+  }
+ }
+ const readString=n=>Array.from(tags(n,'t')).filter(x=>x.parentNode.localName!=='rPh').map(x=>x.textContent).join('').replace(/_x([0-9a-f]{4})_/gi,(s,t)=>String.fromCharCode(parseInt(t,16)));
+ let shared;
+ if(files.has('xl/sharedStrings.xml')){
+  const ss=await xml('xl/sharedStrings.xml',12);
+  const strings=tags(ss,'si');if(strings.length>250000)large();
+  shared=Array.from(strings,readString);
+ }
+ function number(value,style){
+  const n=Number(value);
+  if(!Number.isFinite(n))invalid();
+  if(style?.date){
+   if(n<0||n>2958465||(!dated1904&&Math.floor(n)===60))invalid();
+   const origin=dated1904?24107:n<60?25568:25569;
+   if(Math.abs(n-Math.round(n))>1e-8)fail('Päivämäärässä on myös kellonaika. Erottele päivä ja kellonaika omiin sarakkeisiinsa.','A date includes time. Split dates and times into separate columns.');
+   return new Date((Math.round(n)-origin)*86400000).toISOString().slice(0,10)
+  }
+  if(style?.clock){
+   const minute=n*1440;
+   if(n<0||n>=1||Math.abs(minute-Math.round(minute))>1e-5)fail('Anna kellonaika minuutin tarkkuudella.','Use whole-minute times within one day.');
+   return String(Math.round(minute))
+  }
+  if(style?.percent)return String(Number((100*n).toPrecision(15)));
+  if(style?.pad&&Number.isInteger(n)&&n>=0)return String(n).padStart(style.pad,'0');
+  return value;
+ }
+
+ async function read(index,header=0){
+  if(!Number.isInteger(index)||!sheets[index]||!Number.isInteger(header)||header<0||header>10000)invalid();
+  const doc=await xml(sheets[index].path,22);
+  const data=first(doc,'sheetData');
+  if(!data)invalid();
+  let labels,firstCol=0,rowNo=0,itemCount=0,cached=0,hidden=0,headRow=0;
+  const records=[];
+  for(const row of tags(data,'row')){
+   const current=Number(attr(row,'r')||rowNo+1);
+   if(current<=rowNo||!Number.isInteger(current))invalid();
+   rowNo=current;
+   if(header&&rowNo<header)continue;
+   const cols=new Map();
+   let col=-1;
+   for(const c of tags(row,'c')){
+    if(++itemCount>500000)large();
+    const ref=attr(c,'r')||'';
+    const letters=ref.match(/^[A-Z]{1,3}/)?.[0];
+    const j=letters?Array.from(letters).reduce((a,ch)=>a*26+ch.charCodeAt(0)-64,0)-1:col+1;
+    if(j<=col||j>=16384)invalid();
+    col=j;
+    const type=attr(c,'t')||'n',v=first(c,'v'),f=first(c,'f');
+    if(f){
+     if(!v)fail('Kaavan arvo puuttuu solusta '+ref+'. Tallenna tiedosto laskennan jälkeen tai liitä pelkät arvot.','Missing formula result in '+ref+'. Recalculate and save, or paste values only.');
+     cached++;
+    }
+    let value=v?.textContent??'';
+    if(type==='inlineStr')value=readString(c);
+    else if(type==='e')fail('Excel-virhe solussa '+ref+'. Korjaa solu ennen tuontia.','Excel error in '+ref+'. Correct it before importing.');
+    else if(value!==''){
+      if(type==='s'){
+       if(!shared||shared[Number(value)]===undefined)invalid();
+       value=shared[Number(value)];
+      }else if(type==='n')value=number(value,styles[Number(attr(c,'s')||0)]);
+      else if(type==='d'&&/^\d{4}-\d\d-\d\d(?:T00:00:00(?:\.0+)?Z?)?$/.test(value))value=value.slice(0,10);
+      else if(!['str','b','d'].includes(type))invalid();
+    }
+    value=value.trim();
+    if(value.length>2048)large();
+    if(value!=='')cols.set(col,value);
+    if(cols.size>100)large();
+   }
+   if(!cols.size)continue;
+   if(!labels){
+    firstCol=Math.min(...cols.keys());
+    const width=Math.max(...cols.keys())-firstCol+1;
+    if(header&&rowNo!==header)fail('Valittu otsikkorivi on tyhjä.','The selected header row is blank.');
+    if(width<2||width>100||width!==cols.size||new Set(Array.from(cols.values(),v=>v.toLowerCase())).size!==width)
+      fail('Tarvitaan yhtenäinen otsikkorivi ja eri nimi jokaiselle sarakkeelle. Tarkista otsikkorivin numero.','Use a continuous header with unique column names. Check the header row number.');
+    labels=[...cols.values()];headRow=rowNo;
+   }else{
+    if([...cols.keys()].some(j=>j<firstCol||j>=firstCol+labels.length))
+     fail('Rivillä '+rowNo+' on arvoja otsikoiden ulkopuolella. Valitse oikea otsikkorivi tai yksi taulukko.','Row '+rowNo+' has values outside the header. Check the header row or use a single table.');
+    if(attr(row,'hidden')==='1'||attr(row,'hidden')==='true')hidden++;
+    records.push(labels.map((_,j)=>cols.get(j+firstCol)??''));
+    if(records.length>90000||records.length*labels.length>650000)large();
+   }
+  }
+  if(!labels||!records.length)fail('Valitse taulukko, jossa on otsikot ja aineistorivejä.','Choose a sheet with headers and data rows.');
+  return {headers:labels,records,cached,hidden,headRow};
+ }
+ return {names:sheets.map(q=>q.name),read};
+};
+
+return module.exports})();
+const solvers={22:(()=>{const module={exports:{}};
+'use strict';
+module.exports=function hakukaanne(a,{budget,protect},{t,check,fmt,metric:m,pack,chart,sum,distinct,rnd,index}){
+ distinct(a,['stream']);
+ check(a.length>=2&&a.every(r=>r.early_yes<=r.early_n&&r.late_yes<=r.late_n),'Tarvitaan kaksi lajia ja mahdolliset myöntömäärät.','Need at least two streams and valid positive counts.');
+ const ne=sum(a.map(r=>r.early_n)),nl=sum(a.map(r=>r.late_n));
+ const classes=a.map(r=>({name:r.stream,p:.5*(r.early_n/ne+r.late_n/nl),floor:protect/100*Math.min(r.early_n/ne,r.late_n/nl),d:100*(r.late_yes/r.late_n-r.early_yes/r.early_n)})).sort((a,b)=>a.d-b.d||index(a.name,b.name));
+ const raw=100*(sum(a.map(r=>r.late_yes))/nl-sum(a.map(r=>r.early_yes))/ne);
+ const central=sum(classes.map(k=>k.p*k.d));
+ // One common, standardised application distribution is used for both years.
+ // With a total-variation budget b, send the least favourable mass to the extremal component.
+ function edge(b,side){
+  const n=classes.length,top=side>0?n-1:0;let left=Math.min(1-classes[top].p,b),result=central;
+  const weights=classes.map(c=>c.p);
+  for(let h=0;h<n-1&&left>1e-15;h++){
+    const j=side>0?h:n-1-h;
+    const moved=Math.min(left,Math.max(0,classes[j].p-classes[j].floor));
+    result+=moved*(classes[top].d-classes[j].d);weights[j]-=moved;weights[top]+=moved;left-=moved;
+  }
+  return {result,weights};
+ }
+ const side=central>0?-1:1;
+ let flip=null;
+ if(Math.abs(central)<1e-11)flip=0;
+ else if(edge(1,side).result*side>=-1e-11){
+   // Invert the monotone piecewise-linear path exactly between kinks.
+   let remaining=Math.abs(central),moved=0;
+   const dest=side>0?classes.at(-1):classes[0];
+   for(const c of side>0?classes:[...classes].reverse()){
+     const contrast=Math.abs(dest.d-c.d);
+     if(!contrast)continue;
+     const x=Math.min(Math.max(0,c.p-c.floor),remaining/contrast);
+     remaining-=x*contrast;moved+=x;
+     if(remaining<=1e-12)break;
+   }
+   if(remaining<=1e-10)flip=100*moved;
+ }
+ const low=edge(budget/100,-1),high=edge(budget/100,1);
+ const witness=flip===null?null:edge(flip/100,side);
+ const canReverse=edge(1,side).result*side>1e-9;
+ const sensitivity=low.result<-1e-9&&high.result>1e-9?t(' Muutoksen suunta voi vaihtua tällä budjetilla.',' Both directions are possible at this budget.'):
+   Math.min(Math.abs(low.result),Math.abs(high.result))<1e-9?t(' Annetulla budjetilla nolla on rajatapaus.',' A tie is an endpoint at this budget.'):t(' Annetulla budjetilla muutoksen suunta säilyy.',' The sign is stable within this budget.');
+ const result=pack([m(t('Vakioitu muutos','Standardised change'),central,'pp',2),m(t('Raaka muutos','Raw change'),raw,'pp',2),m(t('Siirto nollaan','Mix shift to zero'),flip===null?t('Ei onnistu','Impossible'):flip,flip===null?'':'%',2)],
+ t('Kun hakemuspainosta voi siirtää enintään '+budget+' %, muutos on '+fmt(low.result,2)+'…'+fmt(high.result,2)+' prosenttiyksikköä. Kullekin lajille jää vähintään '+protect+' % sen pienemmästä vuosiosuudesta.',
+ 'With up to '+budget+'% of application weight moving, the change ranges from '+fmt(low.result,2)+' to '+fmt(high.result,2)+' percentage points. Each stream retains at least '+protect+'% of its smaller annual share.')+sensitivity,
+ chart('line',t('Muutos ja sallittu painojen siirto (%)','Change vs permitted weight shift (%)'),[t('Alaraja','Lower bound'),t('Yläraja','Upper bound')],Array.from({length:51},(_,i)=>[i*2,edge(i/50,-1).result,edge(i/50,1).result]),{marker:budget,unit:'pp'}),
+ [t('Laji','Stream'),t('Muutos, pp','Change, pp'),t('Lähtöpaino %','Start weight %'),t('Vähintään %','Floor %'),t('Alarajan paino %','Weight at lower %'),t('Ylärajan paino %','Weight at upper %'),t('Paino nollatulokseen %','Weight at tie %'),t('Siirto nollaan pp','Shift to tie pp')],
+ classes.map((r,i)=>[r.name,rnd(r.d),rnd(100*r.p),rnd(100*r.floor),rnd(100*low.weights[i]),rnd(100*high.weights[i]),witness?rnd(100*witness.weights[i],8):null,witness?rnd(100*(witness.weights[i]-r.p),8):null]),
+ {raw,central,low:low.result,high:high.result,flip,canReverse,witness:witness?classes.map((r,j)=>[r.name,witness.weights[j]]):null});
+ // Swap labels within each year. This preserves application counts and both
+ // yearly approval totals. A convex mix of the two annual population weights
+ // is a subset of the larger TV ball above. Its endpoints are sufficient.
+ const B=BigInt,E=B(ne),L=B(nl);
+ const gcd=(x,y)=>{while(y){const z=x%y;x=y;y=z}return x};
+ const rows=a.map(r=>({name:r.stream,e:B(r.early_n),l:B(r.late_n),u:B(r.early_yes),v:B(r.late_yes)}));
+ let D=1n,spread=0n;
+ for(const {e,l} of rows){
+   D=D/gcd(D,e)*e;D=D/gcd(D,l)*l;
+   const d=e*L-l*E;spread+=d>0n?d:-d;
+ }
+ let X=0n,Y=0n;
+ for(const {e,l,u,v} of rows){
+   X+=(e*v*(D/l)-D*u)*L;
+   Y+=(D*v-l*u*(D/e))*E;
+ }
+ const scale=E*L*D;
+ // Endpoints are lo/den and hi/den. Their midpoint is exactly one half.
+ const cap=100n*spread,wide=4n*E*L*B(budget);
+ const den=wide>=cap?2n:2n*cap,lo=wide>=cap?0n:cap-wide,hi=den-lo,mid=den/2n;
+ const ratio=(n,d)=>{
+   if(!n)return 0;
+   const abs=n<0n?-n:n;
+   const keep=z=>Math.max(0,z.toString(2).length-53);
+   const p=keep(abs),q=keep(d);
+   return (n<0n?-100:100)*(Number(abs>>B(p))/Number(d>>B(q)))*2**(p-q);
+ };
+ const pct=v=>ratio(v,scale*den);
+ const direction=X+Y>0n?1:X+Y<0n?-1:0,sig=B(direction);
+ const aim=[t('Jokin painotus','At least one mix'),t('Vuosien keskiarvo','Midpoint'),t('Jokainen painotus','Every mix')];
+ const cell=v=>Math.abs(v)>0&&Math.abs(v)<1e-8?v:rnd(v,9);
+ const mix=(x,y,u)=>(den-u)*x+u*y;
+ const values=(x,y)=>[lo,mid,hi].map(p=>pct(mix(x,y,p)));
+ const initial=values(X,Y);
+ const interval=[ratio(lo,den),ratio(hi,den)];
+ const audit={direction,interval,initial,plans:[]};
+ result.audit.swaps=audit;
+ const headers=[t('Vuosipainot','Year weights'),t('Tavoite','Target'),t('Vaihtoja','Swaps'),t('Vaihtoja aiemmin','Earlier swaps'),t('Vaihtoja myöhemmin','Later swaps'),
+  t('Pienin paino, pp','Change at low weight, pp'),t('Keskellä, pp','Midpoint, pp'),t('Suurin paino, pp','High weight, pp'),t('Esimerkki','Example')];
+ const now=[t('Lähtötilanne','Observed'),t('Ei vaihtoja','No swaps'),0,0,0,...initial.map(cell),null];
+ const options=[now],proof=[];
+ const details=t('Jälkimmäisen vuoden paino on '+fmt(interval[0],3)+'–'+fmt(interval[1],3)+' %. Kokeessa vaihdetaan yhden vuoden sisällä myönteinen ja kielteinen luokitus keskenään. Yksi vaihto koskee kahta hakemusta. Molempien vuosien päätösmäärät säilyvät.',
+  'Later year weight is '+fmt(interval[0],3)+'–'+fmt(interval[1],3)+'%. One swap exchanges a positive and a negative label in the same year. Two applications change, both annual totals stay fixed.');
+ const show=()=>{result.reports=[{title:t('Päätösten vaihdot','Decision swaps'),description:details+(!direction?t(' Tasatuloksella ei ole lähtösuuntaa.',' There is no initial direction for a tie.'):t(' Vuosipainot ovat kahden vuosijakauman sekoituksia siirtorajan sisällä. Päätaulukko sallii muitakin painoja. Viimeinen rivi näyttää ääriesimerkin ilman vaihtorajaa.',' Weights combine the annual shares within the shift limit. The main table also allows other weights. The last row shows an extreme example without a swap limit.')),headers,rows:options}];
+  if(proof.length)result.reports.push({title:t('Vaihtoesimerkit','Swap examples'),description:t('Esimerkin numero yhdistää lisätaulukot. Näytetään muuttuneet lajit. Kyseessä on laskennallinen esimerkki. Aineistossa ei ole todettu virhettä.','Example numbers link the additional tables. Only affected streams appear. These are hypothetical examples. No data errors were diagnosed.'),
+   headers:[t('Esimerkki','Example'),t('Avustuslaji','Stream'),t('Alun myönteiset','Earlier approvals'),t('Kokeessa alussa','Earlier in test'),t('Lopun myönteiset','Later approvals'),t('Kokeessa lopussa','Later in test')],rows:proof})};
+ if(!direction){
+  result.summary+=t(' Vuosien keskimääräisillä painoilla saadaan tasatulos. Vaihtokoe ei silloin määritä lähtösuuntaa.',' The average annual mix gives a tie. The swaps test has no starting direction.');
+  show();return result;
+ }
+ // Only changes in later labels can alter X, and only earlier ones Y.
+ // With fixed totals, the best k exchanges pair the largest remaining
+ // removable weight with the smallest available replacement (or vice versa).
+ rows.sort((a,b)=>{const d=sig*(a.l*b.e-b.l*a.e);return d<0n?-1:d>0n?1:index(a.name,b.name)});
+ function marginal(early){
+   const chunks=[];let count=0,gain=0n;
+   const coeff=rows.map(({e,l})=>early?sig*l*(D/e)*E:-sig*e*(D/l)*L);
+   const avail=rows.map(r=>Number(early?r.u:r.v)),room=rows.map(r=>Number(early?r.e-r.u:r.l-r.v));
+   let i=0,j=rows.length-1;
+   while(i<j){
+     if(!avail[i]){i++;continue}
+     if(!room[j]){j--;continue}
+     const delta=coeff[j]-coeff[i];if(delta<=0n)break;
+     const n=Math.min(avail[i],room[j]);
+     chunks.push({i,j,n,delta,from:count,before:gain});
+     gain+=B(n)*delta;count+=n;avail[i]-=n;room[j]-=n;
+   }
+   function total(z){
+      if(z===0)return 0n;
+      if(z===count)return gain;
+      let a=0,b=chunks.length;
+      while(a+1<b){const m=Math.floor((a+b)/2);if(chunks[m].from<=z)a=m;else b=m}
+      const c=chunks[a];return c.before+B(z-c.from)*c.delta;
+   }
+   function apply(z){
+     const y=rows.map(r=>Number(early?r.u:r.v));
+     for(const c of chunks){if(!z)break;const x=Math.min(z,c.n);y[c.i]-=x;y[c.j]+=x;z-=x}
+     return y;
+   }
+   return {count,total,apply};
+ }
+ const early=marginal(true),late=marginal(false);
+ function evaluate(k,j){
+   const x=X-sig*late.total(j),y=Y-sig*early.total(k-j);
+   return {x,y,j,k,left:sig*mix(x,y,lo),right:sig*mix(x,y,hi),centre:sig*mix(x,y,mid)};
+ }
+ // Minimise the maximum signed endpoint for a common decision over all
+ // weights. For a fixed number of swaps this objective is discrete convex.
+ function best(k,kind){
+   function solve(code){
+     const point=j=>{
+        const z=evaluate(k,j);
+        const cost=code===0?z.left:code===1?z.right:code===2?z.centre:z.left>z.right?z.left:z.right;
+        return {...z,cost};
+     };
+     let a=Math.max(0,k-early.count),b=Math.min(k,late.count);
+     while(a<b){
+       const m=Math.floor((a+b)/2);
+       if(point(m+1).cost<point(m).cost)a=m+1;else b=m;
+     }
+     return point(a);
+   }
+   if(kind!==0)return solve(kind===1?2:3);
+   const l=solve(0),r=solve(1);return l.cost<=r.cost?l:r;
+ }
+ const recipe=new Map();
+ for(let kind=0;kind<3;kind++){
+   const cache=new Map();
+   const get=k=>{if(!cache.has(k))cache.set(k,best(k,kind));return cache.get(k)};
+   for(const strict of [false,true]){
+    const target=strict?-1n:0n;
+    let a=0,b=early.count+late.count;
+    const label=strict?t('Suunta vaihtuu','Opposite sign'):t('Tasan tai ohi','Tie or beyond');
+    if(get(b).cost>target){
+      options.push([aim[kind],label,t('Ei onnistu','Impossible'),null,null,null,null,null,null]);
+      audit.plans.push({kind,strict,count:null});continue;
+    }
+    while(a<b){const m=Math.floor((a+b)/2);if(get(m).cost<=target)b=m;else a=m+1}
+    const {x,y,j,k}=get(a);
+    const vals=values(x,y),{id,changed}=recordExample(k,j);
+    audit.plans.push({kind,strict,count:k,early:k-j,late:j,values:vals,changed});
+    options.push([aim[kind],label,k,k-j,j,...vals.map(cell),id]);
+   }
+ }
+ // A stronger audit. If the annual weight is revealed first, the least
+ // budget for every possible weight is K or K-1, K the common minimum.
+ // Adjacent splits at the change of slope certify when the one-unit
+ // improvement is possible. Compare signs exactly, including strict ties.
+ const timing=[];
+ const maximum=early.count+late.count;
+ const {x:ex,y:ey}=evaluate(maximum,late.count);
+ const sign=x=>x>0n?1:x<0n?-1:0;
+ check(sign(ex)===sign(ey),'Vaihtojen rajoissa on virhe.','Inconsistent annual limits.');
+ const extreme=recordExample(maximum,late.count);
+ const edgeVals=values(ex,ey);
+ audit.extreme={...extreme,initialYear:ratio(ex,scale),finalYear:ratio(ey,scale),values:edgeVals};
+ options.push([t('Koko painoväli','Full weight range'),t('Ääriesimerkki','Extreme case'),maximum,extreme.early,extreme.late,...edgeVals.map(cell),extreme.id]);
+ function recordExample(k,j){
+    const changes=[],key=[k,j].join('/');
+    if(k===0)return {n:0,id:null,early:0,late:0,changed:changes};
+    const known=recipe.has(key),id=recipe.get(key)??(recipe.size+1);
+    recipe.set(key,id);
+    const u=early.apply(k-j),v=late.apply(j);
+    rows.forEach((r,h)=>{
+       if(u[h]===Number(r.u)&&v[h]===Number(r.v))return;
+       changes.push([r.name,u[h],v[h]]);
+       if(!known)proof.push([id,r.name,Number(r.u),u[h],Number(r.v),v[h]]);
+    });
+    return {n:k,early:k-j,late:j,id,changed:changes};
+ }
+ audit.timing=[];
+ for(const strict of [false,true]){
+   const j0=Number(strict),universal=audit.plans[4+j0],K=universal.count;
+   check((K===null)===(audit.plans[j0].count===null),'Vuosipainojen tarkistus epäonnistui.','Annual mix check failed.');
+   let after=K,lowMix=null,highMix=null;
+   if(K!==null&&K>0){
+     const k=K-1;
+     let a=Math.max(0,k-early.count),b=Math.min(k,late.count);
+     const rising=j=>{const z=evaluate(k,j);return sig*(z.y-z.x)>=0n};
+     if(!rising(a)&&rising(b)){
+       while(a+1<b){const m=Math.floor((a+b)/2);if(rising(m))b=m;else a=m}
+       const h=evaluate(k,b),l=evaluate(k,a);
+       const dx=sig*(l.x-h.x),dy=sig*(h.y-l.y);
+       const test=sig*(h.x*dy+h.y*dx);
+       if((strict?test<0n:test<=0n)&&lo*(dx+dy)<=den*dx&&den*dx<=hi*(dx+dy)){
+          after=k;lowMix=recordExample(k,b);highMix=recordExample(k,a);
+       }
+     }
+   }
+   if(after===K&&K!==null){lowMix=recordExample(K,universal.late);highMix=lowMix}
+   audit.timing.push({strict,common:K,after,lowMix,highMix});
+   const none=t('Ei onnistu','Impossible');
+   timing.push([strict?t('Suunta vaihtuu','Opposite sign'):t('Tasan tai ohi','Tie or beyond'),
+       K??none,after??none,K===null?null:K-after,lowMix?.id??null,highMix?.id??null]);
+ }
+ const definition=t('Sama korjaus toimii kaikilla sallituilla vuosipainoilla. Kun paino tunnetaan, vaihtotavan voi valita erikseen. Tällöin tarvitaan pahimmillaan sama määrä tai yksi vaihto vähemmän. Jos esimerkkejä on kaksi, jokaisella sallitulla painolla vähintään toinen niistä toimii.',
+  'A common plan must work for every allowed annual mix. When the mix is known first, the worst case requires the same number or one fewer swap. With two examples, at least one works for any given mix.');
+ const countText=i=>{const x=audit.plans[i].count;return x===null?t('ei onnistu','impossible'):fmt(x,0)};
+ const least=audit.plans[1].count;
+ if(least===null)result.summary+=ex===0n?t(' Päätösluokkia vaihtamalla pääsee vuosipainoilla tasatulokseen. Suunta ei voi vaihtua.',' Swapping decision labels can produce a tie under annual weights. A reversal is impossible.'):
+   t(' Päätösluokkia vaihtamalla suunta ei vaihdu millään sallitulla vuosipainolla.',' No swaps of decision labels can reverse the result within the allowed annual mixtures.');
+ else{
+   result.summary+=least===0?t(' Pelkkä vuosipainojen valinta voi vaihtaa suunnan.',' The choice of annual mix alone can reverse the result.'):
+    t(' Sopivalla vuosipainolla suunnan vaihtamiseen riittää '+countText(1)+' '+(least===1?'vaihto.':'vaihtoa.'),
+      ' At least '+countText(1)+' label swaps are necessary to reverse the sign for some annual mix.');
+   result.summary+=t(' Kaikille vuosipainoille yhteinen vähimmäismäärä on '+countText(5)+'.',
+        ' The minimum for one set of swaps that works for every annual mix is '+countText(5)+'.');
+ }
+ show();
+ result.reports.push({title:t('Kun vuosipaino tunnetaan','Knowing the annual mix'),description:definition,
+    headers:[t('Tavoite','Target'),t('Samat vaihdot','Common swaps'),t('Paino tiedossa','Mix known'),t('Säästö','Saved swaps'),t('Esimerkki A','Example A'),t('Esimerkki B','Example B')],rows:timing});
+ return result;
+};
+
+return module.exports})()};
+const lab=makeLab({"categories":[["Seurat ja järjestöt","Clubs and associations"],["Liikuntapaikat","Sports facilities"],["Arkiliikunta","Active travel"],["Hyvinvointi","Wellbeing"],["Urheilu","Sport"]],"tools":[{"id":22,"key":"hakukaanne","name":"Hakukäänne","category":0,"question":["Voiko hakemusten jakauma kääntää vertailun?","Could a change in the application mix reverse the result?"],"fields":[["stream","s","Avustuslaji","Grant stream"],["early_n","n+","Alun hakemukset","Applications before"],["early_yes","n","Alun myönteiset","Positive before"],["late_n","n+","Lopun hakemukset","Applications after"],["late_yes","n","Lopun myönteiset","Positive after"]],"params":[{"key":"budget","label":["Siirrettävä osuus enintään","Maximum share to move"],"unit":"%","min":0,"max":100,"step":1,"default":15},{"key":"protect","label":["Säilytä yhteisestä osuudesta","Keep of common share"],"unit":"%","min":0,"max":100,"step":5,"default":50}],"sourceKind":"finland","limit":300}]},solvers,{"22":"stream,early_n,early_yes,late_n,late_yes\nMuiden liikuntaa edistävien yhteisöjen avustus,18,15,34,31\nTapahtuma-avustus,55,38,65,52\nTilankäyttöavustus,260,247,233,224\nToiminta-avustus,315,307,283,274\n"},{},(id,j)=>config.cases[id]?.[j]?.csv);
+const head=document.getElementById('head'),root=document.getElementById('content'),foot=document.getElementById('foot');
+const dialog=document.getElementById('dialog'),tip=document.getElementById('tip'),toast=document.getElementById('toast');
+const {sources,notes,literature,cover,figures}=config,all=lab.tools.length>1;
+const $=(s,node=document)=>node.querySelector(s), $$=(s,node=document)=>[...node.querySelectorAll(s)];
+const escapeHtml=x=>String(x??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
+const E=escapeHtml;
+const t=(f,e)=>lang==='en'?e:f,L=a=>a[Number(lang==='en')];
+const F=(x,p=1)=>typeof x==='number'?x.toLocaleString(lang==='fi'?'fi-FI':'en-GB',{maximumFractionDigits:p}):String(x??'–');
+const clock=x=>String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0');
+const icons={
+ listRows:'<path d="M4 5h16M4 12h16M4 19h16M3 8h7M3 15h7"/>',
+ arrow:'<path d="M4 12h16M14 5l7 7-7 7"/>',
+ right:'<path d="m9 6 6 6-6 6"/>',left:'<path d="m15 6-6 6 6 6"/>',
+ back:'<path d="M20 12H4m6-7-7 7 7 7"/>',
+ upload:'<path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/>',
+ file:'<path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/>',
+ down:'<path d="M12 3v13m-5-5 5 5 5-5M4 20h16"/>',
+ outside:'<path d="M6 18 18 6M6 6h12v12"/>',
+ x:'<path d="m5 5 14 14m0-14L5 19"/>',
+ search:'<circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/>',
+ reset:'<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/>',
+ check:'<path d="m4 12 5 5L20 6"/>',
+ screen:'<rect x="3" y="3" width="18" height="14" rx="2"/><path d="M12 17v4M8 21h8m-8-11 3 3 5-6"/>',
+ grid:'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/>',
+ book:'<path d="M12 5v16M3 4q6-2 9 1 5-3 9-1v15q-4-1-9 2-4-3-9-2Z"/>',
+ print:'<path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11h1"/>',
+ lock:'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7v.5"/>',
+ plus:'<path d="M5 12h14M12 5v14"/>',
+ folder:'<path d="M2 5h8l2 3h10v12H2z"/>',
+ pin:'<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/>'
+};
+const I=(k,size=17)=>`<svg focusable="false" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">${icons[k]}</svg>`;
+const external=(href,text)=>`<a href="${E(href)}" rel="noopener noreferrer" target="_blank">${E(text)} ${I('outside',14)}</a>`;
+const btn=(a,html,cn='',arg='',title='')=>`<button type="button" class="${cn}" data-action="${a}" data-arg="${E(arg)}"${title?` aria-label="${E(title)}" title="${E(title)}"`:''}>${html}</button>`;
+const link=(v,html,cn='')=>`<a class="${cn}" href="#${v}">${html}</a>`;
+const sourceText=s=>s.sourceKind==='synthetic'?t('Simuloitu','Simulated'):s.sourceKind==='national'?t('Maajoukkueet','National teams'):t('Suomalainen aineisto','Finnish data');
+const kind=k=>L(({ml:['Koneoppiminen','Machine learning'],opt:['Optimointi','Optimisation'],match:['Vertailu','Comparison'],space:['Paikkatieto','Spatial analysis'],bounds:['Epävarmuus','Uncertainty'],detect:['Poikkeamien tunnistus','Anomaly detection']})[k]);
+const category=s=>L(lab.categories[s.category]);
+const featured=[21,28,32,36],analytic=[22,23,24,26,27,29,30,33,35,37];
+const level=s=>[21,22,23,24,26,27,28,29,30,33,35,36,37].includes(s.id)?t('Laskenta tarkistettu','Calculation checked'):[39,40].includes(s.id)?t('Simulaatiokoe','Simulation study'):t('Aineistovertailu','Data comparison');
+const schema=(s)=>notes[s.id].schema[+(lang==='en')];
+const optLabel=(p,x)=>p.choices?L(p.choices[x]):p.unit==='bool'?(x?t('Kyllä','Yes'):t('Ei','No')):p.unit==='clock'?clock(x):F(x,2)+(p.unit?' '+(p.unit==='d'?t('pv','d'):p.unit):'');
+const quote=s=>String(s).normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().trim();
+const state=new Map(),previous=new Map();
+// One local undo slot per tool. No filenames or user rows leave the tab.
+function replaceData(next){
+  previous.set(current.id,record);
+  state.set(current.id,next);
+}
+function restoreData(){
+  if(!previous.has(current.id))return;
+  state.set(current.id,previous.get(current.id));
+  previous.delete(current.id);tool(current);
+  showToast(t('Edellinen aineisto ja asetukset palautettu.','Previous data and settings restored.'));
+}
+let lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'fi',current,record,report,view='',subview='results',cat=-1,search='',parsed=null,xlsx=null,readerId=0,timer,toastTimer,screenWidth,lastAlert='';
+let lastListY=0,lastVisited=null;
+const infoLinks=[
+ ['https://github.com/juhanimerilehto/liikelabra','Liikelabra · GitHub'],
+ ['https://github.com/juhanimerilehto/sports-data-pilots','Sports Data Pilots'],
+ ['https://github.com/juhanimerilehto/liikelabra/issues','GitHub Issues']
+];
+const fresh=()=>({options:{},rows:null,filename:'',page:0,sort:-1,down:false,outlook:false,caseNo:-1,detail:-1,filter:''});
+function activeCase(){return config.cases[current?.id]?.[record?.caseNo]||null}
+function dataName(s){return activeCase()?L(activeCase().name):record.rows?record.filename:sourceText(s)}
+function caseButtons(s){
+ return '<div class="caseList">'+config.cases[s.id].map((e,j)=>btn('alternative',I('arrow',15)+E(L(e.name)),'caseButton'+(record.caseNo===j?' chosen':''),j)).join('')+'</div>';
+}
+const summaryBox=(title,body,cn='')=>`<section class="paragraph ${cn}"><h3>${E(title)}</h3><p>${E(body)}</p></section>`;
+function renderHead(){
+ const landing=all?'home':lab.tools[0].key;
+ const nav=(v,label)=>link(v,label,(view===v?'active':''));
+ head.innerHTML=`<div class="wrap mast">${link(landing,`<span class="mastname">Liikelabra</span>`,'brand')}<nav aria-label="${t('Päävalikko','Main menu')}">${all?nav('home',t('Työkalut','Tools'))+nav('research',t('Tutkimus','Evidence')):nav(landing,t('Työkalu','Tool'))}${nav('help',t('Käyttöohje','Help'))}</nav><div class="utility"><span class="offline">${I('screen',18)} ${t('Paikallinen','Local')}</span><div class="lang" role="group" aria-label="${t('Kieli','Language')}">${['fi','en'].map(l=>`<button lang="${l}" aria-pressed="${lang===l}" data-action="lang" data-arg="${l}">${l.toUpperCase()}</button>`).join('')}</div></div></div>`;
+ foot.innerHTML=`<div class="wrap foot"><div><strong>Liikelabra</strong> <span> · ${t('Versio','Version')} ${lab.version}</span></div><div class="footlinks">${external(...infoLinks[0])}${external(...infoLinks[1])}${link('help',t('Aineistot ja käyttöehdot','Data and terms'))}</div></div>`;
+}
+function card(s){
+ const item=notes[s.id],fig=figures[s.id];
+ return link(s.key,`<div class="eyebrow"><span class="number">${s.id}</span>${E(category(s))}<span class="move">${I('outside',19)}</span></div><h3>${E(s.name)}</h3><p>${E(L(s.question))}</p><div class="minigraph" aria-hidden="true">${drawFigure(fig,lang,300,true)}</div><div class="metadata"><span>${E(kind(item.kind))}</span><span>${E(sourceText(s))}</span></div>`,'toolcard');
+}
+function list(){
+ const match=quote(search).split(/\s+/);
+ const items=lab.tools.filter(s=>(cat<0||s.category===cat)&&match.every(word=>quote([s.id,s.name,category(s),kind(notes[s.id].kind),sourceText(s),...s.question,...notes[s.id].action,...notes[s.id].data,...config.cases[s.id].flatMap(c=>c.name)].join(' ')).includes(word)));
+ $('#cardgrid').innerHTML=items.map(card).join('')||`<div class="empty"><p>${t('Näillä hakuehdoilla ei löytynyt työkaluja.','No tools match these filters.')}</p>${btn('clear',t('Tyhjennä haku','Clear filters'),'secondary')}</div>`;
+ $('#total').textContent=items.length+' / '+lab.tools.length;
+ $$('.cat').forEach(el=>el.setAttribute('aria-pressed',String(+el.dataset.arg===cat)));
+}
+function home(){
+ root.innerHTML=`<div class="wrap"><section class="hero"><div class="intro"><div class="kicker"><i></i>${t('Liikunta ja hyvinvointi','Sport and wellbeing')} · 21–40</div><h1>${t('Mitä haluat <br>selvittää?','What would you <br>like to find out?')}</h1><p>${t('Kokeile 20 analyysityökalua esimerkkiaineistolla tai tuo oma taulukkosi. Laskenta tehdään selaimessasi.','Try 20 analysis tools with example data or bring your own table. All calculations run in your browser.')}</p><div class="actions">${link('lajilenkki',t('Kokeile Lajilenkkiä','Try Lajilenkki')+I('arrow',19),'primary')}${btn('browse',t('Selaa kaikkia','Browse all')+I('down',16),'textbutton')}</div></div><img class="landscape" width="1080" height="540" src="${cover}" alt="${t('Kuvitettu urheilukenttä, pyörätie ja järvimaisema.','Illustrated sports field and lakeside cycle path.')}"></section>
+ <section class="directory" id="directory"><div class="titles"><h2>${t('Työkalut','Tools')} <span id="total" aria-live="polite"></span></h2><div class="directoryTools">${btn('finder',I('upload',17)+t('Tuo oma tiedosto','Open your file'),'secondary findbutton')}<label class="search">${I('search',18)}<input type="search" id="filter" value="${E(search)}" aria-label="${t('Hae työkaluja','Search tools')}" placeholder="${t('Hae nimellä tai aiheella','Search by name or topic')}"></label></div></div>
+ <div class="cats" role="group" aria-label="${t('Aihe','Topic')}">${[t('Kaikki','All'),...lab.categories.map(L)].map((s,i)=>`<button type="button" class="cat" data-action="cat" data-arg="${i-1}" aria-pressed="${i-1===cat}">${E(s)}</button>`).join('')}</div>
+ <div class="cards" id="cardgrid"></div><p class="endnote">${t('Pienoiskuvat perustuvat esimerkkiajoihin. Avaa työkalu nähdäksesi luvut, oletukset ja lähteet.','Thumbnails use example results. Open a tool to see the figures, assumptions and sources.')}</p></section></div>`;
+ list();
+}
+function research(){
+ const line=s=>link(s.key,`<strong>${s.id} &nbsp; ${E(s.name)}</strong><span>${E(L(notes[s.id].pilot))}</span><span class="go">${I('arrow')}</span>`,'entry');
+ root.innerHTML=`<article class="wrap reading"><div class="kicker"><i></i>${t("Menetelmät ja näyttö","Methods and evidence")} · ${lab.version}</div><h1>${t("Mitä kokeista opittiin?","What did the tests show?")}</h1>
+ <p class="lead">${t("Nämä neljä esimerkkiä näyttävät, miten tulos riippuu laskennan ehdoista, aineistosta tai vertailutavasta. Kokeile molempia aineistoja ja avaa Menetelmä ja kokeet.","These four examples show how constraints, data and comparators affect a result. Try both datasets and open Method and tests.")}</p>
+ <div class="priorities">${lab.tools.filter(s=>featured.includes(s.id)).map(s=>s.id).map(id=>{const s=lab.describe(id);return link(s.key,`<span class="eyebrow">${id} · ${E(category(s))}</span><h2>${s.name}</h2><p>${E(L(notes[id].action))}</p><span class="readmore">${t('Avaa työkalu','Open tool')}${I('arrow')}</span>`,'pick')}).join('')}</div>
+ <div class="split">${summaryBox(t("Mitä on tarkistettu?","What has been checked?"),t("Riippumaton laskutapa, avoin vertailuaineisto tai simulaatio kertoo eri asioita. Oikea laskutulos ei yksin osoita hyötyä käytännössä. Ohjelmistot on nimetty tätä sarjaa varten. Kirjallisuusvertailu ei takaa maailmanlaajuista uutuutta.","Independent calculations, open comparisons and simulations test different things. Computational correctness alone cannot establish practical impact. Names were chosen for this series. The review does not establish worldwide priority."))}
+ <section class="paragraph"><h3>${t('Kokeile omalla aineistolla','Try your own data')}</h3><p>${t('Vertaa ensin esimerkin tulosta lähtöriveihin. Vaihda sitten yksi oletus kerrallaan ja tarkista, muuttuuko johtopäätös. Kirjaa aineiston rajaus ja työkalun versio talteen.','Check the example result against its input rows. Then vary one assumption at a time and see if your conclusion changes. Record the data selection and tool version.')}</p></section></div>
+ ${[true,false].map(group=>`<section class="queue"><h2>${group?t("Ratkaisut ja rajat","Solutions and bounds"):t("Aineistot ja simulaatiot","Data and simulations")}</h2>${lab.tools.filter(s=>!featured.includes(s.id)&&analytic.includes(s.id)===group).map(line).join("")}</section>`).join("")}</article>`;
+}
+function help(){
+ root.innerHTML=`<article class="wrap reading"><div class="kicker"><i></i>Liikelabra</div><h1>${t('Näin pääset alkuun','Getting started')}</h1>
+ <div class="split">
+ ${summaryBox(t('1. Kokeile ensin','1. Try an example'),t('Avaa työkalu ja säädä yhtä oletusta kerrallaan. Tulos muuttuu heti. Menetelmä ja kokeet kertoo, miten laskenta toimii ja missä sen rajat kulkevat.','Open a tool and change one assumption at a time. Results update immediately. Method and tests explains the calculation and its limits.'))}
+ ${summaryBox(t('2. Tuo taulukko','2. Bring your data'),t('Valitse Excel-tiedostosta (.xlsx) välilehti ja otsikkorivi. CSV- tai TSV-tiedostossa käytä UTF-8-merkistöä ja erota sarakkeet pilkulla, puolipisteellä tai sarkaimella. Päivämäärän muoto on VVVV-KK-PP.','For Excel (.xlsx), choose the sheet and header row. For CSV or TSV, save UTF-8 text with commas, semicolons or tabs. Use YYYY-MM-DD dates.'))}
+ ${summaryBox(t('3. Tarkista sarakkeet','3. Match fields'),t('Pudota tiedosto tai liitä taulukko. Yhdistä sarakkeet ja tarkista yksiköt. Esimerkin voi palauttaa yhdellä painalluksella. Pääviennistä saat kaikki tulosrivit. Taulukon oma CSV-painike vie valitut rivit.','Drop a file or paste a table. Map columns and review units. Restore the example in one click. The main export includes all rows. The table export follows your filters.'))}
+  ${summaryBox(t('4. Jatka myöhemmin','4. Pick up later'),t('Tallenna työ säilyttää valitut sarakkeet ja asetukset JSON-tiedostossa. Avaa se saman työkalun Tuo-painikkeesta. Tiedostoa ei salata. Suojaa se kuten alkuperäinen aineisto. Tulokset saat myös CSV-, PNG- ja SVG-muodoissa tai tulostamalla PDF-tiedostoon.','Save work stores mapped data and settings in a JSON file. Reopen it with Import in the same tool. Files are unencrypted. Protect them like your original data. Export CSV, PNG or SVG or print to PDF.'))}</div>
+ <h2>${t('Aineistot ja käyttöehdot','Data and terms')}</h2>
+ ${summaryBox(t('Paikallinen käsittely','Local processing'),t('Sovellus ei lähetä tiedostoja palvelimelle eikä käytä analytiikkaa. Vältä nimiä, tunnistavia rivejä ja arkaluonteisia tietoja. Käytä vain aineistoa, jonka käsittelyyn sinulla on oikeus. Tarkista vietyjen tiedostojen sisältö ennen jakamista. Lähdelinkit avaavat ulkoisen sivun.','No files are sent to a server and there is no analytics service. Avoid names, identifying records and sensitive data. Use only data you may process. Check exports before sharing them. Source links open external sites.'))}
+ ${summaryBox(t('Ohjelmiston käyttö','Using the software'),t('Tulokset soveltuvat aineistojen ja skenaarioiden arviointiin. Tarkista päätökset muista lähteistä. Ohjelmakoodi on MIT-lisensoitu ja toimitetaan ilman takuuta. Kuvituksella ja ulkopuolisilla aineistoilla on omat käyttöehtonsa.','Results support exploration of data and scenarios. Check real decisions against other sources. Software is provided under the MIT licence without warranty. The illustration and third-party data have separate terms.'))}
+ <details class="fold"><summary>${t('Ohjelmiston MIT-lisenssi','MIT licence for the software')}</summary><p style="white-space:pre-line" lang="en">${E(config.license)}</p></details>
+ ${summaryBox(t('Kokoelman ylläpitäjä','Collection maintainer'),'Juhani Merilehto')}
+ <h2>${t('Tutustu myös','Explore more')}</h2><div class="more">${infoLinks.map(a=>external(...a)).join('')}</div>
+ ${link(all?'home':lab.tools[0].key,t('Takaisin työkaluihin','Back to tools')+I('arrow'),'primary')}</article>`;
+}
+
+const unitHints={
+ s:['teksti','text'],n:['0, 1, 2…','0, 1, 2…'],'n+':['1, 2, 3…','1, 2, 3…'],int:['kokonaisluku','integer'],bin:['0 / 1','0 / 1'],date:['VVVV-KK-PP','YYYY-MM-DD'],goal:['1–90','1–90'],hour:['0–23','0–23'],minute:['0–1439','0–1439'],year:['vuosi','year'],pct:['0–100','0–100'],km:['km','km'],temp:['°C','°C'],pos:['> 0','> 0'],u:['≥ 0','≥ 0']
+};
+function fieldLabel(v){return v[lang==='fi'?2:3]}
+function fieldType(v){return L(unitHints[v[1].replace('?','')])+(v[1].endsWith('?')?' · '+t('saa puuttua','optional'):'')}
+function sourceList(s,withResearch=false){
+ const n=notes[s.id];
+ return `<div class="more">${n.sources.map(k=>sources[k]).map(r=>`<div>${r.url?external(r.url,r.name):E(r.name)} <span class="license">${E(r.license||'CC BY 4.0')}</span></div>`).join('')}</div>`+(withResearch?`<h3>${t('Aiempi työ ja vertailukohdat','Related work and comparators')}</h3><div class="more">${literature.filter(r=>r.id===s.id).map(r=>external(r.url,r.title)).join('')}</div>`:'');
+}
+function contract(s){
+ return `<p>${E(schema(s))}</p><div class="datafields">${lab.columns(s.id).map((v,j)=>`<div><code>${E(v[0])}</code><span>${E(fieldLabel(v))}</span><small>${fieldType(v)}${!lab.required(s.id,j)?t(" · lisäsarake"," · extra field"):""}</small></div>`).join('')}</div><p class="note">${t('Enintään','Maximum')} ${F(s.limit)} ${t('riviä ja 12 Mt.','rows and 12 MB.')}</p>`;
+}
+function notebook(s){
+ const item=notes[s.id];
+ return `<div class="notebook"><div class="studyhead"><span class="tag">${level(s)}</span><span>${kind(item.kind)}</span></div>
+ <div class="split">${summaryBox(t('Kuka hyötyy?','Who benefits?'),L(item.action))}${summaryBox(t('Miten se toimii?','How does it work?'),L(item.how))}
+ ${summaryBox(t('Mitä tiedetään jo?','What is already known?'),L(item.known))}${summaryBox(t('Toteutuksen erityispiirre','What this tool adds'),L(item.proposal))}
+ ${summaryBox(t('Mitä kokeista opittiin?','What did the tests show?'),L(item.pilot))}${summaryBox(t('Miten tulosta voi koetella?','How to stress-test it'),L(item.test))}</div>
+ <div class="split">${summaryBox(t('Mihin näyttö riittää?','What the evidence supports'),L(item.verdict))}${summaryBox(t('Tulkinnan raja','Interpretation limit'),L(item.limit),'caution')}</div>
+ <div class="split"><section class="paragraph"><h3>${t('Oma aineisto','Your own data')}</h3>${contract(s)}${btn('example',I('down')+t('Esimerkki CSV','Example CSV'),'secondary')}</section>
+ <section class="paragraph"><h3>${t('Esimerkkiaineisto','Example data')}</h3><p>${E(L(item.data))}</p>${config.cases[s.id].map(c=>`<p><b>${E(L(c.name))}</b> · ${E(L(c.data))}</p>`).join("")}${sourceList(s,true)}</section></div>
+ <p class="note">${t('Kirjallisuusvertailu kuvaa löydettyjä lähteitä. Vertailu auttaa arvioimaan menetelmän vahvuuksia ja rajoja.','The comparison covers the sources located. Use it to assess the strengths and limits of each method.')}</p></div>`;
+}
+function slider(p){
+ const x=record.options[p.key]??p.default,k=E(p.key);
+ return `<div class="control"><div class="controlname"><label for="slider-${k}">${E(L(p.label))}</label><output for="slider-${k}" id="out-${k}">${optLabel(p,x)}</output></div><input id="slider-${k}" type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${x}" data-key="${k}" aria-valuetext="${optLabel(p,x)}" style="--pct:${(x-p.min)/(p.max-p.min)*100}%"><div class="ends"><span>${optLabel(p,p.min)}</span><span>${optLabel(p,p.max)}</span></div></div>`;
+}
+function updateControls(){
+  if(current.id===39){
+    const value=$('#slider-reviewMin');
+    if(value){value.disabled=!record.options.review;value.closest('.control').classList.toggle('inactive',value.disabled)}
+  }
+  if(current.id!==40)return;
+  const episodes=!!record.options.episodes;
+  for(const key of ['instrument','rho','smooth']){
+    const el=$('#slider-'+key);
+    if(el){el.disabled=key==='smooth'?episodes:!episodes;el.closest('.control').classList.toggle('inactive',el.disabled)}
+  }
+}
+function panel(s){
+ const n=notes[s.id],isUser=!!record.rows,filename=dataName(s),extra=activeCase();
+ const nrows=isUser?record.rows.length:lab.exampleCSV(s.id).trim().split('\n').length-1;
+ return `<aside class="panel"><div class="block">
+ <div class="panelTop"><h2>${t('Aineisto','Data')}</h2>${isUser?btn('revert',I('reset',14)+t('Palaa esimerkkiin','Use example'),'quiet'):btn('example',I('down',15)+t('Esimerkki CSV','Example CSV'),'quiet')}</div>
+ <div class="sourcetag">${I('file',16)}<strong>${E(filename)}</strong><span>${F(nrows)} ${t('riviä','rows')}</span></div>
+  ${extra?`<p>${E(L(extra.data))}</p>${btn("caseCSV",I("down",15)+t("Aineisto CSV","Dataset CSV"),"quiet")}`:isUser?`<p class="note">${t("Tallenna työ ennen kuin vaihdat aineistoa tai suljet tämän välilehden.","Save your work before switching data or closing this tab.")}</p>`:`<p>${E(L(n.data))}</p>`}
+  ${previous.has(s.id)?btn('undo',I('back',15)+t('Kumoa aineiston vaihto','Undo data change'),'quiet undoData'):''}
+  <div class="otherCases"><span>${t("Kokeile myös","Also try")}</span>${caseButtons(s)}</div>
+ <button class="drop" type="button" data-action="import" id="drop">${I('upload',19)}<span><b>${t('Tuo aineisto tai työ','Import data or work')}</b><small>${t('Excel, CSV, JSON tai leikepöytä','Excel, CSV, JSON or clipboard')}</small></span></button>
+ <details><summary>${t('Sarakkeet ja yksiköt','Columns and units')}</summary>${contract(s)}</details><div class="save"><div>${btn("save",I("down",16)+t("Tallenna työ","Save work"),"quiet")}</div><small>${t("JSON sisältää valitut sarakkeet ja asetukset. Tiedostoa ei salata.","JSON contains mapped data and settings. File is unencrypted.")}</small></div></div>
+ <div class="block"><div class="panelTop"><h2>${t('Asetukset','Settings')}</h2>${btn('reset',I('reset',14)+t('Oletukset','Defaults'),'quiet')}</div>${s.params.map(slider).join('')}</div>
+ <div class="try"><b>${t('Kokeile vertailua','Try a comparison')}</b><p>${E(L(config.scenarios[s.id].text))}</p>${btn('scenario',t('Vertaa oletuksiin','Compare with defaults')+I('arrow',15),'quiet')}</div>
+ <div class="localnote">${I('lock',15)}${t('Tiedostot käsitellään vain tässä selaimessa.','Files are processed only in this browser.')}</div></aside>`;
+}
+function toolHeader(s){
+ const i=lab.tools.indexOf(s),next=lab.tools[(i+1)%lab.tools.length],prev=lab.tools[(i+lab.tools.length-1)%lab.tools.length];
+ return `<div class="breadcrumbs">${all?link('home',I('back',16)+t('Kaikki työkalut','All tools'),'back'):''}<span>${category(s)} &nbsp; / &nbsp; ${s.id}</span>${all?`<div class="steps">${link(prev.key,I('left',15)+E(prev.name),'previous')}${link(next.key,E(next.name)+I('right',15),'next')}</div>`:''}</div>
+ <div class="tooltitle"><div><h1>${E(s.name)}</h1><p>${E(L(s.question))}</p></div><div class="tabs" role="group" aria-label="${t('Näkymä','View')}">${[['results',I('grid',15)+t('Analyysi','Analysis')],['plan',I('book',16)+t('Menetelmä ja kokeet','Method and tests')]].map(([k,v])=>`<button data-action="view" aria-pressed="${subview===k}" data-arg="${k}">${v}</button>`).join('')}</div></div>`;
+}
+function tool(s){
+ current=s;
+ if(!state.has(s.id))state.set(s.id,fresh());
+ record=state.get(s.id);
+ root.innerHTML=`<div class="wrap workspace">${toolHeader(s)}${subview==='plan'?notebook(s):`<div class="analysis">${panel(s)}<div class="results" id="results" role="region" aria-label="${t('Tulokset','Results')}" tabindex="-1"></div></div>`}</div>`;
+ if(subview==='results')compute();
+}
+function compute(){
+ clearTimeout(timer);
+ if(!$('#results'))return;
+ const s=current,n=notes[s.id],node=$('#results');updateControls();
+ node.removeAttribute('aria-busy');
+ try{
+   report=lab.run(s.id,record.rows||lab.exampleCSV(s.id),record.options,lang);
+ }catch(e){
+   report=null;
+   node.innerHTML=`<div class="alert" role="alert">${I('info',22)}<div><h2>${t('Tarkista valinta','Review your selection')}</h2><p>${E(e.message)}</p><div class="actions">${btn('reset',t('Palauta oletukset','Restore defaults'),'secondary')}${record.rows?btn('import',t('Vaihda aineistoa','Change data'),'secondary'):''}</div></div></div>`;return
+ }
+ const r=report,c=r.chart;
+ const changed=s.params.some(p=>r.options[p.key]!==p.default);
+ let baseline=null;
+ if(changed){
+  try{
+   if(!record.defaults||record.defaults.lang!==lang)record.defaults={lang,metrics:lab.run(s.id,record.rows||lab.exampleCSV(s.id),{},lang).metrics};
+   baseline=record.defaults.metrics;
+  }catch{baseline=null}
+ }else record.defaults={lang,metrics:r.metrics};
+ const metrics=r.metrics.map((m,i)=>{
+   const b=baseline?.[i];
+   const ref=b?`<small class="baseline">${t('Oletus','Default')}${b.label===m.label?'':' · '+E(b.label)} &nbsp;${E(F(b.value,b.digits))} ${E(b.unit)}</small>`:'';
+   return `<div class="metric${F(m.value,m.digits).length>9?' long':''}"><div>${E(m.label)}</div><strong>${E(F(m.value,m.digits))}</strong> <span>${E(m.unit)}</span>${ref}</div>`;
+ }).join('');
+  const origin=record.rows?dataName(s):sourceText(s)+' · '+t('Esimerkki','Example');
+ const tableOpen=$('#tabular')?.open;
+  const shownSource=activeCase()?E(L(activeCase().data)):record.rows?E(origin):E(L(n.data));
+ const details=c.type==='map'?t('Pisteet ovat asukasruutuja. Pisteen koko kasvaa asukasmäärän mukana.','Dots represent residential cells. Larger dots indicate more residents.')+(c.focus?.length?t(' Risti merkitsee kenttää.',' Crosses mark pitches.'):''):
+ c.type==='heat'?t('Kehys merkitsee tarkistettavaa havaintoa ja vinoviiva puuttuvaa liikettä.','An outline marks a flagged event and a slash indicates a missing cue.'):
+ c.type==='range'&&s.id===21?t('Kuvassa on enintään kahdeksan vaihtoehtoa suurimman menetyksen mukaan.','Up to eight scenarios ranked by maximum loss are shown.'):
+ c.type==='range'&&s.id===37?t('Kuvassa näkyvät yleisimmät parit. Tumma vinoneliö merkitsee lähintä aikaparitusta.','The chart shows the most frequent pairings. A dark diamond marks the closest matching.'):
+ c.type==='line'&&c.markerY!=null?t('Katkoviiva näyttää toiveajan.','Dashed line marks the preferred time.'):
+ c.type==='line'&&c.marker!=null?t('Katkoviiva näyttää valitun kohdan.','Dashed line marks the selected point.'):'';
+ node.innerHTML=`<div class="printMeta"><strong>${t('Aineisto','Data')}</strong> ${shownSource} <br><strong>${t('Asetukset','Settings')}</strong> ${s.params.map(p=>E(L(p.label))+' '+E(optLabel(p,r.options[p.key]))).join(' · ')}</div>
+ <section class="resultbox"><div class="resulttop"><div class="overline"><i></i>${E(origin)}</div><div class="actions">${btn('export',I('down',15)+t('Tulokset CSV','Results CSV'),'quiet')}${btn('print',I('print',16)+t('Tulosta','Print'),'quiet')}</div></div>
+ <div class="metrics" role="status">${metrics}</div>
+ <p class="takeaway">${E(r.summary)}</p>
+ <figure><div class="fighead"><h2>${E(c.title)}${c.unit?` <small>(${E(c.unit)})</small>`:''}</h2><div class="figsave">${btn('figure',I('down',15)+'SVG','quiet','',t('Lataa kuva SVG-muodossa','Download figure as SVG'))}${btn('png',I('down',15)+'PNG','quiet','',t('Lataa kuva PNG-muodossa','Download figure as PNG'))}</div></div><div id="plot" tabindex="0" aria-label="${E(c.title)}"></div>${details?`<figcaption>${E(details)}</figcaption>`:''}</figure></section>
+ <div class="notice">${I('info',18)}<span>${E(L(n.limit))}</span></div>
+ ${r.outlook?`<section class="outlook"><div><h2>${E(r.outlook.title)}</h2><p>${E(r.outlook.description)}</p></div><div class="actions">${btn('outlook',I('grid',15)+t('Näytä arvio','Show estimate'),'quiet')}${btn('forecast',I('down',15)+t('Arvio CSV','Estimate CSV'),'quiet')}</div></section>`:''}
+ ${r.reports?.length?`<section class="extraReports"><h2>${t("Lisätulokset","Further results")}</h2><div class="reportList">${r.reports.map((d,i)=>btn("detail",I("grid",15)+E(d.title),"secondary",i)).join("")}</div></section>`:""}
+ <details class="fold" id="tabular" ${tableOpen?"open":""}><summary>${t("Tulostaulukko","Result table")} <span id="rowCount" class="badge">${F(r.table.rows.length)}</span></summary>
+ ${r.outlook||r.reports?.length?`<div class="modes">${btn("mainTable",r.outlook?t("Historiatesti","Backtest"):t("Päätulos","Main results"),"secondary")}${r.outlook?btn("outlook",t("Arvio","Estimate"),"secondary"):""}${(r.reports||[]).map((d,i)=>btn("detail",E(d.title),"secondary",i)).join("")}</div>`:""}
+ <div id="tableNote"></div><div class="filterrow"><label class="tablefilter">${I("search",16)}<input type="search" id="rowFilter" placeholder="${t("Hae riveiltä","Find rows")}" aria-label="${t("Hae riveiltä","Find rows")}" value="${E(record.filter)}"></label>${btn("tableCSV",I("down",15)+t("Vie haun rivit CSV","Export matching CSV"),"quiet")}</div><div id="table"></div></details>
+ <details class="fold"><summary>${t('Miten luku syntyy?','How is this calculated?')}</summary><p>${E(L(n.how))}</p><p>${E(L(n.proposal))}</p><p><strong>${t('Mihin näyttö riittää?','What the evidence supports')}</strong> ${E(L(n.verdict))}</p>${btn('view',t('Menetelmä ja kokeet','Method and tests')+I('arrow',16),'textbutton','plan')}</details>
+ <details class="fold"><summary>${t('Esimerkin lähteet','Example sources')}</summary><p>${E(L(n.data))}</p>${config.cases[s.id].map(c=>`<p>${E(L(c.data))}</p>`).join("")}${sourceList(s)}</details>`;
+ renderPlot();renderTable();
+}
+function renderPlot(){
+ const plot=$('#plot');if(!plot||!report)return;
+ const c=report.chart, width=plot.clientWidth||720;
+ screenWidth=width;
+ let w=c.type==='heat'?Math.max(width,c.cues.length*11+76):width;
+ plot.innerHTML=drawFigure(c,lang,w);
+ fitLabels(plot);
+ if(plotObserver){plotObserver.disconnect();plotObserver.observe(plot)}
+}
+const plotObserver=typeof ResizeObserver==='undefined'?null:new ResizeObserver(entries=>{
+ if($('#plot')&&Math.abs($('#plot').clientWidth-screenWidth)>2)requestAnimationFrame(renderPlot)
+});
+function selectedTable(){
+ if(record.outlook&&!report.outlook)record.outlook=false;
+ if(record.detail>=0&&!report.reports?.[record.detail]){record.detail=-1;record.sort=-1}
+ return record.outlook?report.outlook:record.detail>=0?report.reports[record.detail]:report.table;
+}
+function selectedRows(tab){
+ const idx=record.sort,token=quote(record.filter);
+ const list=token?tab.rows.filter(r=>r.some(z=>z!=null&&(quote(z).includes(token)||(typeof z==='number'&&String(z).replace('.',',').includes(token))))):tab.rows;
+
+
+ const rows=idx<0||idx>=tab.headers.length?list:[...list].sort((a,b)=>{
+   const x=a[idx],y=b[idx],z=x===y?0:x==null?1:y==null?-1:typeof x==='number'&&typeof y==='number'?x-y:String(x).localeCompare(String(y),lang,{numeric:true});
+   return z*(record.down?-1:1);
+ });
+ return rows;
+}
+function renderTable(){
+ if(!report||!$('#table'))return;
+ const tab=selectedTable(),idx=record.sort,rows=selectedRows(tab),N=rows.length,pageSize=10,last=Math.max(0,Math.ceil(N/pageSize)-1);
+ $('#tableNote').textContent=tab.description||'';
+ $('[data-action="tableCSV"]').disabled=!N;
+ const page=record.page=Math.max(0,Math.min(last,record.page));const from=page*pageSize,to=Math.min(N,from+pageSize);
+ $('#rowCount').textContent=F(N);
+ for(const b of $$('.modes button'))b.setAttribute('aria-pressed',String(b.dataset.action==='detail'?record.detail===+b.dataset.arg:b.dataset.action==='outlook'?record.outlook:!record.outlook&&record.detail<0));
+ const data=rows.slice(from,to);
+ const startMode=(!record.tableStyle&&(window.innerWidth<740||current.id===26&&record.detail===1||current.id===29&&record.detail===1))?'rows':'grid';
+ const stack=record.tableStyle?record.tableStyle==='rows':startMode==='rows';
+ const switcher=`<div class="tableView" role="group" aria-label="${t('Tulosten esitystapa','Result layout')}">${['grid','rows'].map((a,j)=>`<button type="button" class="viewChoice" data-action="tableStyle" data-arg="${a}" aria-pressed="${j===Number(stack)}">${I(j?'listRows':'grid',15)}${j?t('Riveittäin','By row'):t('Taulukko','Table')}</button>`).join('')}</div>`;
+ const order=stack?`<div class="rowOrder"><select id="sortField" aria-label="${t('Järjestä sarakkeen mukaan','Sort by column')}">${['– '+t('Oletusjärjestys','Default order'),...tab.headers].map((h,i)=>`<option value="${i-1}"${idx===i-1?' selected':''}>${E(h)}</option>`).join('')}</select><button class="viewChoice" type="button" data-action="reverseRows" aria-label="${t('Vaihda järjestyssuunta','Reverse the order')}"${idx<0?' disabled':''}>${record.down?'↓':'↑'}</button></div>`:'';
+ const toolbar=`<div class="viewBar">${switcher}${order}</div>`;
+ const cards=()=>`<div class="resultRows" role="region" aria-label="${t('Tulokset riveittäin','Results by row')}" tabindex="0">${data.map((r,j)=>`<article class="resultEntry"><h3>${t('Rivi ','Row ')}${F(from+j+1)}<span>${E(tab.headers[0])} · ${E(F(r[0],5))}</span></h3><dl>${r.slice(1).map((v,k)=>`<div${String(v??'').length>38?' class="longPair"':''}><dt>${E(tab.headers[k+1])}</dt><dd>${v==null||v===''?'–':E(F(v,5))}</dd></div>`).join('')}</dl></article>`).join('')}</div>`;
+ const tbody=()=>{
+   const classes=tab.headers.map((v,j)=>{
+     let max=0;
+     for(const r of data)if(typeof r[j]==='string')max=Math.max(max,r[j].length);
+     return max>=31?'wideCell':max>=15?'nameCell':max>6?'wordCell':'';
+   });
+   return `<div class="tablewrap" role="region" aria-label="${t('Tulosten vertailutaulukko','Result comparisons')}" tabindex="0"><table><thead><tr>${tab.headers.map((v,j)=>`<th scope="col" aria-sort="${idx===j?(record.down?'descending':'ascending'):'none'}">${btn('sort',E(v)+(idx===j?(record.down?' ↓':' ↑'):' ↕'),'sort',j)}</th>`).join('')}</tr></thead><tbody>${data.map(r=>`<tr>${r.map((v,j)=>`<td class="${typeof v==='number'?'numeric':classes[j]}">${E(F(v,5))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+ };
+ const pager=`<div class="pager">${btn('page',I('left',16)+t('Edelliset','Previous'),'quiet',-1)}<span aria-live="polite">${F(from+1)}–${F(to)} / ${F(N)}</span>${btn('page',t('Seuraavat','Next')+I('right',16),'quiet',1)}</div>`;
+ $('#table').innerHTML=N?toolbar+(stack?cards():tbody())+pager:`<p>${t('Tällä valinnalla taulukko on tyhjä.','No table rows for this selection.')}</p>`;
+ const buttons=$$('.pager button');if(buttons.length){buttons[0].disabled=page===0;buttons[1].disabled=page===last}
+}
+
+function showToast(message){
+ clearTimeout(toastTimer);toast.textContent=message;toast.hidden=false;toastTimer=setTimeout(()=>toast.hidden=true,3200);
+}
+function inputError(text){
+ const target=$('#inputError');if(!target)return;
+ target.hidden=!text;target.textContent=text;
+ if(text)target.scrollIntoView({block:'nearest'});
+}
+// Directory import only suggests tools. The user confirms fields in the regular dialog.
+let finder=null,pendingFile=null;
+function openFinder(f=null){
+ if(!all||view!=='home')return;
+ if(dialog.open)closeImport();
+ readerId++;
+ finder={file:null,book:null,index:-1,header:0};
+ dialog.innerHTML=`<div class="modalTop"><h2 id="modalHeading">${t('Etsi työkalu aineistolle','Find a tool for your data')}</h2>${btn('close',I('x',20),'icon','',t('Sulje','Close'))}</div>
+ <div class="modalBody"><p>${t('Sovellus vertaa sarakeotsikoita työkalujen kenttiin. Valitse ensin välilehti, jos tiedostossa on useita taulukoita.','The app compares your column headers with the tools. Choose a sheet if there is more than one.')}</p>
+ <div class="filebox" id="filebox">${I('upload',25)}<div><b>${t('Pudota tiedosto tähän','Drop a file here')}</b><small>XLSX / CSV / TSV / JSON</small></div>
+ <input id="findFile" type="file" accept=".json,.xlsx,.csv,.tsv,.txt" hidden>${btn('findChoose',t('Valitse tiedosto','Choose file'),'secondary')}</div>
+ <div id="findBook"></div><div id="findStatus" class="fileinfo" role="status"></div>
+ <div id="inputError" class="inputError" role="alert" hidden></div>
+ <div id="findTools"></div>
+ <div class="localnote">${I('lock',15)}${t('Käsittely tapahtuu selaimessasi. Suosi tunnisteettomia tietoja.','Processed in your browser. Use non-identifying data.')}</div></div>`;
+ dialog.showModal();
+ if(f)readFinder(f);else $('[data-action="findChoose"]').focus()
+}
+function finderHits(list,count,isWork=false){
+ const name=finder.file.name;
+ $('#findStatus').textContent=name+' · '+F(count)+' '+t('riviä','rows');
+ const top=list.filter(r=>r.complete),use=top.length?top:list.filter(r=>r.compatible).slice(0,4);
+ const intro=isWork?t('Tallennettu työ','Saved work'):top.length?t('Otsikot täsmäävät. Tarkista tiedot seuraavassa vaiheessa.','Matching headers. Check the data in the next step.'):t('Täydellistä osumaa ei löytynyt. Voit yhdistää sarakkeet itse.','No complete match. You can map the columns yourself.');
+ const linkTool=(s,badge)=>btn('pickTool',`<span><b>${E(s.name)}${badge?' · '+E(badge):''}</b><small>${E(L(s.question))}</small></span>${I('arrow',18)}`,'candidate',s.id);
+ const options=use.map(r=>linkTool(lab.describe(r.id),isWork?'':r.matched+' / '+r.needed)).join('');
+ const others=lab.tools.filter(s=>!use.some(r=>r.id===s.id));
+ $('#findTools').innerHTML=`<h3>${E(intro)}</h3>${options}${!isWork&&others.length?`<details class="fold" ${!use.length?'open':''}><summary>${t('Valitse toinen työkalu','Choose another tool')}</summary>${others.map(s=>linkTool(s,'')).join('')}</details>`:''}`;
+}
+async function finderSheet(){
+ const index=Number($('#findSheet').value),header=$('#findHeader'),token=++readerId;
+ inputError('');$('#findTools').innerHTML='';$('#findStatus').textContent='';
+ if($('#findSheet').value==='')return;
+ if(!header.checkValidity()){inputError(t('Anna otsikkorivin numero väliltä 1–10 000.','Use a header row between 1 and 10,000.'));return}
+ finder.index=index;finder.header=Number(header.value)||0;
+ $('#findStatus').textContent=t('Luetaan taulukkoa…','Reading sheet…');
+ try{
+   const sheet=await finder.book.read(index,finder.header);
+   if(token!==readerId||!finder)return;
+   header.placeholder=String(sheet.headRow);finderHits(lab.suggest(sheet,lang),sheet.records.length);
+ }catch(e){if(token===readerId&&finder){$('#findStatus').textContent='';inputError(e.message)}}
+}
+async function readFinder(f){
+ if(!finder||!f)return;
+ const token=++readerId;
+ finder={file:f,book:null,index:-1,header:0};
+ inputError('');$('#findBook').innerHTML='';$('#findTools').innerHTML='';
+ $('#findStatus').textContent=t('Luetaan aineistoa…','Reading data…');
+ try{
+  const job=/\.json$/i.test(f.name);
+  if(f.size>(job?32:12)*1024*1024)throw Error(t('Tiedosto on liian suuri. Raja on ','File too large. Limit ')+(job?32:12)+t(' Mt.',' MB.'));
+  if(/\.(?:xls|xlsb|xlsm|ods)$/i.test(f.name))throw Error(t('Tallenna taulukko XLSX- tai UTF-8 CSV -muodossa.','Save the sheet as XLSX or UTF-8 CSV.'));
+  const buffer=await f.arrayBuffer();if(token!==readerId||!finder)return;
+  if(/\.xlsx$/i.test(f.name)){
+    const book=await openExcel(buffer,lang);if(token!==readerId||!finder)return;
+    finder.book=book;
+    $('#findBook').innerHTML=`<div class="bookFields"><label>${t('Välilehti','Worksheet')}<select id="findSheet"><option value="">${t('Valitse välilehti','Choose a sheet')}</option>${book.names.map((n,j)=>`<option value="${j}">${E(n)}</option>`).join('')}</select></label>
+    <label>${t('Otsikkorivi','Header row')}<input id="findHeader" type="number" step="1" min="1" max="10000" placeholder="Auto"></label></div>`;
+    $('#findStatus').textContent=f.name;
+    if(book.names.length===1){$('#findSheet').value='0';return finderSheet()}
+    $('#findSheet').focus();return
+  }
+  let text;
+  try{text=new TextDecoder('utf-8',{fatal:true}).decode(buffer)}
+  catch(e){throw Error(t('Tallenna taulukko UTF-8-muodossa.','Save the table in UTF-8.'))}
+  if(job){
+    let id;
+    try{id=JSON.parse(text)?.id;if(!lab.tools.some(s=>s.id===id))throw Error()}
+    catch(e){throw Error(t('Valitse Liikelabran työtiedosto.','Choose a Liikelabra work file.'))}
+    const work=lab.loadWork(id,text,lang);
+    return finderHits([{id,complete:true}],work.rows.length,true)
+  }
+  const input=lab.parse(text,lang);finderHits(lab.suggest(input,lang),input.records.length)
+ }catch(e){if(token===readerId&&finder){$('#findStatus').textContent='';inputError(e.message)}}
+}
+function selectFoundTool(id){
+ if(!finder?.file)return;
+ const s=lab.describe(id);
+ pendingFile={...finder,id:s.id};closeImport();location.hash=s.key
+}
+function closeImport(){
+ finder=null;
+ readerId++;parsed=null;xlsx=null;
+ if(dialog.open)dialog.close();
+ dialog.innerHTML='';
+}
+function openImport(){
+ parsed=null;xlsx=null;readerId++;
+ const s=current;
+ dialog.innerHTML=`<div class="modalTop"><h2 id="modalHeading">${t('Tuo aineisto tai työ','Import data or work')}</h2>${btn('close',I('x',20),'icon','',t('Sulje','Close'))}</div>
+ <div class="modalBody"><p>${E(schema(s))}</p>
+ <div class="filebox" id="filebox">${I('upload',25)}<div><b>${t('Pudota tiedosto tähän','Drop a file here')}</b><small>XLSX / CSV / TSV / JSON · ${t('enintään','up to')} ${F(s.limit)} ${t('riviä','rows')}</small></div>
+ <input id="fileinput" type="file" accept=".json,.xlsx,.csv,.tsv,.txt,text/csv,text/tab-separated-values,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>${btn('choose',t('Valitse tiedosto','Choose file'),'secondary')}</div>
+ <div id="excelPanel" hidden></div><details class="paste"><summary>${t('Tai liitä taulukko leikepöydältä','Or paste a copied table')}</summary>
+ <label for="pastearea">${t('Ota mukaan otsikkorivi.','Include the header row.')}</label>
+ <textarea id="pastearea" rows="5" spellcheck="false" placeholder="${E(s.fields.map(v=>v[0]).join(';'))}"></textarea>${btn('paste',t('Lue sarakkeet','Read columns'),'secondary')}</details>
+ ${s.fields.some(f=>f[1]==='km')?`<label class="units" for="units">${t('Tasokoordinaattien yksikkö','Projected coordinate unit')}<select id="units"><option value="1">${t('Kilometrit','Kilometres')} (km)</option><option value="1000">${t('Metrit','Metres')} (m)</option></select></label>`:''}
+ <div id="inputError" class="inputError" role="alert" hidden></div><div id="mapping"></div> 
+ <div class="localnote">${I('lock',15)}${t('Vain paikallinen laskenta. Käytä tunnisteettomia tietoja.','Local processing only. Use de-identified data.')}</div></div>
+ <div class="modalFoot">${btn('example',I('down',15)+t('Esimerkki CSV','Example CSV'),'quiet')}${btn('apply',t('Laske tulos','Analyse data')+I('arrow',17),'primary')}</div>`;
+ $('[data-action="apply"]',dialog).disabled=true;
+ if(!dialog.open)dialog.showModal();
+}
+function loadText(text,filename){
+ inputError('');parsed=null;$('#mapping').innerHTML='';$('[data-action="apply"]',dialog).disabled=true;
+ try{
+  const x=typeof text==='string'?lab.parse(text,lang):text;
+  if(x.records.length>current.limit)throw Error(t('Liian monta riviä. Raja on ','Too many rows. The limit is ')+F(current.limit)+'.');
+  parsed={...x,filename};
+  const match=lab.guess(current.id,x.headers,true);
+  $('.paste',dialog).open=false;
+  $('#mapping').innerHTML=`<div class="fileinfo">${I('check',16)}<strong>${E(filename)}</strong><span>${F(x.records.length)} ${t('riviä','rows')}</span></div>
+  <h3>${t('Yhdistä sarakkeet','Match columns')}</h3>
+  <p>${t('Tarkista myös ensimmäisen rivin arvo ja yksikkö.','Check the first row and unit for each field.')}</p>
+  <div class="mapRows">${lab.columns(current.id).map((v,j)=>`<div class="mapRow"><label for="map-${j}">${E(fieldLabel(v))}<small>${E(fieldType(v))}${!lab.required(current.id,j)?t(' · lisäsarake',' · extra field'):''}</small></label><div><select id="map-${j}" data-map="${j}"><option value="-1">${lab.required(current.id,j)?t('Valitse sarake','Select column'):t('Ei käytössä','Omit')}</option>${x.headers.map((h,k)=>`<option value="${k}" ${k===match[j]?'selected':''}>${E(h)}</option>`).join('')}</select><small id="sample-${j}"></small></div></div>`).join('')}</div>`;
+  updateMatch();$('#mapping').scrollIntoView({block:'nearest'});
+ }catch(e){inputError(e.message)}
+}
+function updateMatch(){
+ if(!parsed||parsed.work)return;
+ inputError('');
+ const values=$$('select[data-map]',dialog).map(sel=>+sel.value);
+ values.forEach((v,j)=>{
+   const sample=$('#sample-'+j);
+   sample.textContent=v<0?'':(parsed.records[0][v]||t('tyhjä','empty')).slice(0,100);
+   const sel=$('#map-'+j);
+   if(current.fields[j]?.[1]==='km'){
+     const inMetres=$('#units')?.value==='1000',label=sel.parentNode.previousElementSibling;
+     label.firstChild.nodeValue=fieldLabel(current.fields[j]).replace(/ km$/,inMetres?' m':' km');
+     $('small',label).textContent=inMetres?'m':'km';
+   }
+   sel.setAttribute('aria-invalid',String(v<0?lab.required(current.id,j):values.filter(x=>x===v).length>1));
+ });
+ const mapped=values.filter(x=>x>=0);
+ const valid=values.every((v,i)=>!lab.required(current.id,i)||v>=0)&&new Set(mapped).size===mapped.length;
+ $('[data-action="apply"]',dialog).disabled=!valid;
+ if(!valid)inputError(t('Valitse pakollisille kentille oma sarake. Kukin sarake voidaan valita vain kerran.','Map all required fields. Each column may be used only once.'));
+}
+function clearWorkbook(){
+ xlsx=null;const panel=$('#excelPanel');
+ if(panel){panel.hidden=true;panel.innerHTML=''}
+}
+function chooseWorksheet(book,filename,selected=-1,header=0){
+ xlsx={book,filename};
+ const choices=book.names.map((name,i)=>`<option value="${i}">${E(name)}</option>`).join('');
+ const panel=$('#excelPanel');
+ panel.hidden=false;
+ panel.innerHTML=`<div class="bookFields"><label>${t('Välilehti','Worksheet')}<select id="sheetPick"><option value="">${t('Valitse välilehti','Choose sheet')}</option>${choices}</select></label>
+ <label>${t('Otsikkorivi','Header row')}<input id="sheetHeader" type="number" step="1" min="1" max="10000" inputmode="numeric" placeholder="${t('Auto','Auto')}"></label></div>
+ <p id="sheetMessage" role="status"></p>`;
+ const key=quote(current.name);
+ const matched=book.names.findIndex(n=>[key,current.id+' '+key,current.key,current.id+'-'+current.key,String(current.id)].includes(quote(n)));
+ const select=$('#sheetPick');
+ if(selected>=0){select.value=String(selected);if(header)$('#sheetHeader').value=String(header);return readSheet()}
+ if(matched>=0||book.names.length===1){select.value=String(Math.max(matched,0));return readSheet()}
+ select.focus();
+}
+async function readSheet(){
+ if(!xlsx)return;
+ const token=++readerId,sel=$('#sheetPick'),header=$('#sheetHeader'),info=$('#sheetMessage');
+ parsed=null;inputError('');$('#mapping').innerHTML='';$('[data-action="apply"]',dialog).disabled=true;
+ info.textContent='';
+ if(sel.value==='')return;
+ if(!header.checkValidity()){inputError(t('Anna otsikkorivin numero väliltä 1–10 000.','Use a header row between 1 and 10,000.'));return}
+ const {book,filename}=xlsx,idx=Number(sel.value);
+ info.textContent=t('Luetaan taulukkoa…','Reading sheet…');
+ try{
+  const sheet=await book.read(idx,Number(header.value)||0);
+  if(token!==readerId||!dialog.open)return;
+  header.placeholder=String(sheet.headRow);
+  info.textContent=[t('Otsikot rivillä ','Headers on row ')+sheet.headRow+'.',
+   sheet.cached?t('Kaavoista käytetään tiedostoon tallennettua tulosta.','Formula cells use their saved results.'):'',
+   sheet.hidden?t('Piilotettuja rivejä mukana ','Includes hidden rows, total ')+sheet.hidden+'.':''].filter(Boolean).join(' ');
+  loadText(sheet,filename+' · '+book.names[idx]);
+ }catch(e){if(token===readerId&&dialog.open){info.textContent='';inputError(e.message)}}
+}
+async function loadFile(f){
+ if(!f)return;
+ if(!dialog.open)openImport();
+ const token=++readerId;clearWorkbook();
+ parsed=null;$('#mapping').innerHTML='';$('[data-action="apply"]',dialog).disabled=true;inputError('');
+ try{
+   const job=/\.json$/i.test(f.name);
+   if(f.size>(job?32:12)*1024*1024)throw Error(t('Tiedosto on liian suuri. Raja on ','File too large. Limit ')+(job?32:12)+t(' Mt.',' MB.'));
+   if(/\.(?:xls|xlsb|xlsm|ods)$/i.test(f.name))throw Error(t('Tallenna taulukko XLSX- tai UTF-8 CSV -muodossa.','Save the sheet as XLSX or UTF-8 CSV.'));
+   const buffer=await f.arrayBuffer();if(token!==readerId||!dialog.open)return;
+   if(/\.xlsx$/i.test(f.name)){
+     const book=await openExcel(buffer,lang);
+     if(token!==readerId||!dialog.open)return;
+     return chooseWorksheet(book,f.name)
+   }
+   let text;
+   try{text=new TextDecoder('utf-8',{fatal:true}).decode(buffer)}
+   catch(e){throw Error(t('Tallenna tiedosto UTF-8-muodossa.','Save the file as UTF-8.'))}
+   if(job){
+     const work=lab.loadWork(current.id,text,lang);parsed={work,filename:f.name};
+     $('.paste',dialog).open=false;
+     $('#mapping').innerHTML=`<div class="fileinfo">${I('check',16)}<strong>${E(f.name)}</strong><span>${F(work.rows.length)} ${t('riviä','rows')}</span></div><h3>${t('Jatka työtä','Resume work')} · ${E(current.name)}</h3><p>${current.params.map(p=>E(L(p.label))+' '+E(optLabel(p,work.options[p.key]))).join(' · ')}</p><p>${t('Laskenta korvaa näkymän aineiston ja asetukset.','Analysis replaces the data and settings in this view.')}</p>`;
+     $('[data-action="apply"]',dialog).disabled=false;$('#mapping').scrollIntoView({block:'nearest'});return;
+   }
+   loadText(text,f.name)
+ }catch(e){if(token===readerId)inputError(e.message)}
+}
+function apply(){
+ if(!parsed)return;
+ try{
+  if(parsed.work){
+   const {rows,options,source}=parsed.work;
+   const caseNo=source.startsWith('case')?Number(source.slice(4)):-1;
+   replaceData({...fresh(),rows:source==='primary'?null:rows,options,caseNo,filename:source==='import'?parsed.filename:''});
+   closeImport();tool(current);showToast(t('Tallennettu työ avattu.','Saved work opened.'));return;
+  }
+  const rows=lab.fromParsed(current.id,parsed,$$('select[data-map]',dialog).map(s=>+s.value),lang);
+  if($('#units')?.value==='1000')for(const r of rows)for(const k of ['x','y']){
+    const s=String(r[k]).trim().replace(/([0-9])[ \u00a0\u202f](?=\d{3}(?:\b|[,.]))/g,'$1').replace(',','.');
+    if(!s||!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))throw Error(t('Tarkista metrimääräiset koordinaatit.','Check the coordinates in metres.'));
+    r[k]=Number(s)/1000;
+  }
+  // Preserve explicit settings. Missing calibration in clock mode is reported in the result.
+  const settings={...record.options};
+  lab.run(current.id,rows,settings,lang);
+  replaceData({...fresh(),options:settings,rows:lab.validate(current.id,rows,lang),filename:parsed.filename});
+  closeImport();tool(current);showToast(t('Oma aineisto on käytössä.','Using your data.'));
+ }catch(e){inputError(e.message)}
+}
+function download(name,data,type){
+ const url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');
+ a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),12000);
+}
+function saveCSV(example,outlook=false){
+ const id=current.id,key=current.key,fi=lang==='fi';
+ const table=example?[current.fields.map(fieldLabel),...lab.validate(id,lab.example(id),lang).map(r=>current.fields.map(([k])=>r[k]))]:outlook?[report.outlook.headers,...report.outlook.rows]:[report.table.headers,...report.table.rows];
+ download(key+'-'+(example?t('esimerkki','example'):outlook?t('arvio','estimate'):t('tulokset','results'))+'-'+lang+'.csv','\uFEFF'+lab.csv(table,fi?';':',',fi),'text/csv;charset=utf-8');
+}
+function saveSession(){
+ try{
+  const source=activeCase()?'case'+record.caseNo:record.rows?'import':'primary';
+  const data=lab.saveWork(current.id,record.rows||lab.exampleCSV(current.id),record.options,lang,source);
+  download(current.key+'-'+t('tyo','work')+'.json',data,'application/json;charset=utf-8');
+ }catch(e){showToast(e.message)}
+}
+function saveSelection(){
+ const table=selectedTable(),rows=selectedRows(table);
+ const fi=lang==='fi',suffix=record.outlook?'estimate':record.detail>=0?'report'+(record.detail+1):'main';
+ download(current.key+'-'+suffix+'-'+lang+'.csv','\uFEFF'+lab.csv([table.headers,...rows],fi?';':',',fi),'text/csv;charset=utf-8');
+}
+function useCase(i){
+ const item=config.cases[current.id][i];if(!item)return;
+ try{
+  const rows=lab.validate(current.id,item.csv,lang);
+  lab.run(current.id,rows,item.options,lang);
+  replaceData({...fresh(),caseNo:i,rows,options:{...item.options}});
+  tool(current);$('#results').scrollIntoView({block:'start'});showToast(L(item.name));
+ }catch(e){showToast(e.message)}
+}
+function fitLabels(node){
+ $$('text[data-width]',node).forEach(n=>{
+   let chars=Array.from(n.textContent);const limit=+n.dataset.width;
+   while(chars.length>1&&n.getComputedTextLength()>limit){chars.pop();n.textContent=chars.join('').trimEnd()+'…'}
+ });
+}
+function makePlot(){
+ const c=report.chart, width=c.type==='heat'?Math.max(920,c.cues.length*12+118):920;
+ const scratch=document.createElement('div');
+ scratch.style.cssText='position:fixed;left:0;top:0;width:0;height:0;overflow:hidden;visibility:hidden';
+ scratch.setAttribute('aria-hidden','true');
+ scratch.innerHTML=drawFigure(c,lang,width);
+ document.body.appendChild(scratch);
+ let svg,w,h;
+ try{
+   fitLabels(scratch);
+   const inner=scratch.firstElementChild;
+   h=+inner.getAttribute('height');w=+inner.getAttribute('width');
+   svg=new XMLSerializer().serializeToString(inner);
+ }finally{scratch.remove()}
+ const W=w+72,ctx=document.createElement('canvas').getContext('2d');
+ let y=12;
+ function label(words,size,weight,fill){
+   ctx.font=`${weight} ${size}px "Segoe UI", Arial, sans-serif`;
+   const lines=[];
+   let line='';
+   for(const word of words.split(/\s+/)){
+     const next=line?line+' '+word:word;
+     if(line&&ctx.measureText(next).width>w-26){lines.push(line);line=''}
+     line=line?line+' '+word:word;
+   }
+   if(line)lines.push(line);
+   return lines.map(l=>`<text x="36" y="${y+=Math.ceil(size*1.45)}" fill="${fill}" font-weight="${weight}" font-size="${size}">${E(l)}</text>`).join('');
+ }
+ const intro=label(`Liikelabra · ${current.name} · ${activeCase()?dataName(current):record.rows?t('Oma aineisto','Imported data'):sourceText(current)}`,15,600,'#007b76');
+ const title=label(c.title+(c.unit?' ('+c.unit+')':''),21,700,'#170d49');
+ const top=y+18;y=Math.ceil(top+h+10);
+ const info=label(current.params.filter(p=>!$(`input[data-key="${p.key}"]`)?.disabled).map(p=>L(p.label)+' '+optLabel(p,report.options[p.key])).join(' · '),13,400,'#504e68');
+ const H=y+22;
+ const full=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Segoe UI, Arial, sans-serif" role="img"><title>${E(c.title)}</title><rect width="100%" height="100%" fill="white"/>${intro}${title}<g transform="translate(36 ${top})">${svg}</g>${info}</svg>`;
+ return {full,W,H}
+}
+async function savePlot(png=false){
+ const name=current.key+'-'+lang, type='image/svg+xml;charset=utf-8';
+ try{
+   const {full,W,H}=makePlot();
+   if(!png)return download(name+'.svg',full,type);
+   const canvas=document.createElement('canvas'),img=new Image();
+   const scale=Math.min(2,8192/W,8192/H,Math.sqrt(16e6/(W*H)));
+   canvas.width=Math.round(W*scale);canvas.height=Math.round(H*scale);
+   const url=URL.createObjectURL(new Blob([full],{type}));
+   try{
+     img.src=url;await img.decode();
+     canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
+   }finally{URL.revokeObjectURL(url)}
+   const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+   if(!blob)throw Error();
+   download(name+'.png',blob,'image/png')
+ }catch(e){showToast(t('Kuvan vienti epäonnistui. Kokeile tulostusta.','Image export failed. Try Print.'))}
+}
+function render(change=false){
+ clearTimeout(timer);plotObserver?.disconnect();tip.hidden=true;clearTimeout(toastTimer);toast.hidden=true;toast.textContent='';
+ if(dialog.open)closeImport();
+ const key=location.hash.slice(1);
+ if(key==='content'){root.focus();return}
+ let next=lab.tools.find(s=>s.key===key||String(s.id)===key);
+ if(!next&&!all&&key!=='help')next=lab.tools[0];
+ const prev=view;
+ if(prev==='home'&&next)lastListY=window.scrollY;
+ view=next?'tool':key==='help'?'help':key==='research'&&all?'research':'home';
+ document.documentElement.lang=lang;
+ document.title=(next?next.name+' · ':'')+'Liikelabra'+(all?' 21–40':'');
+ renderHead();
+ if(next)tool(next);
+ else{
+   current=record=report=null;
+   if(view==='home')home();else if(view==='research')research();else help();
+ }
+ if(change){
+   window.scrollTo(0,view==='home'&&prev==='tool'?lastListY:0);
+   root.focus({preventScroll:true})
+ }
+}
+function dispatch(a,v,node){
+ if($('#results[aria-busy="true"]')&&!['close','import','lang','view'].includes(a))compute();
+ switch(a){
+  case 'lang':if(lang!==v){lang=v;render()}break;
+  case 'browse':$('#directory').scrollIntoView({block:'start'});$('#filter').focus({preventScroll:true});break;
+  case 'cat':cat=+v;list();break;
+  case 'clear':cat=-1;search='';$('#filter').value='';list();break;
+  case 'view':subview=v;tool(current);window.scrollTo(0,0);break;
+  case 'scenario':
+   record.options={...config.scenarios[current.id].options};record.page=0;tool(current);
+   $('#results').scrollIntoView({block:'start'});break;
+  case 'reset':record.options={};record.page=0;tool(current);break;
+  case 'revert':replaceData(fresh());tool(current);break;
+  case 'undo':restoreData();break;
+  case 'example':saveCSV(true);break;
+  case 'save':saveSession();break;
+  case 'alternative':useCase(+v);break;
+  case 'caseCSV':if(activeCase())download(activeCase().file,'\uFEFF'+activeCase().csv,'text/csv;charset=utf-8');break;
+  case 'tableCSV':if(report)saveSelection();break;
+  case 'detail':
+  case 'mainTable':
+  case 'outlook':record.outlook=a==='outlook';record.detail=a==='detail'?+v:-1;record.page=0;record.sort=-1;record.filter='';$('#rowFilter').value='';$('#tabular').open=true;renderTable();$('#tabular').scrollIntoView({block:'nearest'});break;
+  case 'forecast':if(report?.outlook)saveCSV(false,true);break;
+  case 'export':if(report)saveCSV(false);break;
+  case 'figure':case 'png':if(report)savePlot(a==='png');break;
+  case 'print':window.print();break;
+  case 'finder':openFinder();break;
+  case 'findChoose':$('#findFile').value='';$('#findFile').click();break;
+  case 'pickTool':selectFoundTool(+v);break;
+  case 'import':openImport();break;
+  case 'close':closeImport();break;
+  case 'choose':$('#fileinput').value='';$('#fileinput').click();break;
+  case 'paste':readerId++;clearWorkbook();loadText($('#pastearea').value,t('Liitetty taulukko','Pasted table'));break;
+  case 'apply':apply();break;
+  case 'page':record.page+=+v;renderTable();break;
+  case 'tableStyle':record.tableStyle=v;renderTable();break;
+  case 'reverseRows':record.down=!record.down;record.page=0;renderTable();break;
+  case 'sort':{
+    const x=$('.tablewrap').scrollLeft;record.down=record.sort===+v?!record.down:false;record.sort=+v;record.page=0;renderTable();$('.tablewrap').scrollLeft=x;break
+  }
+ }
+ // Keep the keyboard in the part of the interface just operated after a rerender.
+ if(['alternative','scenario','apply'].includes(a)&&!dialog.open){
+   $('#results')?.focus({preventScroll:a!=='apply'});
+ }else if(!node.isConnected&&['view','lang','cat','sort','tableStyle','reverseRows','reset','clear','revert','undo'].includes(a)){
+   const same=$$(`button[data-action="${a}"]`).find(b=>b.dataset.arg===v);
+   const target=same||(a==='clear'?$('#filter'):$('#drop'))||root;
+   target.focus({preventScroll:true})
+ }else if(a==='page'&&node.disabled){
+   ($('.pager button:enabled')||$('#rowFilter'))?.focus({preventScroll:true})
+ }
+}
+document.addEventListener('click',e=>{
+ const action=e.target.closest('button[data-action]');if(!action||action.disabled)return;
+ dispatch(action.dataset.action,action.dataset.arg,action)
+});
+document.addEventListener('input',e=>{
+ const el=e.target;
+  if(el.id==='filter'){search=el.value;list();return}
+  if(el.id==='rowFilter'){record.filter=el.value;record.page=0;renderTable();return}
+ if(el.matches('input[type="range"]')){
+   const k=el.dataset.key,p=current.params.find(q=>q.key===k),x=+el.value;
+   record.options[k]=x;record.page=0;
+   el.style.setProperty('--pct',(x-p.min)/(p.max-p.min)*100+'%');
+   el.setAttribute('aria-valuetext',optLabel(p,x));$('#out-'+k).value=optLabel(p,x);
+   clearTimeout(timer);$('#results').setAttribute('aria-busy','true');timer=setTimeout(compute,125);
+ }
+});
+document.addEventListener('change',e=>{
+ const el=e.target;
+ if(el.id==='sortField'){record.sort=+el.value;record.down=false;record.page=0;renderTable();$('#sortField')?.focus({preventScroll:true});return}
+ if(el.id==='findFile')readFinder(el.files[0]);
+ if(el.id==='findSheet'){$('#findHeader').value='';$('#findHeader').placeholder='Auto';finderSheet()}
+ if(el.id==='findHeader')finderSheet();
+ if(el.id==='fileinput')loadFile(el.files[0]);
+ if(el.id==='sheetPick'){$('#sheetHeader').value='';$('#sheetHeader').placeholder='Auto';readSheet()}
+ if(el.id==='sheetHeader')readSheet();
+ if(el.matches('select[data-map]')||el.id==='units')updateMatch();
+ if(el.matches('input[type="range"]'))compute();
+});
+document.addEventListener('dragover',e=>{
+ if(!e.dataTransfer.types.includes('Files'))return;
+ e.preventDefault();e.dataTransfer.dropEffect=(view==='home'||view==='tool'&&subview==='results')?'copy':'none';
+ const drop=dialog.open?$('#filebox'):view==='home'?$('.findbutton'):$('#drop');if(drop)drop.classList.add('hot');
+});
+document.addEventListener('dragleave',e=>{if(!e.relatedTarget)$$('.hot').forEach(el=>el.classList.remove('hot'))});
+document.addEventListener('drop',e=>{
+ if(!e.dataTransfer.files.length)return;
+ e.preventDefault();$$('.hot').forEach(el=>el.classList.remove('hot'));
+ if(view==='home')finder?readFinder(e.dataTransfer.files[0]):openFinder(e.dataTransfer.files[0]);
+ else if(view==='tool'&&subview==='results')loadFile(e.dataTransfer.files[0]);
+ else showToast(t('Avaa ensin työkalun analyysinäkymä.','Open the analysis view of a tool first.'))
+});
+dialog.addEventListener('cancel',e=>{e.preventDefault();closeImport()});
+document.addEventListener('pointermove',e=>{
+ const hint=e.target.closest('#plot [data-hint]');
+ if(!hint||e.pointerType==='touch'){tip.hidden=true;return}
+ tip.textContent=hint.dataset.hint;tip.hidden=false;
+ tip.style.left=Math.max(8,Math.min(e.clientX+13,innerWidth-tip.offsetWidth-9))+'px';
+ tip.style.top=Math.max(8,Math.min(e.clientY+18,innerHeight-tip.offsetHeight-9))+'px';
+});
+window.addEventListener('scroll',()=>{tip.hidden=true},{passive:true});
+window.addEventListener('hashchange',()=>{
+ const next=pendingFile;pendingFile=null;
+ subview='results';render(true);
+ if(next&&current?.id===next.id){
+  openImport();
+  if(next.book)chooseWorksheet(next.book,next.file.name,next.index,next.header);else loadFile(next.file)
+ }
+});
+window.addEventListener('beforeprint',()=>{if(report&&$('#plot'))$('#plot').innerHTML=drawFigure(report.chart,lang,790)});
+window.addEventListener('afterprint',()=>renderPlot());
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+render();
+
+})();</script></body></html>

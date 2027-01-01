@@ -1,0 +1,16 @@
+{
+  "seed": 81462,
+  "sets": 111,
+  "pairs": 333,
+  "feasible": 136,
+  "infeasible": 197,
+  "maxAbsError": 6.128431095930864e-14,
+  "simulatedReports": 1653,
+  "failures": 0,
+  "toleranceAt10": [
+    0.7763157894736842,
+    null,
+    8.171052631578947
+  ],
+  "bestPairAt10": "Activity + Sleep"
+}

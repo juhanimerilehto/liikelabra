@@ -1,0 +1,453 @@
+{
+  "26": {
+    "cities": [
+      {
+        "code": 49,
+        "pop": 318071,
+        "pitches": 194,
+        "pairs": 18721,
+        "joint": 1447,
+        "total": 1538,
+        "single": 937
+      },
+      {
+        "code": 92,
+        "pop": 244088,
+        "pitches": 185,
+        "pairs": 17020,
+        "joint": 452,
+        "total": 639,
+        "single": 255
+      },
+      {
+        "code": 398,
+        "pop": 120430,
+        "pitches": 63,
+        "pairs": 1953,
+        "joint": 1778,
+        "total": 3818,
+        "single": 2869
+      },
+      {
+        "code": 609,
+        "pop": 81810,
+        "pitches": 76,
+        "pairs": 2850,
+        "joint": 1131,
+        "total": 2118,
+        "single": 1116
+      },
+      {
+        "code": 286,
+        "pop": 77016,
+        "pitches": 61,
+        "pairs": 1830,
+        "joint": 2273,
+        "total": 2370,
+        "single": 735
+      },
+      {
+        "code": 167,
+        "pop": 78017,
+        "pitches": 39,
+        "pairs": 741,
+        "joint": 1388,
+        "total": 8816,
+        "single": 6150
+      },
+      {
+        "code": 405,
+        "pop": 72477,
+        "pitches": 56,
+        "pairs": 1540,
+        "joint": 4050,
+        "total": 4429,
+        "single": 1402
+      },
+      {
+        "code": 109,
+        "pop": 67946,
+        "pitches": 84,
+        "pairs": 3486,
+        "joint": 968,
+        "total": 1674,
+        "single": 1076
+      },
+      {
+        "code": 905,
+        "pop": 71458,
+        "pitches": 77,
+        "pairs": 2926,
+        "joint": 502,
+        "total": 1095,
+        "single": 818
+      },
+      {
+        "code": 285,
+        "pop": 49461,
+        "pitches": 37,
+        "pairs": 666,
+        "joint": 3216,
+        "total": 3231,
+        "single": 896
+      },
+      {
+        "code": 491,
+        "pop": 50964,
+        "pitches": 44,
+        "pairs": 946,
+        "joint": 1389,
+        "total": 1754,
+        "single": 916
+      },
+      {
+        "code": 858,
+        "pop": 42111,
+        "pitches": 39,
+        "pairs": 741,
+        "joint": 1512,
+        "total": 1591,
+        "single": 660
+      },
+      {
+        "code": 186,
+        "pop": 45723,
+        "pitches": 22,
+        "pairs": 231,
+        "joint": 305,
+        "total": 1389,
+        "single": 1211
+      },
+      {
+        "code": 245,
+        "pop": 38525,
+        "pitches": 23,
+        "pairs": 253,
+        "joint": 93,
+        "total": 93,
+        "single": 19
+      },
+      {
+        "code": 753,
+        "pop": 22917,
+        "pitches": 24,
+        "pairs": 276,
+        "joint": 438,
+        "total": 1766,
+        "single": 1115
+      },
+      {
+        "code": 980,
+        "pop": 33180,
+        "pitches": 31,
+        "pairs": 465,
+        "joint": 4186,
+        "total": 4375,
+        "single": 3723
+      }
+    ],
+    "pairs": 54645,
+    "directions": 24,
+    "sparse_pass": true
+  },
+  "27": [
+    {
+      "region": "Jyväskylä",
+      "pairs": 3,
+      "robust_pairs": 2,
+      "positive_directions": 4,
+      "cutoff": 2.195523051769824,
+      "places": 145
+    },
+    {
+      "region": "837",
+      "pairs": 3,
+      "robust_pairs": 0,
+      "positive_directions": 2,
+      "cutoff": 0.0013389579394154692,
+      "places": 0
+    },
+    {
+      "region": "853",
+      "pairs": 3,
+      "robust_pairs": 0,
+      "positive_directions": 1,
+      "cutoff": 0.3441834104835618,
+      "places": 0
+    },
+    {
+      "region": "49 + 92",
+      "pairs": 1,
+      "robust_pairs": 0,
+      "positive_directions": 1,
+      "cutoff": 0.2717503247789752,
+      "places": 0
+    },
+    {
+      "region": "858 + 186 + 245 + 753 + 92",
+      "pairs": 10,
+      "robust_pairs": 1,
+      "positive_directions": 8,
+      "cutoff": 1.0051489993634686,
+      "places": 9
+    },
+    {
+      "region": "858 + 186 + 245",
+      "pairs": 3,
+      "robust_pairs": 0,
+      "positive_directions": 2,
+      "cutoff": 0.580976716609529,
+      "places": 0
+    }
+  ],
+  "28": {
+    "rows": 1453,
+    "private_included": true,
+    "nodes": 102770,
+    "links": 116530,
+    "parts": 115123,
+    "components": 175,
+    "excluded": 5,
+    "forbidden_register": 22,
+    "connected_sites": 113,
+    "max_connector_m": 200,
+    "connected_swim": 69,
+    "connected_gym": 42,
+    "home_cells_unlinked": 341,
+    "population_unlinked": 11139,
+    "geometric_mid": 157141,
+    "geometric_safe": 145212,
+    "unlinked_safe": 6210,
+    "graph_mid": 122851,
+    "both": 122763,
+    "geometric_safe_basic": 142579,
+    "both_basic": 122763,
+    "percent": 84.541,
+    "percent_basic": 86.102,
+    "not_established": 22449,
+    "among_connected": 88.317,
+    "direct_pair_works": 120140,
+    "improved_by_switch": 2711,
+    "switch_shorter": 38903,
+    "quantiles_m": [
+      105.033,
+      284.403,
+      352.719,
+      471.036
+    ],
+    "arcs": 19875
+  },
+  "29": 450,
+  "29holdout": [
+    {
+      "city": 49,
+      "reported": 103,
+      "free": 98,
+      "eligible": true,
+      "masks": 200,
+      "changed": 89,
+      "advantage": -0.022636200271157092,
+      "means": {
+        "reach": 4986.04,
+        "ambiguous": 6690.31,
+        "adaptive": 4873.175,
+        "fixed": 4368.075,
+        "guarantee": 3702.42,
+        "expected": 5367.995,
+        "expected_fixed": 5081.37
+      }
+    },
+    {
+      "city": 92,
+      "reported": 159,
+      "free": 155,
+      "eligible": true,
+      "masks": 200,
+      "changed": 68,
+      "advantage": 0.024303597051110737,
+      "means": {
+        "reach": 505.275,
+        "ambiguous": 674.76,
+        "adaptive": 517.555,
+        "fixed": 392.81,
+        "guarantee": 324.93,
+        "expected": 611.765,
+        "expected_fixed": 575.56
+      }
+    },
+    {
+      "city": 398,
+      "eligible": false,
+      "reported": 3
+    },
+    {
+      "city": 609,
+      "reported": 36,
+      "free": 31,
+      "eligible": true,
+      "masks": 200,
+      "changed": 47,
+      "advantage": 0.040223162775223864,
+      "means": {
+        "reach": 3787.37,
+        "ambiguous": 6294.51,
+        "adaptive": 3939.71,
+        "fixed": 3655.265,
+        "guarantee": 3376.815,
+        "expected": 4091.35,
+        "expected_fixed": 4026.385
+      }
+    },
+    {
+      "city": 286,
+      "reported": 21,
+      "free": 20,
+      "eligible": true,
+      "masks": 200,
+      "changed": 26,
+      "advantage": -0.013356370899106573,
+      "means": {
+        "reach": 7014.63,
+        "ambiguous": 9177.405,
+        "adaptive": 6920.94,
+        "fixed": 6782.895,
+        "guarantee": 6520.87,
+        "expected": 7196.775,
+        "expected_fixed": 7139.9
+      }
+    },
+    {
+      "city": 167,
+      "eligible": false,
+      "reported": 3
+    },
+    {
+      "city": 405,
+      "eligible": false,
+      "reported": 3
+    },
+    {
+      "city": 109,
+      "reported": 35,
+      "free": 34,
+      "eligible": true,
+      "masks": 200,
+      "changed": 40,
+      "advantage": 0.03341128300011986,
+      "means": {
+        "reach": 2334.84,
+        "ambiguous": 3764.745,
+        "adaptive": 2412.85,
+        "fixed": 2257.37,
+        "guarantee": 2070.73,
+        "expected": 2657.66,
+        "expected_fixed": 2545.81
+      }
+    },
+    {
+      "city": 905,
+      "reported": 42,
+      "free": 37,
+      "eligible": true,
+      "masks": 200,
+      "changed": 50,
+      "advantage": 0.03765299043654924,
+      "means": {
+        "reach": 807.24,
+        "ambiguous": 983.03,
+        "adaptive": 837.635,
+        "fixed": 698.56,
+        "guarantee": 593.62,
+        "expected": 914.055,
+        "expected_fixed": 829.685
+      }
+    },
+    {
+      "city": 285,
+      "reported": 23,
+      "free": 23,
+      "eligible": true,
+      "masks": 200,
+      "changed": 76,
+      "advantage": 0.04814368292446636,
+      "means": {
+        "reach": 2786.97,
+        "ambiguous": 3415.1,
+        "adaptive": 2921.145,
+        "fixed": 2576.72,
+        "guarantee": 2203.87,
+        "expected": 3069.14,
+        "expected_fixed": 2968.625
+      }
+    },
+    {
+      "city": 491,
+      "eligible": false,
+      "reported": 1
+    },
+    {
+      "city": 858,
+      "reported": 8,
+      "free": 7,
+      "eligible": true,
+      "masks": 200,
+      "changed": 126,
+      "advantage": 0.15214110784044999,
+      "means": {
+        "reach": 6712.88,
+        "ambiguous": 8314.49,
+        "adaptive": 7734.185,
+        "fixed": 6491.16,
+        "guarantee": 5397.28,
+        "expected": 7848.485,
+        "expected_fixed": 7257.28
+      }
+    },
+    {
+      "city": 186,
+      "reported": 13,
+      "free": 13,
+      "eligible": true,
+      "masks": 200,
+      "changed": 33,
+      "advantage": 0.04963773460092691,
+      "means": {
+        "reach": 2231.495,
+        "ambiguous": 2401.795,
+        "adaptive": 2348.365,
+        "fixed": 2237.31,
+        "guarantee": 1953.2,
+        "expected": 2361.785,
+        "expected_fixed": 2276.57
+      }
+    },
+    {
+      "city": 245,
+      "reported": 15,
+      "free": 14,
+      "eligible": true,
+      "masks": 200,
+      "changed": 3,
+      "advantage": 0.021959900731452375,
+      "means": {
+        "reach": 918.72,
+        "ambiguous": 938.895,
+        "adaptive": 938.895,
+        "fixed": 918.72,
+        "guarantee": 751.805,
+        "expected": 938.895,
+        "expected_fixed": 918.72
+      }
+    },
+    {
+      "city": 753,
+      "eligible": false,
+      "reported": 4
+    },
+    {
+      "city": 980,
+      "eligible": false,
+      "reported": 5
+    }
+  ]
+}

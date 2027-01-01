@@ -1,0 +1,613 @@
+{
+  "design": "daf263cf1b75a2691e978a013de70a858b25d703d0f3046dcb782d16dad3b8e2",
+  "enumeration": {
+    "cases": 550,
+    "compared_non_tied": 489,
+    "tie": 61,
+    "zero_approvals": 487,
+    "same_size": 86,
+    "full_tables": 53783,
+    "at_least_one": 118,
+    "every": 118,
+    "different_rules": 78,
+    "strict_different": 85,
+    "large": [
+      0,
+      0,
+      25000000,
+      25000001,
+      40789474,
+      40789474
+    ],
+    "large300": [
+      253640546,
+      253640546,
+      517562804,
+      517562804,
+      535457365,
+      535457365
+    ]
+  },
+  "Helsinki": {
+    "different": 1,
+    "compared": 3,
+    "values": [
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 10,
+        "budget": 0,
+        "streams": 5,
+        "observed": [
+          2.0245899601334822,
+          2.0245899601334822,
+          2.0245899601334822
+        ],
+        "later_weight": [
+          50,
+          50
+        ],
+        "swaps": [
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 10,
+        "budget": 1,
+        "streams": 5,
+        "observed": [
+          1.9054758018053606,
+          2.0245899601334822,
+          2.1437041184616046
+        ],
+        "later_weight": [
+          37.07295306703941,
+          62.92704693296059
+        ],
+        "swaps": [
+          23,
+          23,
+          29,
+          29,
+          35,
+          35
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 10,
+        "budget": 5,
+        "streams": 5,
+        "observed": [
+          1.563873143114694,
+          2.0245899601334822,
+          2.4853067771522706
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          17,
+          17,
+          29,
+          29,
+          36,
+          36
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 10,
+        "budget": 15,
+        "streams": 5,
+        "observed": [
+          1.563873143114694,
+          2.0245899601334822,
+          2.4853067771522706
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          17,
+          17,
+          29,
+          29,
+          36,
+          36
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 1,
+        "budget": 0,
+        "streams": 7,
+        "observed": [
+          2.1336030790413707,
+          2.1336030790413707,
+          2.1336030790413707
+        ],
+        "later_weight": [
+          50,
+          50
+        ],
+        "swaps": [
+          28,
+          28,
+          28,
+          28,
+          28,
+          28
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 1,
+        "budget": 1,
+        "streams": 7,
+        "observed": [
+          2.018196897841271,
+          2.1336030790413707,
+          2.2490092602414706
+        ],
+        "later_weight": [
+          37.004608294930875,
+          62.995391705069125
+        ],
+        "swaps": [
+          23,
+          23,
+          28,
+          28,
+          33,
+          33
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 1,
+        "budget": 5,
+        "streams": 7,
+        "observed": [
+          1.6895757506651,
+          2.1336030790413707,
+          2.5776304074176415
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          16,
+          16,
+          28,
+          28,
+          34,
+          34
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2024,
+        "minimum": 1,
+        "budget": 15,
+        "streams": 7,
+        "observed": [
+          1.6895757506651,
+          2.1336030790413707,
+          2.5776304074176415
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          16,
+          16,
+          28,
+          28,
+          34,
+          34
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 0,
+        "streams": 4,
+        "observed": [
+          1.5057531917383236,
+          1.5057531917383236,
+          1.5057531917383236
+        ],
+        "later_weight": [
+          50,
+          50
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 1,
+        "streams": 4,
+        "observed": [
+          1.415941393455626,
+          1.5057531917383236,
+          1.5955649900210207
+        ],
+        "later_weight": [
+          29.30518772394454,
+          70.69481227605546
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 5,
+        "streams": 4,
+        "observed": [
+          1.2887620997567535,
+          1.5057531917383233,
+          1.7227442837198934
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 15,
+        "streams": 4,
+        "observed": [
+          1.2887620997567535,
+          1.5057531917383233,
+          1.7227442837198934
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 0,
+        "streams": 6,
+        "observed": [
+          1.5029165477129984,
+          1.5029165477129984,
+          1.5029165477129984
+        ],
+        "later_weight": [
+          50,
+          50
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 1,
+        "streams": 6,
+        "observed": [
+          1.4261212167708814,
+          1.5029165477129984,
+          1.5797118786551156
+        ],
+        "later_weight": [
+          32.22437003797031,
+          67.77562996202968
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 5,
+        "streams": 6,
+        "observed": [
+          1.286903581910496,
+          1.5029165477129984,
+          1.718929513515501
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2023,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 15,
+        "streams": 6,
+        "observed": [
+          1.286903581910496,
+          1.5029165477129984,
+          1.718929513515501
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 0,
+        "streams": 5,
+        "observed": [
+          1.658854149332574,
+          1.658854149332574,
+          1.658854149332574
+        ],
+        "later_weight": [
+          50,
+          50
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 1,
+        "streams": 5,
+        "observed": [
+          1.6784489683354715,
+          1.658854149332574,
+          1.6392593303296763
+        ],
+        "later_weight": [
+          4.180707114797031,
+          95.81929288520297
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 5,
+        "streams": 5,
+        "observed": [
+          1.6802368658358502,
+          1.658854149332574,
+          1.6374714328292974
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 10,
+        "budget": 15,
+        "streams": 5,
+        "observed": [
+          1.6802368658358502,
+          1.658854149332574,
+          1.6374714328292974
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 0,
+        "streams": 7,
+        "observed": [
+          1.4275223582593932,
+          1.4275223582593932,
+          1.4275223582593932
+        ],
+        "later_weight": [
+          50,
+          50
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 1,
+        "streams": 7,
+        "observed": [
+          1.5102942960882564,
+          1.4275223582593932,
+          1.34475042043053
+        ],
+        "later_weight": [
+          17.378056142469063,
+          82.62194385753094
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 5,
+        "streams": 7,
+        "observed": [
+          1.5543877869265983,
+          1.4275223582593932,
+          1.3006569295921881
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "first": 2024,
+        "second": 2025,
+        "minimum": 1,
+        "budget": 15,
+        "streams": 7,
+        "observed": [
+          1.5543877869265983,
+          1.4275223582593932,
+          1.3006569295921881
+        ],
+        "later_weight": [
+          0,
+          100
+        ],
+        "swaps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  }
+}

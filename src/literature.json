@@ -1,0 +1,427 @@
+[
+ {
+  "id": 21,
+  "title": "The Impact of Revenue Diversification on Nonprofit Financial Health: A Meta-analysis",
+  "url": "https://journals.sagepub.com/doi/full/10.1177/0899764018807080"
+ },
+ {
+  "id": 21,
+  "title": "Understanding the interactions among revenue categories using elasticity measures—Evidence from a longitudinal sample of non-profit sport clubs in Germany",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1441352311000957"
+ },
+ {
+  "id": 21,
+  "title": "Stress Scenario Selection by Empirical Likelihood",
+  "url": "https://www.financialresearch.gov/working-papers/2013/04/09/stress-scenario-selection-by-empirical-likelihood/"
+ },
+ {
+  "id": 21,
+  "title": "On the Maximum Feasible Subsystem Problem, IISs and IIS-hypergraphs",
+  "url": "https://www2.mathematik.tu-darmstadt.de/~pfetsch/Publications/maxfs.pdf"
+ },
+ {
+  "id": 22,
+  "title": "Extremum Problems with Total Variation Distance and their Applications",
+  "url": "https://arxiv.org/abs/1301.4763"
+ },
+ {
+  "id": 22,
+  "title": "Resolution of Simpson’s paradox via the common cause principle",
+  "url": "https://papers.neurips.cc/paper_files/paper/2025/file/3f66d5cdbe032bb750f2dc523357b7a5-Paper-Conference.pdf"
+ },
+ {
+  "id": 22,
+  "title": "Sensitivity Analysis for Binary Outcome Misclassification in Randomization Tests via Integer Programming",
+  "url": "https://arxiv.org/abs/2201.03111"
+ },
+ {
+  "id": 22,
+  "title": "The quantification of Simpson’s paradox and other contributions to contingency table theory",
+  "url": "https://doi.org/10.1371/journal.pone.0262502"
+ },
+ {
+  "id": 22,
+  "title": "Adjustability in robust linear optimization",
+  "url": "https://doi.org/10.1007/s10107-023-02049-w"
+ },
+ {
+  "id": 22,
+  "title": "Hypothesis Testing and the Neyman-Pearson Lemma",
+  "url": "https://stat210a.berkeley.edu/fall-2025/reader/hypothesis-testing.html"
+ },
+ {
+  "id": 23,
+  "title": "An Investigation of the Recoverable Robust Assignment Problem",
+  "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2021.19"
+ },
+ {
+  "id": 23,
+  "title": "Calibrating cross-training to meet demand mix variation and employee absence",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0377221715006700"
+ },
+ {
+  "id": 23,
+  "title": "Finding All Allowed Edges in a Bipartite Graph",
+  "url": "https://arxiv.org/abs/1107.4711"
+ },
+ {
+  "id": 24,
+  "title": "Robust university course timetabling problem subject to single and multiple disruptions",
+  "url": "https://www.sciencedirect.com/science/article/pii/S037722171930935X"
+ },
+ {
+  "id": 24,
+  "title": "Recoverable robust shortest path problems",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/net.20487"
+ },
+ {
+  "id": 24,
+  "title": "Recoverable Robust Timetable Information",
+  "url": "https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2013.1"
+ },
+ {
+  "id": 25,
+  "title": "Can the Easter break induce a long-term break of exercise routines? An analysis of Danish gym data using a regression discontinuity design.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30765400/"
+ },
+ {
+  "id": 25,
+  "title": "What can machine learning teach us about habit formation? Evidence from exercise and hygiene",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10151500/"
+ },
+ {
+  "id": 25,
+  "title": "Time Series Forecasting with KNN in R: the tsfknn Package",
+  "url": "https://journal.r-project.org/articles/RJ-2019-004/"
+ },
+ {
+  "id": 25,
+  "title": "Aki Vehtari · Cross-validation FAQ",
+  "url": "https://users.aalto.fi/~ave/CV-FAQ.html"
+ },
+ {
+  "id": 25,
+  "title": "Exchangeability in the case-crossover design",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190513/"
+ },
+ {
+  "id": 26,
+  "title": "Designing robust coverage networks to hedge against worst-case facility losses",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0377221710005904"
+ },
+ {
+  "id": 26,
+  "title": "Identifying Critical Infrastructure: The Median and Covering Facility Interdiction Problems",
+  "url": "https://doi.org/10.1111/j.1467-8306.2004.00410.x"
+ },
+ {
+  "id": 26,
+  "title": "On Solving Coverage Problems in a Wireless Sensor Network Using Voronoi Diagrams",
+  "url": "https://www1.se.cuhk.edu.hk/~manchoso/papers/cover-wine05.pdf"
+ },
+ {
+  "id": 26,
+  "title": "Regret-based Optimal Recommendation Sets in Conversational Recommender Systems",
+  "url": "https://www.cs.toronto.edu/~cebly/Papers/Viappiani_Boutilier_recsys09.pdf"
+ },
+ {
+  "id": 27,
+  "title": "The Effect of Cross-Boundary Supply on the Accessibility of Public Services in Urban Governance: An Example of Shanghai",
+  "url": "https://www.mdpi.com/2071-1050/14/19/12771"
+ },
+ {
+  "id": 27,
+  "title": "Guaranteed Voronoi Diagrams of Uncertain Sites",
+  "url": "https://www.cs.ubc.ca/tr/2008/tr-2008-17"
+ },
+ {
+  "id": 28,
+  "title": "Moving from trip-based to activity-based measures of accessibility",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0965856405000820"
+ },
+ {
+  "id": 28,
+  "title": "My space or your space? Towards a measure of joint accessibility",
+  "url": "https://www.sciencedirect.com/science/article/pii/S019897150800032X"
+ },
+ {
+  "id": 28,
+  "title": "On Trip Planning Queries in Spatial Databases",
+  "url": "https://users.cs.utah.edu/~lifeifei/tpq.html"
+ },
+ {
+  "id": 29,
+  "title": "Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization",
+  "url": "https://arxiv.org/abs/1003.3967"
+ },
+ {
+  "id": 29,
+  "title": "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem",
+  "url": "https://arxiv.org/abs/2208.03810"
+ },
+ {
+  "id": 29,
+  "title": "Approximation Algorithms for Stochastic Boolean Function Evaluation and Stochastic Submodular Set Cover",
+  "url": "https://www.cs.umd.edu/projects/reucaar/approx.pdf"
+ },
+ {
+  "id": 29,
+  "title": "Worst-Case Adaptive Submodular Cover",
+  "url": "https://arxiv.org/abs/2210.13694"
+ },
+ {
+  "id": 29,
+  "title": "Correlation Robust Stochastic Optimization",
+  "url": "https://arxiv.org/abs/0902.1792"
+ },
+ {
+  "id": 29,
+  "title": "Trading off Worst and Expected Cost in Decision Tree Problems and a Value Dependent Model",
+  "url": "https://arxiv.org/abs/1406.3655"
+ },
+ {
+  "id": 30,
+  "title": "Comparing time series in hydrogeology using optimal transport",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0309170826001806"
+ },
+ {
+  "id": 30,
+  "title": "Unbalanced Optimal Transport, from theory to numerics",
+  "url": "https://www.sciencedirect.com/science/chapter/handbook/pii/S1570865922000230"
+ },
+ {
+  "id": 30,
+  "title": "Transportation Distances on the Circle and Applications",
+  "url": "https://arxiv.org/abs/0906.5499"
+ },
+ {
+  "id": 30,
+  "title": "Worst-Case Analysis of Process Flexibility Designs",
+  "url": "https://doi.org/10.1287/opre.2014.1334"
+ },
+ {
+  "id": 30,
+  "title": "Partial Stochastic Dominance",
+  "url": "https://faculty-research.ipag.edu/wp-content/uploads/recherche/WP/IPAG_WP_2014_403.pdf"
+ },
+ {
+  "id": 30,
+  "title": "Lower Bounds on Adversarial Robustness from Optimal Transport",
+  "url": "https://arxiv.org/abs/1909.12272"
+ },
+ {
+  "id": 31,
+  "title": "Impact of weather on bicycle use: Evidence from Helsinki in 2017–2021",
+  "url": "https://oulurepo.oulu.fi/items/df53bd4c-e64e-4e3c-ac6d-00a6c85fd603"
+ },
+ {
+  "id": 31,
+  "title": "Weather or Not to Cycle: Temporal Trends and Impact of Weather on Cycling in an Urban Environment",
+  "url": "https://journals.sagepub.com/doi/10.3141/2247-06"
+ },
+ {
+  "id": 32,
+  "title": "Uncovering commuting flows in Bike Sharing Systems",
+  "url": "https://arxiv.org/abs/2606.23054"
+ },
+ {
+  "id": 32,
+  "title": "Role detection in bicycle-sharing networks using multilayer stochastic block models",
+  "url": "https://www.cambridge.org/core/journals/network-science/article/role-detection-in-bicyclesharing-networks-using-multilayer-stochastic-block-models/5D73728650C5C3E2DB9455FCDF46F0E2"
+ },
+ {
+  "id": 32,
+  "title": "Permutation inference for the general linear model",
+  "url": "https://doi.org/10.1016/j.neuroimage.2014.01.060"
+ },
+ {
+  "id": 33,
+  "title": "On the Simultaneous Computation of Target Inventories and Intervals for Bimodal Bike-Sharing Systems",
+  "url": "https://publications.polymtl.ca/57340/1/2024_MartinsSilva_Simultaneous_Computation_Target_Inventories_Intervals.pdf#page=2"
+ },
+ {
+  "id": 33,
+  "title": "Inventory rebalancing and vehicle routing in bike sharing systems",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0377221716306658"
+ },
+ {
+  "id": 34,
+  "title": "Panel data from time series of cross-sections",
+  "url": "https://www.sciencedirect.com/science/article/pii/0304407685901344"
+ },
+ {
+  "id": 34,
+  "title": "Move! – monitoring system for physical functional capacity | Finnish National Agency for Education",
+  "url": "https://www.oph.fi/en/education-and-qualifications/move-monitoring-system-physical-functional-capacity"
+ },
+ {
+  "id": 34,
+  "title": "Longitudinal associations among cardiorespiratory and muscular fitness, motor competence and objectively measured physical activity",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1440244019302841"
+ },
+ {
+  "id": 34,
+  "title": "Estimating dynamic models from repeated cross-sections",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0304407604001393"
+ },
+ {
+  "id": 35,
+  "title": "Partial identification with missing data: concepts and findings",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0888613X04001124"
+ },
+ {
+  "id": 35,
+  "title": "Off-policy Evaluation Beyond Overlap: Sharp Partial Identification Under Smoothness",
+  "url": "https://faculty.washington.edu/msaveski/assets/publications/2024_ope_lipschitz/paper.pdf#page=4"
+ },
+ {
+  "id": 35,
+  "title": "A More Credible Approach to Parallel Trends",
+  "url": "https://www.jonathandroth.com/assets/files/HonestParallelTrends_Main.pdf"
+ },
+ {
+  "id": 36,
+  "title": "Strengthened bounds for the probability of k-out-of-n events",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0166218X15002735"
+ },
+ {
+  "id": 36,
+  "title": "An Incomplete Data Approach to the Ecological Inference Problem",
+  "url": "https://imai.fas.harvard.edu/research/files/coarse.pdf#page=7"
+ },
+ {
+  "id": 36,
+  "title": "Best Possible Inequalities for the Probability of a Logical Function of Events",
+  "url": "https://doi.org/10.1080/00029890.1965.11970533"
+ },
+ {
+  "id": 36,
+  "title": "Sharp Bounds on Probabilities Using Linear Programming",
+  "url": "https://ideas.repec.org/a/inm/oropre/v38y1990i2p227-239.html"
+ },
+ {
+  "id": 36,
+  "title": "Fréchet optimal bounds on the probability of a union with supplementary information",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S016771520700243X"
+ },
+ {
+  "id": 36,
+  "title": "Cell Bounds in k-way Tables Given Conditional Frequencies",
+  "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/cell-bounds-in-iki-way-tables-given-conditional-frequencies.pdf"
+ },
+ {
+  "id": 36,
+  "title": "Minimax-regret sample design in anticipation of missing data, with application to panel data",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0304407620304000"
+ },
+ {
+  "id": 36,
+  "title": "Exact and Approximate Schemes for Robust Optimization Problems with Decision Dependent Information Discovery",
+  "url": "https://optimization-online.org/wp-content/uploads/2021/07/8515.pdf"
+ },
+ {
+  "id": 36,
+  "title": "Optimal Information Discovery in Correlated Environments: Measuring the Value of Information",
+  "url": "https://optimization-online.org/2026/11/optimal-information-discovery-in-correlated-environments-measuring-the-value-of-information/"
+ },
+ {
+  "id": 36,
+  "title": "Easy and optimal queries to reduce set uncertainty",
+  "url": "https://doi.org/10.1016/j.ejor.2016.06.038"
+ },
+ {
+  "id": 37,
+  "title": "Ranking in Incomplete Tournaments: The Generalized Win Percentage Method, Efficiency, and NCAA Football",
+  "url": "https://journals.sagepub.com/doi/10.1177/15270025241268738"
+ },
+ {
+  "id": 37,
+  "title": "Improving strength of schedule metrics in sports scheduling",
+  "url": "https://www.degruyterbrill.com/document/doi/10.1515/jqas-2024-0171/html"
+ },
+ {
+  "id": 37,
+  "title": "Matching Bounds: How Choice of Matching Algorithm Impacts Treatment Effects Estimates and What to Do about It",
+  "url": "https://arxiv.org/abs/2009.02776"
+ },
+ {
+  "id": 38,
+  "title": "Temporal dynamics of goal scoring in soccer",
+  "url": "https://arxiv.org/abs/2501.18606"
+ },
+ {
+  "id": 38,
+  "title": "How Does the Past of a Soccer Match Influence Its Future? Concepts and Statistical Analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3511508/"
+ },
+ {
+  "id": 38,
+  "title": "Soccer: is scoring goals a predictable Poissonian process?",
+  "url": "https://arxiv.org/abs/1002.0797"
+ },
+ {
+  "id": 39,
+  "title": "WinSplits Pro · Terms, errors and time loss",
+  "url": "https://obasen.orientering.se/winsplits/help.aspx?lang=en&topic=terms"
+ },
+ {
+  "id": 39,
+  "title": "Decomposing orienteering performance into speed, instability, and mistake severity using split times",
+  "url": "https://journals.sagepub.com/doi/10.1177/22150218261460282"
+ },
+ {
+  "id": 39,
+  "title": "SPORTident Orienteering App",
+  "url": "https://docs.sportident.com/products/software/orienteering-app"
+ },
+ {
+  "id": 39,
+  "title": "SplitsBrowser · Orienteering results analysis",
+  "url": "https://github.com/LukeWoodward/SplitsBrowser"
+ },
+ {
+  "id": 39,
+  "title": "scikit-learn · GradientBoostingClassifier",
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html"
+ },
+ {
+  "id": 40,
+  "title": "Measuring group synchrony: a cluster-phase method for analyzing multivariate movement time-series",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3475977/"
+ },
+ {
+  "id": 40,
+  "title": "Competing together: Assessing the dynamics of team–team and player–team synchrony in professional association football",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0167945713000262"
+ },
+ {
+  "id": 40,
+  "title": "Accuracy of Marker Actions for the Offline Synchronization of Wearable Devices",
+  "url": "https://repositum.tuwien.at/bitstream/20.500.12708/226907/1/Kuegler%20Christoff%20-%202026%20-%20Accuracy%20of%20Marker%20Actions%20for%20the%20Offline...pdf"
+ },
+ {
+  "id": 40,
+  "title": "Optimal detection of changepoints with a linear computational cost",
+  "url": "https://arxiv.org/abs/1101.1438"
+ },
+ {
+  "id": 40,
+  "title": "Bååth & Madison · The subjective difficulty of tapping to a slow beat",
+  "url": "https://www.sumsar.net/papers/ICMPC_2012_rasmus_baath.pdf"
+ },
+ {
+  "id": 40,
+  "title": "A linear time method for the detection of collective and point anomalies",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/sam.11586"
+ },
+ {
+  "id": 40,
+  "title": "Epidemic changepoint detection in the presence of nuisance changes",
+  "url": "https://link.springer.com/article/10.1007/s00362-022-01307-x"
+ },
+ {
+  "id": 40,
+  "title": "Subset Multivariate Collective and Point Anomaly Detection",
+  "url": "https://arxiv.org/abs/1909.01691"
+ }
+]

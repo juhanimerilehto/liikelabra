@@ -1,0 +1,365 @@
+{
+  "21": {
+    "2023": [
+      {
+        "cut": 5,
+        "recipients": 354,
+        "streams": 7,
+        "target": 390660.35,
+        "pairs": 13,
+        "exact": [
+          0,
+          26
+        ],
+        "grid": [
+          0,
+          26
+        ],
+        "different": 0,
+        "largestDifference": 0,
+        "spanErrorEUR": 3.2426221878267825e-05,
+        "top": [
+          "Tapahtuma-avustus",
+          "Toiminta-avustus"
+        ]
+      },
+      {
+        "cut": 10,
+        "recipients": 354,
+        "streams": 7,
+        "target": 781320.7,
+        "pairs": 13,
+        "exact": [
+          0,
+          123
+        ],
+        "grid": [
+          0,
+          123
+        ],
+        "different": 5,
+        "largestDifference": 2,
+        "spanErrorEUR": 4.859013063196471e-05,
+        "top": [
+          "Tapahtuma-avustus",
+          "Toiminta-avustus"
+        ]
+      },
+      {
+        "cut": 15,
+        "recipients": 354,
+        "streams": 7,
+        "target": 1171981.05,
+        "pairs": 13,
+        "exact": [
+          0,
+          174
+        ],
+        "grid": [
+          0,
+          174
+        ],
+        "different": 4,
+        "largestDifference": 2,
+        "spanErrorEUR": 4.492948119150242e-05,
+        "top": [
+          "Tapahtuma-avustus",
+          "Toiminta-avustus"
+        ]
+      }
+    ],
+    "2024": [
+      {
+        "cut": 5,
+        "recipients": 370,
+        "streams": 8,
+        "target": 492069.36,
+        "pairs": 21,
+        "exact": [
+          0,
+          78
+        ],
+        "grid": [
+          0,
+          78
+        ],
+        "different": 3,
+        "largestDifference": 1,
+        "spanErrorEUR": 4.7033502596605103e-05,
+        "top": [
+          "Muiden liikuntaa edistävien yhteisöjen avustus",
+          "Toiminta-avustus"
+        ]
+      },
+      {
+        "cut": 10,
+        "recipients": 370,
+        "streams": 8,
+        "target": 984138.72,
+        "pairs": 21,
+        "exact": [
+          0,
+          135
+        ],
+        "grid": [
+          0,
+          135
+        ],
+        "different": 2,
+        "largestDifference": 1,
+        "spanErrorEUR": 4.7033611735969316e-05,
+        "top": [
+          "Muiden liikuntaa edistävien yhteisöjen avustus",
+          "Toiminta-avustus"
+        ]
+      },
+      {
+        "cut": 15,
+        "recipients": 370,
+        "streams": 8,
+        "target": 1476208.09,
+        "pairs": 21,
+        "exact": [
+          0,
+          201
+        ],
+        "grid": [
+          0,
+          200
+        ],
+        "different": 5,
+        "largestDifference": 5,
+        "spanErrorEUR": 4.7033611735969316e-05,
+        "top": [
+          "Muiden liikuntaa edistävien yhteisöjen avustus",
+          "Toiminta-avustus"
+        ]
+      }
+    ],
+    "2025": [
+      {
+        "cut": 5,
+        "recipients": 337,
+        "streams": 7,
+        "target": 400497.65,
+        "pairs": 13,
+        "exact": [
+          0,
+          45
+        ],
+        "grid": [
+          0,
+          45
+        ],
+        "different": 2,
+        "largestDifference": 9,
+        "spanErrorEUR": 3.661458322312683e-05,
+        "top": [
+          "Kohdeavustus",
+          "Toiminta-avustus"
+        ]
+      },
+      {
+        "cut": 10,
+        "recipients": 337,
+        "streams": 7,
+        "target": 800995.3,
+        "pairs": 13,
+        "exact": [
+          0,
+          122
+        ],
+        "grid": [
+          0,
+          120
+        ],
+        "different": 3,
+        "largestDifference": 2,
+        "spanErrorEUR": 4.253249335306464e-05,
+        "top": [
+          "Muiden liikuntaa edistävien yhteisöjen avustus",
+          "Toiminta-avustus"
+        ]
+      },
+      {
+        "cut": 15,
+        "recipients": 337,
+        "streams": 7,
+        "target": 1201492.95,
+        "pairs": 13,
+        "exact": [
+          0,
+          168
+        ],
+        "grid": [
+          0,
+          167
+        ],
+        "different": 1,
+        "largestDifference": 1,
+        "spanErrorEUR": 4.487278056330979e-05,
+        "top": [
+          "Muiden liikuntaa edistävien yhteisöjen avustus",
+          "Toiminta-avustus"
+        ]
+      }
+    ]
+  },
+  "34": {
+    "years": [
+      {
+        "target": 2024,
+        "origin": 2021,
+        "w": [
+          0.19590771373862204,
+          0.39113314605141686
+        ],
+        "freeWeights": [
+          0.19590771962809422,
+          0.3911331512008006
+        ],
+        "errors": [
+          6.995472547721312,
+          6.995472540479509,
+          7.406008905167497,
+          7.27576268921175,
+          8.258333333333331,
+          8.12604166666666,
+          7.168133551161605
+        ]
+      },
+      {
+        "target": 2025,
+        "origin": 2022,
+        "w": [
+          0.26638954943393206,
+          0.38036269711026577
+        ],
+        "freeWeights": [
+          0.2663895541664599,
+          0.38036269941457024
+        ],
+        "errors": [
+          6.069227400727061,
+          6.069227387031218,
+          6.765530746379913,
+          6.6198242846544915,
+          7.2765624999999945,
+          8.057291666666666,
+          6.656684617971455
+        ]
+      },
+      {
+        "target": 2026,
+        "origin": 2023,
+        "w": [
+          0.2696713842387111,
+          0.3614495940692275
+        ],
+        "freeWeights": [
+          0.2696713893953235,
+          0.3614495948145947
+        ],
+        "errors": [
+          6.762911336667796,
+          6.7629113346876695,
+          7.218294727507555,
+          7.157808993891454,
+          8.619791666666666,
+          8.363541666666666,
+          6.73367248041044
+        ]
+      }
+    ],
+    "models": [
+      "proposal",
+      "freeRidge",
+      "grade8",
+      "grade5",
+      "prior",
+      "median",
+      "shifted"
+    ],
+    "errors": [
+      6.609203761705391,
+      6.609203754066129,
+      7.129944793018319,
+      7.017798655919234,
+      8.051562500000003,
+      8.18229166666667,
+      6.852830216514495
+    ],
+    "gains": [
+      {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "better": 0
+      },
+      {
+        "mean": 0.5207410313129287,
+        "interval": [
+          0.2206030085122468,
+          0.8207219541444719
+        ],
+        "better": 110
+      },
+      {
+        "mean": 0.4085948942138396,
+        "interval": [
+          0.1947081636131816,
+          0.6183427505670291
+        ],
+        "better": 115
+      },
+      {
+        "mean": 1.4423587382946097,
+        "interval": [
+          0.8768728485908153,
+          2.0375993546521323
+        ],
+        "better": 124
+      },
+      {
+        "mean": 1.573087904961276,
+        "interval": [
+          1.1157730783285071,
+          2.0358551006414856
+        ],
+        "better": 125
+      },
+      {
+        "mean": 0.2436264548091098,
+        "interval": [
+          -0.03092214073758528,
+          0.5165160881946037
+        ],
+        "better": 104
+      }
+    ],
+    "forecast": {
+      "year": 2027,
+      "origin": 2024,
+      "trainPairs": 768,
+      "grade8": 0.275242901448467,
+      "grade5": 0.35990973966154227,
+      "intercept": 0.36484735888999076
+    }
+  },
+  "36": {
+    "cases": 119,
+    "programs": 476,
+    "maxError": 5.684341886080802e-14,
+    "best": 14.894736842105264,
+    "widths": [
+      29.68421052631579,
+      39.05263157894737,
+      14.894736842105264
+    ],
+    "before": 39.23684210526316,
+    "uniform": 27.87719298245614,
+    "relative": 0.46570169918187543
+  }
+}

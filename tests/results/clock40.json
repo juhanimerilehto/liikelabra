@@ -1,0 +1,110 @@
+[
+  {
+    "noise": 40,
+    "mode": "iid",
+    "width": 0,
+    "n": 80,
+    "offset": 0,
+    "dependent": 0,
+    "assoc": -0.015640691779582692
+  },
+  {
+    "noise": 40,
+    "mode": "iid",
+    "width": 8,
+    "n": 80,
+    "offset": 3,
+    "dependent": 25,
+    "assoc": 0.3786612786330494
+  },
+  {
+    "noise": 40,
+    "mode": "correlated",
+    "width": 0,
+    "n": 80,
+    "offset": 36,
+    "dependent": 80,
+    "assoc": 0.6545957055634427
+  },
+  {
+    "noise": 40,
+    "mode": "correlated",
+    "width": 8,
+    "n": 80,
+    "offset": 50,
+    "dependent": 80,
+    "assoc": 0.7063241594489272
+  },
+  {
+    "noise": 40,
+    "mode": "calibration",
+    "width": 0,
+    "n": 80,
+    "offset": 80,
+    "dependent": 0,
+    "assoc": -0.015640691779582692
+  },
+  {
+    "noise": 40,
+    "mode": "calibration",
+    "width": 8,
+    "n": 80,
+    "offset": 80,
+    "dependent": 25,
+    "assoc": 0.3786612786330494
+  },
+  {
+    "noise": 70,
+    "mode": "iid",
+    "width": 0,
+    "n": 80,
+    "offset": 4,
+    "dependent": 0,
+    "assoc": -0.015712805365158164
+  },
+  {
+    "noise": 70,
+    "mode": "iid",
+    "width": 8,
+    "n": 80,
+    "offset": 7,
+    "dependent": 0,
+    "assoc": 0.24789303910662433
+  },
+  {
+    "noise": 70,
+    "mode": "correlated",
+    "width": 0,
+    "n": 80,
+    "offset": 67,
+    "dependent": 80,
+    "assoc": 0.6546632173888551
+  },
+  {
+    "noise": 70,
+    "mode": "correlated",
+    "width": 8,
+    "n": 80,
+    "offset": 70,
+    "dependent": 80,
+    "assoc": 0.6909624953380002
+  },
+  {
+    "noise": 70,
+    "mode": "calibration",
+    "width": 0,
+    "n": 80,
+    "offset": 80,
+    "dependent": 0,
+    "assoc": -0.015712805365158164
+  },
+  {
+    "noise": 70,
+    "mode": "calibration",
+    "width": 8,
+    "n": 80,
+    "offset": 80,
+    "dependent": 0,
+    "assoc": 0.24789303910662433
+  }
+]

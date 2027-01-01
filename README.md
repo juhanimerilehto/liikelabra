@@ -1,12 +1,12 @@
 # Liikelabra
 
-[English](README.en.md) · Pilotit 21–40 · Varattu DOI 10.5281/zenodo.25854249 · [Viitetiedot](CITATION.cff)
+[English](README.en.md) · Pilotit 21–40 · [DOI 10.5281/zenodo.25854249](https://doi.org/10.5281/zenodo.25854249) · [Viitetiedot](CITATION.cff)
 
 **Mitä tapahtuu, jos kaksi lähikenttää suljetaan? Voivatko puuttuvat kuntatiedot kääntää muutoksen suunnan?** Kokeile näitä ja 18 muuta kysymystä omalla koneellasi. Piloteissa käytetään data-analyysiä, optimointia, simulointia ja koneoppimista. Voit vaihtaa kieltä suomen ja englannin välillä.
 
-[Selainohjelma](jakelu/Liikelabra.html) · [Lataa Excel-pohjat](jakelu/Liikelabra-esimerkit.xlsx) · [Pikaopas](jakelu/Liikelabra-opas.pdf) · [Muokattava esitys](jakelu/Liikelabra-opas.pptx) · [Tutkimusraportti](jakelu/Liikelabra-tutkimus.pdf)
+[Lataa selainohjelma · HTML](https://github.com/juhanimerilehto/liikelabra/releases/download/v1.0.0/Liikelabra.html) · [Lataa kokoelma · ZIP](https://github.com/juhanimerilehto/liikelabra/releases/download/v1.0.0/Liikelabra-1.0.zip) · [Lataa Excel-pohjat](jakelu/Liikelabra-esimerkit.xlsx) · [Pikaopas](jakelu/Liikelabra-opas.pdf) · [Muokattava esitys](jakelu/Liikelabra-opas.pptx) · [Tutkimusraportti](jakelu/Liikelabra-tutkimus.pdf)
 
-Tallenna [Liikelabra.html](https://raw.githubusercontent.com/juhanimerilehto/liikelabra/main/jakelu/Liikelabra.html) omalle koneellesi valitsemalla linkin pikavalikosta **Tallenna linkki nimellä**. Säilytä tiedostopääte `.html` ja avaa tallennettu tiedosto selaimessa. [Lataa koko aineisto ZIP-pakettina](https://github.com/juhanimerilehto/liikelabra/archive/refs/heads/main.zip), jos tarvitset myös oppaat, esimerkit ja lähdekoodin.
+Kokeiluun riittää yksi HTML-tiedosto. ZIP sisältää myös oppaat, esimerkit ja lähdekoodin.
 
 ## Kokeile ensin
 
@@ -90,6 +90,6 @@ Käyttöliittymä on testattu Windowsissa Bravella, Chromella, Edgellä ja Firef
 
 ## Tietoa kokoelmasta
 
-Kokoelman ylläpitäjä on Juhani Merilehto. Toteutuksessa ja dokumentoinnissa on käytetty tekoälyä. [MIT-lisenssi](LICENSE) koskee ohjelmakoodia. Kuvituksella ja ulkopuolisilla aineistoilla on omat ehtonsa. Vertailu ei osoita maailmanlaajuista ensisijaisuutta tai riippumatonta kenttävalidointia.
+Kokoelman ylläpitäjä on Juhani Merilehto · University of Turku - Faculty of Technology. Toteutuksessa ja dokumentoinnissa on käytetty tekoälyä. [MIT-lisenssi](LICENSE) koskee ohjelmakoodia. Kuvituksella ja ulkopuolisilla aineistoilla on omat ehtonsa. Vertailu ei osoita maailmanlaajuista ensisijaisuutta tai riippumatonta kenttävalidointia.
 
 Tutustu myös [Sports Data Pilots -kokoelman](https://github.com/juhanimerilehto/sports-data-pilots) ensimmäiseen 20 Python-pilottiin.

@@ -1,0 +1,117 @@
+{
+  "about": "Unweighted complete records, grade 9 through 12, 8 cells per grade. No population estimates.",
+  "years": {
+    "2015": {
+      "source": "https://www.cdc.gov/yrbs/files/2015/yrbs2015.dat",
+      "sha256": "d557f559b8be4301f1b2e790cab3cea5cc15ca10c119b55f72eadc3692d0332b",
+      "syntax": "https://www.cdc.gov/yrbs/files/2015/YRBS_2015_SPSS_Syntax.sps",
+      "syntax_sha256": "e87ffaba6f6a91fa05d1430f7502ae4d15d71a1440116abf3c1faaaa8a6b58f2",
+      "guide": "https://www.cdc.gov/yrbs/files/2015/pdf/2015_yrbs-data-users_guide_smy_combined.pdf",
+      "fields": [
+        "Q3",
+        "QNPA7DAY",
+        "QN88",
+        "QN84"
+      ],
+      "locations_1based": [
+        19,
+        380,
+        265,
+        261
+      ],
+      "counts_code_1": [
+        4003,
+        3893,
+        4086,
+        7019
+      ],
+      "rows": 15624,
+      "complete": 12786,
+      "excluded": 2838
+    },
+    "2017": {
+      "source": "https://www.cdc.gov/yrbs/files/2017/XXH2017_YRBS_Data.dat",
+      "sha256": "99f7a87f1f936b21674603064118222247e797323377de7c7365e75a26c6f4b9",
+      "syntax": "https://www.cdc.gov/yrbs/files/2017/2017XXH_SPSS.sps",
+      "syntax_sha256": "4c24784ef0efe74d5fa49172d612aee6612bebf5a46ed84fa9c712a233560a4d",
+      "guide": "https://www.cdc.gov/yrbs/files/2017/pdf/2017_YRBS_Data_Users_Guide.pdf",
+      "fields": [
+        "Q3",
+        "QNPA7DAY",
+        "QN88",
+        "QN83"
+      ],
+      "locations_1based": [
+        19,
+        376,
+        265,
+        260
+      ],
+      "counts_code_1": [
+        3921,
+        3442,
+        2923,
+        6413
+      ],
+      "rows": 14765,
+      "complete": 11398,
+      "excluded": 3367
+    },
+    "2019": {
+      "source": "https://www.cdc.gov/yrbs/files/2019/XXH2019_YRBS_Data.dat",
+      "sha256": "9bfb3e87c519418eb6bd5b491ecfc723c1b21b85dbe796816fcce6b3cea8ca26",
+      "syntax": "https://www.cdc.gov/yrbs/files/2019/2019XXH-SPSS.sps",
+      "syntax_sha256": "c73f8d651e322faa77a3dcd68137cfc86ff198fbc257e89a2121aadc9eb404a6",
+      "guide": "https://www.cdc.gov/yrbs/files/2019/pdf/2019_National_YRBS_Data_Users_Guide.pdf",
+      "fields": [
+        "Q3",
+        "QNPA7DAY",
+        "QN88",
+        "QN82"
+      ],
+      "locations_1based": [
+        19,
+        375,
+        265,
+        259
+      ],
+      "counts_code_1": [
+        3637,
+        2954,
+        2930,
+        5545
+      ],
+      "rows": 13677,
+      "complete": 9518,
+      "excluded": 4159
+    },
+    "2021": {
+      "source": "https://www.cdc.gov/yrbs/files/2021/XXH2021_YRBS_Data.dat",
+      "sha256": "0a8605d7843fba9cb50e7c0c4094089b0ce2793a9988506971fdae3d9f2a04ae",
+      "syntax": "https://www.cdc.gov/yrbs/files/2021/2021XXH-SPSS.sps",
+      "syntax_sha256": "cf119914952250d8ca363c19b5a4a2368de655aed6ba55fe9742c2d36c8ca5e9",
+      "guide": "https://www.cdc.gov/yrbs/files/2021/pdf/2021_YRBS_Data_Users_Guide_508.pdf",
+      "fields": [
+        "Q3",
+        "QNPA7DAY",
+        "QN86",
+        "QN80"
+      ],
+      "locations_1based": [
+        19,
+        379,
+        263,
+        257
+      ],
+      "counts_code_1": [
+        4646,
+        4145,
+        3219,
+        5134
+      ],
+      "rows": 17232,
+      "complete": 9655,
+      "excluded": 7577
+    }
+  }
+}

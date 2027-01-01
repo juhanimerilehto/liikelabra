@@ -1,0 +1,204 @@
+{
+  "reference": {
+    "possible": 522,
+    "infeasible": 178,
+    "prospective": 350,
+    "prospective_pairs": 1050,
+    "no_gain": 74,
+    "worst_error": 4.979492729262347e-07
+  },
+  "applications": {
+    "Finland": [
+      {
+        "marginal": 0,
+        "initial": 39.23684210526316,
+        "worst": 14.894736842105264,
+        "tolerance": 8.171052631578947,
+        "pair": 2
+      },
+      {
+        "marginal": 0.5,
+        "initial": 41.026315789473685,
+        "worst": 15.394736842105264,
+        "tolerance": 8.81578947368421,
+        "pair": 2
+      },
+      {
+        "marginal": 1,
+        "initial": 42.81578947368421,
+        "worst": 15.894736842105264,
+        "tolerance": 9.460526315789474,
+        "pair": 2
+      },
+      {
+        "marginal": 2,
+        "initial": 46.39473684210526,
+        "worst": 16.894736842105264,
+        "tolerance": 10.75,
+        "pair": 2
+      }
+    ],
+    "YRBS": [
+      {
+        "marginal": 0,
+        "observed": [
+          {
+            "area": "9",
+            "initial": 49.23413566739606,
+            "worst": 28.258518286964673,
+            "result": 28.258519000000007,
+            "actual": 67.67739918724601
+          },
+          {
+            "area": "10",
+            "initial": 47.54917265064002,
+            "worst": 23.728691851389314,
+            "result": 23.728691999999995,
+            "actual": 71.71401810802374
+          },
+          {
+            "area": "11",
+            "initial": 46.11486486486486,
+            "worst": 21.878378378378386,
+            "result": 21.878377999999998,
+            "actual": 73.81756756756756
+          },
+          {
+            "area": "12",
+            "initial": 42.65454545454544,
+            "worst": 18.4909090909091,
+            "result": 18.490908999999988,
+            "actual": 76.21818181818182
+          }
+        ],
+        "mean": 23.089124499999997
+      },
+      {
+        "marginal": 0.5,
+        "observed": [
+          {
+            "area": "9",
+            "initial": 51.25,
+            "worst": 30.5,
+            "result": 30.5,
+            "actual": 67.67739918724601
+          },
+          {
+            "area": "10",
+            "initial": 49.25,
+            "worst": 26.5,
+            "result": 26.5,
+            "actual": 71.71401810802374
+          },
+          {
+            "area": "11",
+            "initial": 47,
+            "worst": 24.5,
+            "result": 24.5,
+            "actual": 73.81756756756756
+          },
+          {
+            "area": "12",
+            "initial": 43,
+            "worst": 20.5,
+            "result": 20.5,
+            "actual": 76.21818181818182
+          }
+        ],
+        "mean": 25.5
+      },
+      {
+        "marginal": 1,
+        "observed": [
+          {
+            "area": "9",
+            "initial": 53,
+            "worst": 33,
+            "result": 33.0,
+            "actual": 67.67739918724601
+          },
+          {
+            "area": "10",
+            "initial": 51,
+            "worst": 29,
+            "result": 29.0,
+            "actual": 71.71401810802374
+          },
+          {
+            "area": "11",
+            "initial": 48,
+            "worst": 27,
+            "result": 27.0,
+            "actual": 73.81756756756756
+          },
+          {
+            "area": "12",
+            "initial": 44,
+            "worst": 23,
+            "result": 23.0,
+            "actual": 76.21818181818182
+          }
+        ],
+        "mean": 28.0
+      },
+      {
+        "marginal": 2,
+        "observed": [
+          {
+            "area": "9",
+            "initial": 56,
+            "worst": 38,
+            "result": 38.0,
+            "actual": 67.67739918724601
+          },
+          {
+            "area": "10",
+            "initial": 53,
+            "worst": 34,
+            "result": 34.0,
+            "actual": 71.71401810802374
+          },
+          {
+            "area": "11",
+            "initial": 50,
+            "worst": 32,
+            "result": 32.0,
+            "actual": 73.81756756756756
+          },
+          {
+            "area": "12",
+            "initial": 46,
+            "worst": 28,
+            "result": 28.0,
+            "actual": 76.21818181818182
+          }
+        ],
+        "mean": 33.0
+      }
+    ]
+  },
+  "regions": [
+    {
+      "d": 0.5,
+      "n": 1000,
+      "strict": 119,
+      "ties": 881,
+      "simple_ties": 13,
+      "mean": 0.17729999999999999,
+      "median": 0.0,
+      "max": 5.699999999999999,
+      "inverse": 25
+    },
+    {
+      "d": 2,
+      "n": 1000,
+      "strict": 135,
+      "ties": 865,
+      "simple_ties": 20,
+      "mean": 0.2605,
+      "median": 0.0,
+      "max": 7.199999999999996,
+      "inverse": 25
+    }
+  ]
+}

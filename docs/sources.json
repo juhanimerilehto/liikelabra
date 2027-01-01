@@ -1,0 +1,639 @@
+{
+  "snapshot": "2026-12-29",
+  "sources": {
+    "avustukset.xlsx": {
+      "url": "https://www.hel.fi/static/avoindata/kanslia/Helsingin_avustukset_avustuslajeittain_rekisteroityneet_yhteisot.xlsx",
+      "sha256": "6dae857ff3ab3629461c1abfd8bf6baf9a7a1891ab20bc1cb47794073075415a",
+      "retrieved": "2026-12-29",
+      "bytes": 253179
+    },
+    "gridwide.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&bbox=370000,6830000,510000,6990000,EPSG:3067",
+      "sha256": "bc48a50c43f5f35a13525dde62f3a167d14e6fc8a514be73acf3fee58333fdd1",
+      "retrieved": "2026-12-29",
+      "bytes": 3319467
+    },
+    "types.json": {
+      "url": "https://api.lipas.fi/v2/sports-site-categories",
+      "sha256": "a0b04878a060027331413a42ca3bba70faf944969998b5f0c4cfa602ce591d00",
+      "retrieved": "2026-12-29",
+      "bytes": 1036380
+    },
+    "areas.json": {
+      "url": "https://sotkanet.fi/rest/1.1/regions",
+      "sha256": "1e7cd7121a48b13c90e98cc1d5f668e43b57537330188443e0d4d8105688f173",
+      "retrieved": "2026-12-29",
+      "bytes": 120535
+    },
+    "thl3725.json": {
+      "url": "https://sotkanet.fi/rest/1.1/json?indicator=3725&years=2017&years=2019&years=2021&years=2023&years=2025&genders=total",
+      "sha256": "a8b7c32ef8fa7f1a2ec2d4b37306c04ad50e36f46609da858ea530c6a70e193c",
+      "retrieved": "2026-12-29",
+      "bytes": 162039
+    },
+    "thl4712.json": {
+      "url": "https://sotkanet.fi/rest/1.1/json?indicator=4712&years=2017&years=2019&years=2021&years=2023&years=2025&genders=total",
+      "sha256": "95b48f45c0cafd5e29b1d6743605b3f078dabb539523caa314dac239ee2214fd",
+      "retrieved": "2026-12-29",
+      "bytes": 154829
+    },
+    "thl4727.json": {
+      "url": "https://sotkanet.fi/rest/1.1/json?indicator=4727&years=2017&years=2019&years=2021&years=2023&years=2025&genders=total",
+      "sha256": "e08babc6c6963cc4d3280d4927d56b491fa8802fd64e0fe9820cdcf183f7e7e0",
+      "retrieved": "2026-12-29",
+      "bytes": 160058
+    },
+    "thl5477all.json": {
+      "url": "https://sotkanet.fi/rest/1.1/json?indicator=5477&years=2018&years=2019&years=2020&years=2021&years=2022&years=2023&years=2024&years=2025&years=2026&genders=total",
+      "sha256": "d779ed18ca3a85e56b316d3e878f8c0ed3cb0a3b72aee476ba60f949f6c4b64e",
+      "retrieved": "2026-12-29",
+      "bytes": 231976
+    },
+    "thl5478all.json": {
+      "url": "https://sotkanet.fi/rest/1.1/json?indicator=5478&years=2018&years=2019&years=2020&years=2021&years=2022&years=2023&years=2024&years=2025&years=2026&genders=total",
+      "sha256": "fa3347cab73d36dea105e983f5725b3f7bdcb47d23512017ed2b0c8e089a2b25",
+      "retrieved": "2026-12-29",
+      "bytes": 225025
+    },
+    "men.csv": {
+      "repo": "martj42/international_results",
+      "path": "results.csv",
+      "sha": "7628fbcc21e437c27826c53799a0d5d8fe4d0081",
+      "url": "https://raw.githubusercontent.com/martj42/international_results/master/results.csv",
+      "retrieved": "2026-12-29",
+      "blob_url": "https://api.github.com/repos/martj42/international_results/git/blobs/7628fbcc21e437c27826c53799a0d5d8fe4d0081",
+      "sha256": "c1773d3e75629ceaa8215f09173f00a9053c04ecfb6bd1beb0b76080b1528dfb",
+      "bytes": 3776581
+    },
+    "women.csv": {
+      "repo": "martj42/womens-international-results",
+      "path": "results.csv",
+      "sha": "7945bf331480aea3b6f426d855b4e3364d1aea13",
+      "url": "https://raw.githubusercontent.com/martj42/womens-international-results/master/results.csv",
+      "retrieved": "2026-12-29",
+      "blob_url": "https://api.github.com/repos/martj42/womens-international-results/git/blobs/7945bf331480aea3b6f426d855b4e3364d1aea13",
+      "sha256": "ac37dd4b3e423c0d4507e99603124ce4837bda490d7f88feaab2f30a0dbda952",
+      "bytes": 929911
+    },
+    "mgoals.csv": {
+      "repo": "martj42/international_results",
+      "path": "goalscorers.csv",
+      "sha": "3f0f9aa163afadba4d22b7d2f4955af901f330bb",
+      "url": "https://raw.githubusercontent.com/martj42/international_results/master/goalscorers.csv",
+      "retrieved": "2026-12-29",
+      "blob_url": "https://api.github.com/repos/martj42/international_results/git/blobs/3f0f9aa163afadba4d22b7d2f4955af901f330bb",
+      "sha256": "e02b25cfcad3fca9af79a5cf075c33a6875416d6d80e5ab42514535cb0d639fe",
+      "bytes": 3442482
+    },
+    "weather2019.xml": {
+      "url": "https://opendata.fmi.fi/wfs?request=getFeature&storedquery_id=fmi::observations::weather::daily::simple&fmisid=100971&starttime=2019-01-01T00:00:00Z&endtime=2019-12-31T23:59:59Z&parameters=tday,snow,rrday",
+      "sha256": "23f362f2651364baa9f28c12b537872e1b3a97126d31d8eb44e0945d98426634",
+      "retrieved": "2026-12-29",
+      "bytes": 673389
+    },
+    "weather2020.xml": {
+      "url": "https://opendata.fmi.fi/wfs?request=getFeature&storedquery_id=fmi::observations::weather::daily::simple&fmisid=100971&starttime=2020-01-01T00:00:00Z&endtime=2020-12-31T23:59:59Z&parameters=tday,snow,rrday",
+      "sha256": "1c9062498987539b7a749579fc1f0aa8937b2bac54d20892a6f77182ae876818",
+      "retrieved": "2026-12-29",
+      "bytes": 675224
+    },
+    "weather2021.xml": {
+      "url": "https://opendata.fmi.fi/wfs?request=getFeature&storedquery_id=fmi::observations::weather::daily::simple&fmisid=100971&starttime=2021-01-01T00:00:00Z&endtime=2021-12-31T23:59:59Z&parameters=tday,snow,rrday",
+      "sha256": "230f01721ac3b0882bdbb8b231dba842f47df99d4576996cd3944ab0350bb73c",
+      "retrieved": "2026-12-29",
+      "bytes": 673448
+    },
+    "weather2022.xml": {
+      "url": "https://opendata.fmi.fi/wfs?request=getFeature&storedquery_id=fmi::observations::weather::daily::simple&fmisid=100971&starttime=2022-01-01T00:00:00Z&endtime=2022-12-31T23:59:59Z&parameters=tday,snow,rrday",
+      "sha256": "b395d5f9cdbec47e34a451f9fe328f637d850eef4f727fcad922c6361d62c04d",
+      "retrieved": "2026-12-29",
+      "bytes": 673400
+    },
+    "weather2023.xml": {
+      "url": "https://opendata.fmi.fi/wfs?request=getFeature&storedquery_id=fmi::observations::weather::daily::simple&fmisid=100971&starttime=2023-01-01T00:00:00Z&endtime=2023-12-31T23:59:59Z&parameters=tday,snow,rrday",
+      "sha256": "65a3b60344f4521adc2255354b8c1db4320db8d3d0d55bec008c85f85299f050",
+      "retrieved": "2026-12-29",
+      "bytes": 673429
+    },
+    "weather2024.xml": {
+      "url": "https://opendata.fmi.fi/wfs?request=getFeature&storedquery_id=fmi::observations::weather::daily::simple&fmisid=100971&starttime=2024-01-01T00:00:00Z&endtime=2024-12-31T23:59:59Z&parameters=tday,snow,rrday",
+      "sha256": "8297ee388fa248b363580c63b3524eb78cfef13db6d597224acf4f2fab0afe39",
+      "retrieved": "2026-12-29",
+      "bytes": 675288
+    },
+    "weather2025.xml": {
+      "url": "https://opendata.fmi.fi/wfs?request=getFeature&storedquery_id=fmi::observations::weather::daily::simple&fmisid=100971&starttime=2025-01-01T00:00:00Z&endtime=2025-12-31T23:59:59Z&parameters=tday,snow,rrday",
+      "sha256": "dcbab4a13a70ab1612b140a4e0ec490c4e1c8e8e9a44633b4f7cb6dc67acabbe",
+      "retrieved": "2026-12-29",
+      "bytes": 673375
+    },
+    "city179-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=1&page-size=100&statuses=active",
+      "sha256": "9d3da927b995148c41c57d91c661418a53e88dff25e3fac9b914ce66a3440bf5",
+      "retrieved": "2026-12-29",
+      "bytes": 83951
+    },
+    "city179-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=2&page-size=100&statuses=active",
+      "sha256": "bd5250a453197156a02ee9801ab9dec7a840e2496486a7cb84c791e7f01d720e",
+      "retrieved": "2026-12-29",
+      "bytes": 103230
+    },
+    "city179-3.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=3&page-size=100&statuses=active",
+      "sha256": "2c9e35f48eb4aa13f18d82eaffbc789f05726cd92e854fb88ffc86a688478a93",
+      "retrieved": "2026-12-29",
+      "bytes": 111320
+    },
+    "city179-4.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=4&page-size=100&statuses=active",
+      "sha256": "1736a2df02e655fd2c06c0b68c0e5a69ef0140aa436401354f0372df63d65d8c",
+      "retrieved": "2026-12-29",
+      "bytes": 940928
+    },
+    "city179-5.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=5&page-size=100&statuses=active",
+      "sha256": "07092c2942ec8cf51b76473266b37d4c0a51428f5090a0e159be0fde3e558a41",
+      "retrieved": "2026-12-29",
+      "bytes": 88042
+    },
+    "city179-6.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=6&page-size=100&statuses=active",
+      "sha256": "12c805f1e62a7a694672ef41a1a890e6cdb7495016e9729ed0a0d880b94f6c40",
+      "retrieved": "2026-12-29",
+      "bytes": 247563
+    },
+    "city179-7.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=7&page-size=100&statuses=active",
+      "sha256": "db0199c6b0b66a197b0b6df4a8a6a3aac48032d242aa38d0c884586d28269394",
+      "retrieved": "2026-12-29",
+      "bytes": 100126
+    },
+    "city179-8.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=8&page-size=100&statuses=active",
+      "sha256": "411ae38286c73171a1dbd42594a78bb2cbd2e355c88869d6dc9e53ce5cffbc20",
+      "retrieved": "2026-12-29",
+      "bytes": 180694
+    },
+    "city179-9.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=179&page=9&page-size=100&statuses=active",
+      "sha256": "4a2bb3e2c842020d98ffa4ecbc15dc648598430fc80587dac19e0fe0b40f677b",
+      "retrieved": "2026-12-29",
+      "bytes": 143745
+    },
+    "city410-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=410&page=1&page-size=100&statuses=active",
+      "sha256": "522106e7c534cdb061cc77a8e24b5b2bd68e30f6d52ebed4f00432076e8f8c72",
+      "retrieved": "2026-12-29",
+      "bytes": 121217
+    },
+    "city410-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=410&page=2&page-size=100&statuses=active",
+      "sha256": "5499e431c03579f5ae3bb03f2eded1e242a15b223c326661ad6bb49262e1cd93",
+      "retrieved": "2026-12-29",
+      "bytes": 196107
+    },
+    "city410-3.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=410&page=3&page-size=100&statuses=active",
+      "sha256": "9940b4a6a043405a782afc07c672164c4ce28316bdb1124273e411fd30cac8c6",
+      "retrieved": "2026-12-29",
+      "bytes": 19246
+    },
+    "city500-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=500&page=1&page-size=100&statuses=active",
+      "sha256": "1fa28b7f6e06faa12937dda4432c4b3f3c4a848feee2f784b22f10b0fef52baf",
+      "retrieved": "2026-12-29",
+      "bytes": 154883
+    },
+    "city500-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=500&page=2&page-size=100&statuses=active",
+      "sha256": "3f3c5e9067de6177c3c5763f7c2eaeccb81bbf747d59a41b0c8cde9e9e6b285f",
+      "retrieved": "2026-12-29",
+      "bytes": 60001
+    },
+    "extra-grid-297.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27297%27",
+      "sha256": "bc20796842e2a0f0fa73633388cd064d4c607a36b68da6329767af89c2d6deb0",
+      "retrieved": "2026-12-29",
+      "bytes": 781847
+    },
+    "extra-grid-564.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27564%27",
+      "sha256": "95c80338a9a6bfbf577c015e08788e2db50325f2cb9591277a5bc04f0aca086e",
+      "retrieved": "2026-12-29",
+      "bytes": 297153
+    },
+    "extra-grid-837.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27837%27",
+      "sha256": "bcd3dd133789d869a36120050d9e72e8b37c79a109604639ebf0621f8fd3f396",
+      "retrieved": "2026-12-29",
+      "bytes": 155770
+    },
+    "extra-grid-853.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27853%27",
+      "sha256": "e497f929cbfbb47d1f8bf9098ac0df5783baa143dbc9118df08949ccfbdd5c77",
+      "retrieved": "2026-12-29",
+      "bytes": 92818
+    },
+    "extra-grid-91.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27091%27",
+      "sha256": "243743297e8964a79008a5c1b4ec9cf3e17ae32a52e03dd912808d76840be8cf",
+      "retrieved": "2026-12-29",
+      "bytes": 82492
+    },
+    "extra-lipas-297-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=297&page=1&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "83e02623204671eea8591b4c776d81a347e2aff0b4c58874e93cdbc2ca84cdd3",
+      "retrieved": "2026-12-29",
+      "bytes": 53356
+    },
+    "extra-lipas-564-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=564&page=1&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "b6aee352328817e99c6269f9461805e246d73bcc2b248f5c059773591757ea6d",
+      "retrieved": "2026-12-29",
+      "bytes": 66757
+    },
+    "extra-lipas-564-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=564&page=2&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "0c0a1224591256652165b876f720e3556c346225bd07353bd53ae07381612f5f",
+      "retrieved": "2026-12-29",
+      "bytes": 24019
+    },
+    "extra-lipas-837-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=837&page=1&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "d2a5504c66753746e348ed67aa99b387b7a0346209ff512eb6d7fe5dd9354ad2",
+      "retrieved": "2026-12-29",
+      "bytes": 72792
+    },
+    "extra-lipas-837-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=837&page=2&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "69a989bb3eacfc0cef8e32558b423e1a5e66a0feb1063abcc8b44bb2680cfe3c",
+      "retrieved": "2026-12-29",
+      "bytes": 67384
+    },
+    "extra-lipas-837-3.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=837&page=3&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "2c643c824d8c33fb46214746faecaf7367aa024b274c3d5682d9b218f89e9fc0",
+      "retrieved": "2026-12-29",
+      "bytes": 32134
+    },
+    "extra-lipas-853-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=853&page=1&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "67cd45384f141453a9f1898d105aa61d12db866b0d056739bc0d1400c6d74490",
+      "retrieved": "2026-12-29",
+      "bytes": 90003
+    },
+    "extra-lipas-853-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=853&page=2&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "5eb7899d7acaaca667ef68b786d19538f46e01f1666191df5385e80447e218b1",
+      "retrieved": "2026-12-29",
+      "bytes": 11451
+    },
+    "extra-lipas-91-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=91&page=1&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "821c6996b61a20fae90e4c129ea2389b3795714eebd189fd34c5fe6794324049",
+      "retrieved": "2026-12-29",
+      "bytes": 104850
+    },
+    "extra-lipas-91-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=91&page=2&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "894496f54641ebfafd314e361bcaf4228cfecfb25d0624275dcdde8568caaf54",
+      "retrieved": "2026-12-29",
+      "bytes": 106742
+    },
+    "extra-lipas-91-3.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=91&page=3&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "ae2293164a8eff352bf57f1457db0bbbc4e62868931b2fbf1691e6e7ddd911e1",
+      "retrieved": "2026-12-29",
+      "bytes": 111300
+    },
+    "extra-lipas-91-4.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=91&page=4&page-size=100&statuses=active&type-codes=1340",
+      "sha256": "7723a50710fc9ef987bcb215fbb9a1d65f0f644c6d5f42076af28a5e6be2524b",
+      "retrieved": "2026-12-29",
+      "bytes": 81188
+    },
+    "thl3725meta.json": {
+      "url": "https://sotkanet.fi/rest/1.1/indicators/3725",
+      "sha256": "6e4692f045f60fa30476c6ec4192e83940e6946dfbc1ea2c7a63b2970822247b",
+      "retrieved": "2026-12-29",
+      "bytes": 9437
+    },
+    "thl4712meta.json": {
+      "url": "https://sotkanet.fi/rest/1.1/indicators/4712",
+      "sha256": "cdcd20164da2f2ec6d945e5a00345663f4e0621a18c58e0bea5af836edbf963b",
+      "retrieved": "2026-12-29",
+      "bytes": 5807
+    },
+    "thl4727meta.json": {
+      "url": "https://sotkanet.fi/rest/1.1/indicators/4727",
+      "sha256": "caf4fcbcd9b5acdb9e8662d7b3a51418a24acf1183d52747df9ace288d120998",
+      "retrieved": "2026-12-29",
+      "bytes": 5667
+    },
+    "thl5477meta.json": {
+      "url": "https://sotkanet.fi/rest/1.1/indicators/5477",
+      "sha256": "e6ab36ace120ee59095bef5299b35f07d05e23cbc5b4687fea9e48d9bcb10de7",
+      "retrieved": "2026-12-29",
+      "bytes": 10489
+    },
+    "thl5478meta.json": {
+      "url": "https://sotkanet.fi/rest/1.1/indicators/5478",
+      "sha256": "0926d6c50eeb77d98a790d45b182ff635e5f62e23dbba53a4373f7408708e2a1",
+      "retrieved": "2026-12-29",
+      "bytes": 10483
+    },
+    "check-grid-202.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27202%27",
+      "sha256": "56df60f1af86a7b11ddc9647ea334f0e14989e8529e94e662ab419e5c18de0ea",
+      "retrieved": "2026-12-29",
+      "bytes": 57155
+    },
+    "check-grid-536.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27536%27",
+      "sha256": "1fd9ef74901204ffdac26ca9b60444683d8d7ad40ccf2f6d647c972e59a5d334",
+      "retrieved": "2026-12-29",
+      "bytes": 84055
+    },
+    "check-grid-604.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27604%27",
+      "sha256": "2dce46b11e10f58039ee0a30fe38ad26170217778e7d80741c109e76a05a5a99",
+      "retrieved": "2026-12-29",
+      "bytes": 24419
+    },
+    "check-grid-680.json": {
+      "url": "https://geo.stat.fi/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaestoruutu:vaki2025_1km_kp&srsName=EPSG:3067&outputFormat=application/json&CQL_FILTER=kunta%3D%27680%27",
+      "sha256": "4339e9719ea5905148c8d7d018bf7e0a49454ab1de3ee214038a79c31e3c8cc6",
+      "retrieved": "2026-12-29",
+      "bytes": 17139
+    },
+    "check-lipas-202-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=202&page=1&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "d7232c67fef1a4a8c611da78085cadf626bfd33f0037c47ee37fb52a0ac0e2cf",
+      "retrieved": "2026-12-29",
+      "bytes": 25258
+    },
+    "check-lipas-536-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=536&page=1&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "e55a63f9a7365f1c57f3731d9d2ee843b344cee71b6e98384e4431acd3e9b419",
+      "retrieved": "2026-12-29",
+      "bytes": 18505
+    },
+    "check-lipas-604-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=604&page=1&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "9d9421b8b83502ff71d2c1f0a1d6302b671ba9a86c392d6e393cde24761e87e9",
+      "retrieved": "2026-12-29",
+      "bytes": 28593
+    },
+    "check-lipas-680-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=680&page=1&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "17ebbf9d6477fba0d5649d0a02e0243bcd16eaa8341a94d43212dd37072005e1",
+      "retrieved": "2026-12-29",
+      "bytes": 13961
+    },
+    "check-lipas-837-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=837&page=1&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "c0e7e66a3a9be085551a50c7095d87f85c7e807a62b6c472a064d7a20c6f1651",
+      "retrieved": "2026-12-29",
+      "bytes": 88837
+    },
+    "check-lipas-837-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=837&page=2&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "81c1871316616aeda363aa6b382c7f5b91c032c43e337a187f362d32b64b3cb5",
+      "retrieved": "2026-12-29",
+      "bytes": 55601
+    },
+    "check-lipas-853-1.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=853&page=1&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "7f2fa01fb5206beeccfb91fdbf5f879ea1bd196b226b5f5d718ee483560a32de",
+      "retrieved": "2026-12-29",
+      "bytes": 101400
+    },
+    "check-lipas-853-2.json": {
+      "url": "https://api.lipas.fi/v2/sports-sites?city-codes=853&page=2&page-size=100&statuses=active&type-codes=2150&type-codes=1130&type-codes=3220&type-codes=3230",
+      "sha256": "b825a4d50fe7d634542adc7f2682a732a637909ef7af6cad3feb143767f97bf2",
+      "retrieved": "2026-12-29",
+      "bytes": 19545
+    },
+    "check-population-meta.json": {
+      "url": "https://sotkanet.fi/rest/1.1/indicators/127",
+      "sha256": "6db53f63ab68ceb6e38eb62a0e5c877172ac9b8734ba44e3bef526710eb8f0f7",
+      "retrieved": "2026-12-29",
+      "bytes": 4309
+    },
+    "check-population.json": {
+      "url": "https://sotkanet.fi/rest/1.1/json?indicator=127&years=2025&genders=total",
+      "sha256": "f0b88313d2fd6dcaf9ceaf8cb72bc66945d48722bdb34c112cb18d4623b95469",
+      "retrieved": "2026-12-29",
+      "bytes": 37621
+    },
+    "check-hsl7.csv": {
+      "url": "https://dev.hsl.fi/citybikes/od-trips-2021/2021-07.csv",
+      "sha256": "a0be7104d140c19452d9fb2a7e7582fc070740b2fdb13339f218ebcd4179464d",
+      "retrieved": "2026-12-29",
+      "etag": "0x8D96943D29CFDE1",
+      "bytes": 106184622
+    },
+    "check-hsl8.csv": {
+      "url": "https://dev.hsl.fi/citybikes/od-trips-2021/2021-08.csv",
+      "sha256": "19ca953f2de3fd42583ca9aeda4203122b2335898b49b0b8e0847f429cf92a03",
+      "retrieved": "2026-12-29",
+      "etag": "0x8D9A82ADB8AF926",
+      "bytes": 38307791
+    },
+    "hsl4.csv": {
+      "url": "https://dev.hsl.fi/citybikes/od-trips-2021/2021-04.csv",
+      "verified": "2026-12-29",
+      "sha256": "df0abe60503f7647b42321ca500b31c78c8d608e28733565496569ee46748d0a",
+      "bytes": 48225520
+    },
+    "hsl5.csv": {
+      "url": "https://dev.hsl.fi/citybikes/od-trips-2021/2021-05.csv",
+      "verified": "2026-12-29",
+      "sha256": "fefa7b6f849058f77534a9fa730138a7538cc82e7c483e21860e700c94429a88",
+      "bytes": 71669764
+    },
+    "hsl6.csv": {
+      "url": "https://dev.hsl.fi/citybikes/od-trips-2021/2021-06.csv",
+      "verified": "2026-12-29",
+      "sha256": "f7b0687a7c34489bd38a501cce2d238395a60ad363a7b4008f4c54208826fc63",
+      "bytes": 107502150
+    },
+    "Helsingin_pyorailijamaarat.xlsx": {
+      "url": "https://www.hel.fi/static/avoindata/kymp/Helsingin_pyorailijamaarat.xlsx",
+      "verified": "2026-12-29",
+      "sha256": "8a5e2f765f0daa6a243b147e7ca66f41da0544df96bd4717a44f8a1933c3ee29",
+      "bytes": 12103856
+    }
+  },
+  "derived": {
+    "examples/21.csv": {
+      "sha256": "4723c8b52def615a4fae236d9e71f79740d6c1bd9640d7bae1dc169ac78fb103",
+      "bytes": 18357
+    },
+    "examples/22.csv": {
+      "sha256": "770e36c93019f7250b80eda60fdbf5bc010b31cdf31c197c2a71e29099a55060",
+      "bytes": 202
+    },
+    "examples/23.csv": {
+      "sha256": "528a59fd93bf2ce688d2eb0acfabd723b2452eafcc79dff2752dce601e6d19c1",
+      "bytes": 209
+    },
+    "examples/24.csv": {
+      "sha256": "4f100fabe00b5d8188ff294d3de0a5ab00e18b3848c3d1f0404af6e51bf963d7",
+      "bytes": 359
+    },
+    "examples/25.csv": {
+      "sha256": "0d92f4e3ae6d1cd6d95c24b52d25fec06b323f657d8167737c377d583f6e1254",
+      "bytes": 8140
+    },
+    "examples/26.csv": {
+      "sha256": "7432442ff07d241fbd019f97440e3c196b78b9d3ec61707f3dc4d691111488cd",
+      "bytes": 58289
+    },
+    "examples/27.csv": {
+      "sha256": "771526494051deb9cd5ccd1396a39a8b736d4e5bfa8b0791a59569658ae4217b",
+      "bytes": 71810
+    },
+    "examples/28.csv": {
+      "sha256": "c91cd4f11171c9e1bb21107b32688ded05fab952620616c593b559b2189d3096",
+      "bytes": 57563
+    },
+    "examples/29.csv": {
+      "sha256": "ee40077843f5e2ffa13f0f1de5457049a9b56277448c0ccf46fc4d6f7d997694",
+      "bytes": 60491
+    },
+    "examples/30.csv": {
+      "sha256": "0c757c95cf359040fc88230dca2cc949434a91694b81a08fc178d856d1ebab34",
+      "bytes": 402
+    },
+    "examples/31.csv": {
+      "sha256": "c3b0f6a93352d4e53e6362200f2047e9f31c0e2080528c89c84e3fb3990dcf9e",
+      "bytes": 65316
+    },
+    "examples/32.csv": {
+      "sha256": "010f9a77877a971515cf610c24c8a6a0aeefd42cc0859db88f9fd4a5e0328907",
+      "bytes": 55844
+    },
+    "examples/33.csv": {
+      "sha256": "518ea421ddbd63428f3b5692cb9140fe85bde74ccaf7d6ee3ebbfa68029b5b6d",
+      "bytes": 171186
+    },
+    "examples/34.csv": {
+      "sha256": "17679e2e9f94fd54d69e264bf51e73269c75c54960792ba8f4d06157f0024019",
+      "bytes": 41378
+    },
+    "examples/35.csv": {
+      "sha256": "26f5ab5c1884f6971f4ee1d25714a5675d12f0dd330cef5b2e31477ed870a606",
+      "bytes": 22582
+    },
+    "examples/36.csv": {
+      "sha256": "72a0c1351cbb3355799b2ba2f42275a6f4d065f7bcf3c3bd19b8194d09f0d627",
+      "bytes": 442
+    },
+    "examples/37.csv": {
+      "sha256": "06a8b27e0343f68997b8c6a237fa44848679649a7f8af3d07494550d68c002f4",
+      "bytes": 17517
+    },
+    "examples/38.csv": {
+      "sha256": "c37c4e6ae37b59da7ad72c47570b47acfa1a7b3591e3c2737c425ead56addbd0",
+      "bytes": 12769
+    },
+    "examples/39.csv": {
+      "sha256": "7e68f86e8508c9d5ab2d038ce86b9e0ccad880f1b9648be46315174e34295a67",
+      "bytes": 7258
+    },
+    "examples/40.csv": {
+      "sha256": "2b14d8913aecdc99f096a256db6e9f9767b6a2bc286992271c50702d1108661b",
+      "bytes": 6730
+    },
+    "tests/other/check22.csv": {
+      "sha256": "4613dcb96aaf620a496997c53afc65c9fc436cc05ae58e878291f76dcf983339",
+      "bytes": 730
+    },
+    "tests/other/check27-28-837.csv": {
+      "sha256": "5f51492912f7dd285c4465c0c3486e721125a7f2a065ed1952578ab7a0cc9655",
+      "bytes": 41739
+    },
+    "tests/other/check27-28-853.csv": {
+      "sha256": "2dfdfe77cf7a536be5e0717584bb08262276917453e41ae6a41202170045f0eb",
+      "bytes": 26920
+    },
+    "tests/other/check30.csv": {
+      "sha256": "6ef36a2226773b318842d55aaf49bc835fe241e58af501829b4000727fa8aff1",
+      "bytes": 11557
+    },
+    "tests/other/check32.csv": {
+      "sha256": "5223e4fd83a108ea6cf66f4cf50921fca3745e2b37031af1e48c30442412e000",
+      "bytes": 56853
+    },
+    "tests/other/check33.csv": {
+      "sha256": "5cc7f9494eff13166e44d934f912e402bacbc78178fa25d440f5157095e9c442",
+      "bytes": 4400209
+    },
+    "tests/other/check35.csv": {
+      "sha256": "1357314460ae0cce3f9db64d67c3612b77fa0ee94e7849c5eeb1e805091e777d",
+      "bytes": 3872
+    },
+    "tests/other/check37.csv": {
+      "sha256": "06f510c611dea4851aff0a1bca3be3051317c1e40422fadde050a449b4d69f11",
+      "bytes": 77784
+    },
+    "tests/other/check38.csv": {
+      "sha256": "93e23457492e6b29ca71695226d7ed55dd1421b10205faf0481b52038d32a55e",
+      "bytes": 12796
+    },
+    "tests/other/city297.csv": {
+      "sha256": "390d43b313f1c9fee748573590903ca05a026dafb62c8f27f610e3bca456dee9",
+      "bytes": 81896
+    },
+    "tests/other/city564.csv": {
+      "sha256": "3ecbab62e524a2d882592313f6f4c41ba4def41b790c85f1f7ea827b7139e31d",
+      "bytes": 35933
+    },
+    "tests/other/city837.csv": {
+      "sha256": "f19607f0ad47277d9a1098aa9129988bba085af14399ab73ead674f4fd18c1d6",
+      "bytes": 26160
+    },
+    "tests/other/city853.csv": {
+      "sha256": "a6ed77726851d2aaef897b56276c9c6c4176d8ad5f03238ecfdc25009c88b96e",
+      "bytes": 14219
+    },
+    "tests/other/city91.csv": {
+      "sha256": "3e28ee6fd11e9c5c3f2427f3ef41d6089e00266d4cc72a741351a1067d4ed126",
+      "bytes": 23165
+    },
+    "tests/other/grants2023.csv": {
+      "sha256": "701536a92117da397f07ee3f81041610cea9f627d66917e3701993daf2211cf0",
+      "bytes": 21569
+    },
+    "tests/other/grants2024.csv": {
+      "sha256": "3a7fc461d11ce6a7d6a55abe14299c24b052cc5bb155014066ac478e3708a30b",
+      "bytes": 21985
+    },
+    "tests/other/station2.csv": {
+      "sha256": "e331476cb5d4f416cd785dc6d687f9dd9fdcf2a6d34c681b30f7edd978a53ae2",
+      "bytes": 65365
+    },
+    "tests/other/station3.csv": {
+      "sha256": "5c4b9684d2c5753c7ebbad3a299ef3e6ed8531ae9c98e6e72e65680fdae2148b",
+      "bytes": 65341
+    },
+    "tests/other/station4.csv": {
+      "sha256": "49e1300ef79a02ddf6dd5ef8e18c75867700468c04b7cc46df3a2d89109f1fcb",
+      "bytes": 65737
+    },
+    "tests/other/station5.csv": {
+      "sha256": "e39472cd9c1b3d8146cfe3aec5926bd43922d1b0f3d8528761a427caff276801",
+      "bytes": 64681
+    },
+    "tests/truth39.json": {
+      "sha256": "9235b5b94e38d98a43cdd612bf731e1a18df92a0cc90207699835fb47e017590",
+      "bytes": 619
+    },
+    "tests/truth40.json": {
+      "sha256": "e32d28a5099149ca4b2679844acec28f23ec0a274b186b66b2d3e4faa4dfd9a6",
+      "bytes": 156
+    }
+  }
+}

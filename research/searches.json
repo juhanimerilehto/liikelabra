@@ -1,0 +1,972 @@
+{
+ "date": "2026-12-29 to 2026-12-30",
+ "scope": "Targeted scoping review. Search engine results can change. Web queries were screened by title and abstract or available metadata. GitHub lists are examples, not claims about the source code. No worldwide novelty or trademark clearance is implied.",
+ "tools": [
+  {
+   "id": 21,
+   "name": "Tukilovi",
+   "queries": [
+    "minimize maximize number threshold exceedances stress scenario loss budget maximum feasible subsystem univariate sweep intervals grants budget cuts",
+    "risk scenario generation threshold portfolio number defaults reverse stress testing correlated exposure grant cuts nonprofit",
+    "maximum feasible subsystem linear inequalities MaxFS complexity amALDI kandiah threshold violations cardinality intervals",
+    "maximum feasible subsystem linear inequalities Pfetsch Amaldi partial weighted MaxFS number satisfied inequalities optimization article"
+   ],
+   "workingName": "\"Tukilovi\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 21,
+    "q": "\"maximum feasible subsystem\"",
+    "scope": null,
+    "match": [
+     "coin-or/Creme",
+     "b-fakhar/My-PhD-Research-and-Publications",
+     "tingyingwu2010/Creme"
+    ]
+   },
+   "addedComparator": {
+    "id": 21,
+    "title": "On the Maximum Feasible Subsystem Problem, IISs and IIS-hypergraphs",
+    "url": "https://www2.mathematik.tu-darmstadt.de/~pfetsch/Publications/maxfs.pdf"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "site:paatokset.hel.fi toiminta- ja tilankäyttöavustukset vuodelle 2026 liite avustustaulukko Liikunta 2026 järjestöt"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Hakukäänne",
+   "queries": [
+    "worst case expectations total variation ball lower probability bounds water filling robust optimization closed form",
+    "Simpson reversal explicit sensitivity analysis minimum weights change sign standardization mixture paradox binary outcomes weights",
+    "minimal amount of probability mass reverse comparison paradox Simpson weighting standardization sensitivity analysis paradox aggregation arxiv",
+    "Simpson paradox diameter subgroup mixing weights quantitative sensitivity robustness reweight study predictive model 2025 Neurips"
+   ],
+   "workingName": "\"Hakukäänne\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 22,
+    "q": "\"Simpson's paradox\" statistics",
+    "scope": null,
+    "match": [
+     "sientifiko/simpson_paradox",
+     "ashishrevar/ez-rm-02-statistical-analysis-penguins",
+     "Mayorkunlex/statistics-deep-dive",
+     "shimaaElbadry/simpsons_paradox",
+     "qhuynguyen0812-cyber/mixshift"
+    ]
+   },
+   "addedComparator": {
+    "id": 22,
+    "title": "Resolution of Simpson’s paradox via the common cause principle",
+    "url": "https://papers.neurips.cc/paper_files/paper/2025/file/3f66d5cdbe032bb750f2dc523357b7a5-Paper-Conference.pdf"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "minimum number of misclassified outcomes matched strata fragility index Mantel Haenszel sensitivity binary data flip reweighted estimates robustness",
+    "adversarial label flipping minimum total variation weights subgroup statistics statistical reversal simultaneous distributionally robust optimization weighted mean fragility Simpson",
+    "distributionally robust separable discrete resource allocation probabilities total variation ambiguity budget worst case fairness minimax regret simultaneous convex allocation",
+    "sensitivity analysis minimum number flips binary outcomes stratified risk difference classification error correction fragility matched pairs overturn conclusions misclassification optimization audit data",
+    "fragility index matching sensitivity misclassification outcomes stratified contingency tables minimum corrections binary population attributable risk weighted data statistical evidence",
+    "sensitivity of standardized estimates to misclassification stratified standardized risk difference bounds subgroup level misclassification sensitivity analysis optimization",
+    "sensitivity analysis minimum switches 2x2 table fixed margins misclassification stratified data fragility index swaps row column totals Fisher transportation Markov basis",
+    "fixed margins sensitivity to measurement error binary data fragility status swaps preserving margins statistical disclosure control swapping categorical outcomes contingency tables",
+    "conditional fragility index holding event total fixed permutation outcome labels swap treatment arms fragility",
+    "sensitivity analysis minimum changes to overturn conclusions stratified studies observed outcomes misclassification warning accuracy adaptive integer programming Rosenbaum covariate",
+    "fragility index possible switched treatment labels Mantel Haenszel analysis binary stratified randomization inference misclassification \"warning accuracy\"",
+    "sensitivity of binary outcomes matched data amplification sensitivity analysis deviant cases integer programming margins sign reversal misclassification stratified",
+    "\"Sensitivity Analysis for Binary Outcome Misclassification in Randomization Tests\" authors arxiv",
+    "arxiv randomization inference warning accuracy models matched work sensitivity analysis binary outcome integer programming",
+    "sensitivity of directly standardized rates to misclassification reference standard population decomposition Kitagawa symmetric direct standardization paired composition sensitivity to standard population rank reversal",
+    "Kitagawa decomposition rate effect standardization group weights two-population rates reversal sign under different reference populations symmetric standardization review",
+    "robustness of comparisons to choice of standard population direct standardization sign reversal common weight confidence bounds",
+    "\"Components of a Difference Between Two Rates\" Kitagawa 1955 original paper standardized rates doi population group weights decomposition",
+    "likelihood ratio monotone ordering binary experiments ROC boundary Blackwell maximal expectation Neyman Pearson quantile capacities fractional test points finite strata",
+    "relative Lorenz curve weighted sorted likelihood ratios connecting distributions interpolation Neyman Pearson ROC slope discrete data maximal power p q",
+    "Simpson paradox joint margins binary tables joint feasibility fixed margins linear constraints extremal standardization rates allocation reversal Simpson paradox",
+    "\"relative Lorenz\" curve inverse Neyman Pearson ROC Lorenz inverse testing trade-off function receiver operating characteristic optimal",
+    "binary classification allocation fixed counts concentration curves inverse Lorenz curve optimization Neyman Pearson likelihood ratios reverse distributions testing tradeoff profile ROC groups calibration",
+    "\"relative Lorenz curve\" inverse mapping P Q swapping distributions hypothesis testing regions \"inverse\" discrete ratios trades reference distributions calibration invertibility",
+    "\"Neyman-Pearson\" relative Lorenz curves swapping probability distributions testing regions tradeoff curves reverse preferences Lorenz curve equality likelihood ratio sorted posterior proportional",
+    "Le Cam comparison of binary experiments lorenz curves lower upper boundaries two distributions Blackwell convex tests relative majorization free energy",
+    "adjustable robust optimization one dimensional recourse integer rounding additive loss one unit resource allocation price of adaptability separable convex linear static vs adaptive decisions budgets",
+    "regret threshold binary mixtures integer allocation value of adaptivity one unit randomization gap deterministic precommitted robust optimization two scenarios scalar budget concave resource allocation",
+    "single parameter min max robust convex discrete allocation two resources simultaneous allocations integer rounding minimax dual optimal adaptive gap pure mixed strategies resource allocation"
+   ],
+   "conditionalReview": [
+    {
+     "title": "Sensitivity Analysis for Binary Outcome Misclassification in Randomization Tests via Integer Programming",
+     "url": "https://arxiv.org/abs/2201.03111",
+     "scope": "arXiv abstract and publisher excerpts",
+     "difference": "Sensitivity in randomization tests. Decision labels are the shared feature. Neither p-values nor causal effects enter this application."
+    },
+    {
+     "title": "The quantification of Simpson’s paradox and other contributions to contingency table theory",
+     "url": "https://doi.org/10.1371/journal.pone.0262502",
+     "scope": "PLoS ONE article",
+     "difference": "An aggregate and its subgroups can disagree. We count swaps conditional on yearly totals under a range of common weights."
+    },
+    {
+     "title": "Adjustability in robust linear optimization",
+     "url": "https://doi.org/10.1007/s10107-023-02049-w",
+     "scope": "journal abstract and working paper, https://optimization-online.org/wp-content/uploads/2021/10/adjustability_ver2.0-1.pdf",
+     "difference": "Adjustable vs common choices are established concepts. Our proposed unit bound is for two years, binary swaps, monotone marginal gains and a line segment of common weights."
+    },
+    {
+     "title": "Hypothesis Testing and the Neyman-Pearson Lemma",
+     "url": "https://stat210a.berkeley.edu/fall-2025/reader/hypothesis-testing.html",
+     "scope": "university lecture notes",
+     "difference": "Ordering by likelihood ratio is established. Here class sizes and yearly approval totals are integer, with no fractional approval needed at a breakpoint."
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Roolivara",
+   "queries": [
+    "sensitivity new edge increase maximum bipartite matching one augmentable edge Dulmage Mendelsohn allowed edges alternating paths algorithm",
+    "employee cross training optimize absence flexibility personnel rostering bipartite matching robust shortage",
+    "bipartite matching new edge allowed matching Tassa identifying all allowed edges maximum matching paper edge insertion essential",
+    "Tassa all maximally matchable edges bipartite graph edge insertion matching edge which increases maximum matching"
+   ],
+   "workingName": "\"Roolivara\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 23,
+    "q": "\"bipartite matching\" \"sensitivity\"",
+    "scope": null,
+    "match": []
+   },
+   "addedComparator": {
+    "id": 23,
+    "title": "Finding All Allowed Edges in a Bipartite Graph",
+    "url": "https://arxiv.org/abs/1107.4711"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "dataset open volunteer worker skills qualifications assignment problem volunteers shift disaster events OR sport event scheduling matching dataset team work skills csv Github volunteer tasks",
+    "public datasets real volunteer scheduling role skill assignment event github benchmarks CP SOA course sports competence volunteers staff Google OR team data scheduling zip real instance operations research",
+    "site:finlandiamarathon.fi vapaaehtoiset tehtävät toimitsijat liikenteenohjaus huoltopiste ryhmät",
+    "site:helsinkicityrunningday.fi vapaaehtoiset tehtävät talkoolaiset Helsinki huoltopiste lähtö tapahtuma opastus"
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Vuorojousto",
+   "queries": [
+    "recoverable robust rostering minimal repair one disruption timetable Pareto shortest path dynamic programming",
+    "recoverable robust shortest path limited recourse single failure path repair hop bounds timetabling",
+    "recoverable robust planning single disruption university course timetabling data ITC course recovery perturbations",
+    "recoverable robust timetable information Delling Goerigk Schöbel limited changes recoverable robustness timetabling pdf"
+   ],
+   "workingName": "\"Vuorojousto\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 24,
+    "q": "\"robust timetabling\"",
+    "scope": null,
+    "match": [
+     "deep-g/Timetable-Scheduler",
+     "CrisisSake/super-sophiticated-classroom-planner"
+    ]
+   },
+   "addedComparator": {
+    "id": 24,
+    "title": "Recoverable Robust Timetable Information",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2013.1"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "site:avoindata.suomi.fi liikuntapalvelut liikuntatilojen tilavaraus rajapinta Varaamo Helsinki resurssivaraus varaukset vapaiden aikojen rajapinta liikuntasalit",
+    "site:hel.fi tilavaraus API tilavarauspalvelu GraphQL booking availability Helsinki open city resident purpose",
+    "site:gov.uk sports hall timetable dataset available booking slots group activities sessions openactive feed data timetable pitch schedule times json",
+    "site:jyvaskyla.fi uimahalli vesijumppa ryhmäliikunta aikataulu 2026 vesivoimistelu alvar aalto maanantai keskiviikko",
+    "site:ouka.fi liikuntaryhmät syksy 2026 kuntosali vesijumppa ma ti ke kalenteri uimahallin ohjatut ryhmät aikataulu",
+    "site:hel.fi liikuntapalvelut uimahalli vesiliikunta aikataulu ma ti ke to pe syksy 2026 vesijumppa",
+    "site:api.hel.fi linked events event-list Helsinki API CC by vesijumppa avoin rajapinta event start_time end_time paikka tunnus 2025",
+    "site:hel.fi/fi/kurssit/enkora Vesijumppa \"klo\" ma ke ti to pe syksy 2026 Helsinki kurssit liikunta Pirkkola Uimahalli Itäkeskus",
+    "site:espoo.fi liikunta uimahalli vesijumppa esteetön viikko-ohjelma PDF ajat aikataulu syksy 2025 Tapiola Keski-Espoo"
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Taukakaiku",
+   "queries": [
+    "attendance prediction fitness centres group classes exercise relapse holidays intermittency time since last visit recurrent attendance model",
+    "intermittent time series two clocks event time gap nearest neighbors attendance prediction exercise irregular days",
+    "Time-aware kNN time since last class weekly attendance nearest neighbours nonuniform sampling temporal distances prediction lag",
+    "Forecasting with k-nearest neighbors time series regression time delay weighted nearest neighbors local predictors calendar features time series k nearest neighbors forecasting Parmezan"
+   ],
+   "workingName": "\"Taukakaiku\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 25,
+    "q": "\"gym attendance\" prediction",
+    "scope": null,
+    "match": [
+     "200Rahul/gym_attendance_prediction",
+     "dustinrowbury/Machine-Learning-Team-Gym-Attendance-Predictions-",
+     "GloriannaS/gym-prediction",
+     "zain-the-npc/Gym-Prediction-Model-Logistic-Regression-"
+    ]
+   },
+   "addedComparator": {
+    "id": 25,
+    "title": "Time Series Forecasting with KNN in R: the tsfknn Package",
+    "url": "https://journal.r-project.org/articles/RJ-2019-004/"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "open data attendance group classes exercise gym fitness class number attended registered session per date attendance csv leisure centres classes registration physical activity attendance data by class Zenodo csv gym anonymised dropout classes exercise participant attended gym group activity data",
+    "Class attendance exercise group program weekly attendance intervention raw data supplementary figshare 'attendance' dance group participants exercise class by session data daily open science",
+    "physical education exercise program attendance class date session raw data repeated attendance GitHub activity sport gym checkin calendar classes dropouts Jupyter Kaggle aggregated class visits booked session gym",
+    "site:veikkausliiga.com tilastot ottelut yleisömäärät 2025 HJK koti yleisö Kausi Bolt arena",
+    "site:veikkausliiga.com tilastot otteluohjelma tulokset HJK 2024 yleisömäärä katsojaa 2023 tilastot katsojat",
+    "site:github.com Finland football attendance matches data attendance Veikkausliiga csv stadium Finland football club match results attendance HJK 2024 2025",
+    "site:avoindata.suomi.fi tapahtuma yleisömäärät otteluiden katsojat liigajoukkueet päivittäiset kävijät",
+    "site:github.com professional baseball attendance mlb ballpark list games attendance number data baseball csv historical games complete dates baseball attendance retrosheet gamelogs 2023",
+    "site:retrosheet.org game logs attendance conditions use public domain attribution 2021 2022 Baseball Game Logs\",\"site:github.com attendance capacity stadium time full fixtures soccer dates open data allowed attendance.csv matches.csv license European Premier League Germany bundesliga crowds csv",
+    "site:github.com crowd statistics match attendance csv Finland veikkausliiga attendance fans Finland season data archive github",
+    "site:avoindata.suomi.fi Helsingissä uimahallien kävijät päivittäin kävijämäärät liikunnan kävijämäärät vrk per päivä ryhmät uimahalli",
+    "site:veikkausliiga.com tilastot yleisömäärät ottelut 2024 taulukko katsojamäärät joukkueet 2024 2025",
+    "site:liiga.fi JYP ottelut yleisömäärä yleisökeskiarvot tilastot runkosarja 2024 2025 ottelu yleisötilastot Jääkiekko liiga 2024 audience match",
+    "site:github.com Finland SM-liiga data match attendance audience games gameStats spectators Liiga csv games",
+    "site:github.com Jääkiekko Liiga otteluiden yleisömäärät kausittain csv yleisödata yleisö pelit",
+    "Jyväskylä suunnistus kuntorastit kävijätilasto osanottajamäärät 2025 kuntosuunnistus keskiviikkorastit tilastot",
+    "tuloksia kuntorastit taulukko osallistujamäärät iltarastit kävijätilasto 2023 2024 suunnistus iltarastikausi kilpailut kävijät tiedosto \"Osallistujia\"",
+    "site:data.gov \"attendance\" \"class\" recreation program \"capacity\" registrants daily sports physical activity attendance enrollment programs data open sessions sports classes number attending capacities",
+    "site:data.gov \"attendance\" daily \"recreation\" attendance by day recreation centers pools sport programs attendance count park class drop in check ins open data",
+    "site:opendata.dc.gov aquatic pool recreation center \"daily\" attendance \"location\" attendance data date class enrichment programs",
+    "site:gov.uk Physical attendance daily parkrun results weekly participation events parkrun calendar official data csv anonymised data 2024 global world week open source zenodo parkrun weekly totals",
+    "site:github.com Finnish parkrun results attendance weekly Finland parkrun historical events attendance data csv dates weekly participation Helsinki Tampere Finland",
+    "site:zenodo.org parkrun events monthly weekly counts csv parkrun attendances events totals attendance weather participant numbers physical activity volunteering",
+    "site:retrosheet.org logs 2023 2024 baseball game logs fields attendance site information downloads Retrosheet conditions use acknowledgement copyright credit statement",
+    "time series forecasting attendance nested cross validation predictive value variable selection one standard error rule correlated folds time series model selection forecast ensembles",
+    "matched pairs weekdays case crossover study control time stratified same day of week attendance exercise attendance sports holiday effect return matched attendance",
+    "time stratified case crossover weekday month Maclure Janes Sheppard Lumley referent selection bias calendar matching"
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Kenttäkato",
+   "queries": [
+    "critical pairs facility failures maximal coverage interdiction two facilities backup coverage vulnerability GIS k coverage",
+    "site co-location sports facilities accessibility double coverage vulnerability location outage algorithm critical pairs",
+    "critical interdiction disruption median facility maximum covering vulnerability knock out two key facilities Church Scaparra",
+    "critical facility interdiction maximal covering location problem loss coverage Church Scaparra Middleton coverage facilities r interdiction 2004"
+   ],
+   "workingName": "\"Kenttäkato\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 26,
+    "q": "\"maximum covering location\"",
+    "scope": null,
+    "match": [
+     "StevenLamontagne/DynamicMCLP-AcceleratedBranchAndBendersCut",
+     "yzhong1985/optimal-billboard-location-selection",
+     "matheuscfrade/mclp",
+     "yzhong1985/optimal-billboard-location-traffic-vol",
+     "zhangrun20180405/Supplementary_document_for_Emergency_Drone_Deployment"
+    ]
+   },
+   "addedComparator": {
+    "id": 26,
+    "title": "Identifying Critical Infrastructure: The Median and Covering Facility Interdiction Problems",
+    "url": "https://doi.org/10.1111/j.1467-8306.2004.00410.x"
+   },
+   "reviewBasis": "publisher-indexed record, abstract or bibliographic metadata",
+   "extra_queries": [
+    "coverage depth of circles arrangement exact coverage two disks location uncertainty facility service possible overlay critical points problem coverage zone Euclidean distance",
+    "arrangement disks boundary region coverage disk area exact algorithm disk k coverage uncertain query points min max disk intersection zone Voronoi order 2",
+    "coverage under location uncertainty maximal coverage circles arrangement demand points facility interdiction GIS continuum loss two facilities",
+    "disk coverage depth arrangement simultaneous exclusive sets reachability exact coverage 2 sites uncertain demand Kritikos 'depth' circle sweep algorithm evaluating continuous area coverage sensing",
+    "arrangement of circles depth constant coverage sets exactly k disk coverage angular sweep circle intersection algorithm maximal independent coverage uncertainty location exact",
+    "computational geometry enumerate subsets range reporting fixed radius disc sets up to k order nearest neighbors disks bichromatic union exact CGAL circle range arrangements",
+    "\"disks\" \"arrangements\" \"depth\" union coverage depth set order k fixed radius approximate pair closure possible disks reachability maximal overlap depth geometric disk range arrangement cells",
+    "enumerating all possible sets unit disk arrangements witness points subsets points covered by unit disc boundary circle intersections equal depth order Delaunay small disks geometric regions ranges sensor coverage exact",
+    "interval minmax regret selection of one item choice of k alternatives shortlist best within set interval uncertainty representative scenarios k adaptivity 1 selection simple regret interval scores",
+    "minimax regret top k set recommendations interval utilities k choice minimax optimal set selection interval valued profits products unconstrained regret pair service location loss",
+    "\"setwise minimax regret\" \"independent\" intervals utilities optimal recommendation set solutions interval valued item set highest lower bound upper bounds choice",
+    "interval uncertainty minimax regret choosing one item largest lower bound second-best upper interval optimal list multiple items regret portfolio choice interval uncertainty regret",
+    "robust ranking with interval scores maximum regret best item interval shortlist selecting several alternatives choose best in set minimize regret sorted upper bound"
+   ],
+   "secondComparison": [
+    {
+     "id": 26,
+     "title": "On Solving Coverage Problems in a Wireless Sensor Network Using Voronoi Diagrams",
+     "url": "https://www1.se.cuhk.edu.hk/~manchoso/papers/cover-wine05.pdf"
+    },
+    {
+     "id": 26,
+     "title": "Regret-based Optimal Recommendation Sets in Conversational Recommender Systems",
+     "url": "https://www.cs.toronto.edu/~cebly/Papers/Viappiani_Boutilier_recsys09.pdf"
+    }
+   ],
+   "comparisonBasis": "Author-hosted PDFs, coverage on a region and set recommendations. No claim that minimax regret or arrangements are new.",
+   "discovery": {
+    "question": "Evaluate potential algorithmic novelty for sports facility data analysis. Look for prior results on (1) adaptivity gaps in two-check probing of weighted ORs with known marginals and unknown dependence, including worst-case expected value, (2) identifying critical pairs of facilities for residents with uncertain locations via disk coverage and minimax regret sets, and (3) optimal information discovery for joint proportions when estimating at least two of three events from marginals.",
+    "keywords": [
+     "adaptivity gap",
+     "Stochastic Boolean Function Evaluation",
+     "Correlation Robust Stochastic Optimization",
+     "Facility Interdiction",
+     "k-Coverage",
+     "minimax regret",
+     "Optimal Information Discovery"
+    ],
+    "difficulty": 8
+   }
+  },
+  {
+   "id": 27,
+   "name": "Rajavuoro",
+   "queries": [
+    "cross boundary reciprocity sports facility spatial accessibility exchange capacity fairness uncertain location nearest points Voronoi urban services",
+    "uncertain location nearest neighbor query guaranteed dominance distance bisector voronoi disk uncertain demand points",
+    "guaranteed Voronoi diagram uncertainty disks guaranteed nearest neighbor moving object disk bisector always closer",
+    "uncertain Voronoi region maximal nearest neighbor guaranteed Voronoi diagrams uncertain sites author abstract"
+   ],
+   "workingName": "\"Rajavuoro\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 27,
+    "q": "\"Voronoi\" \"accessibility\"",
+    "scope": null,
+    "match": [
+     "Carlospb8/travel-time-voronoi",
+     "paulinatrif/Network-Voronoi-Diagrams-for-Pedestrian-Paths-and-Roads-in-Greater-Boston",
+     "Namuun-Bal/Rural-education-accessibility-in-Mongolia",
+     "massylll/Algerian-GIS-Data-Acquisition-and-Analysis",
+     "Marie-Lou-Leroy/Smart-City-Shanghai"
+    ]
+   },
+   "addedComparator": {
+    "id": 27,
+    "title": "Guaranteed Voronoi Diagrams of Uncertain Sites",
+    "url": "https://www.cs.ubc.ca/tr/2008/tr-2008-17"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": []
+  },
+  {
+   "id": 28,
+   "name": "Lajilenkki",
+   "queries": [
+    "trip planning query multiple categories nearest neighbor uncertain start point disk guaranteed route spatial query collective location uncertainty",
+    "spatial route planning query uncertainty point ellipses safe regions continuous optimal sequence optimal route queries points of interest",
+    "Trip Planning Queries in Spatial Databases Li Cheng category POI shortest round trip ellipse region routes",
+    "Li Cheng Trip planning queries spatial databases 2005 two categories query return knn DOI"
+   ],
+   "workingName": "\"Lajilenkki\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 28,
+    "q": "\"trip planning query\"",
+    "scope": null,
+    "match": [
+     "ggszk/tpq-sample-database",
+     "ggszk/neo4j-train-route-sample",
+     "martinjurran/neo4j-train-route-sample"
+    ]
+   },
+   "addedComparator": {
+    "id": 28,
+    "title": "On Trip Planning Queries in Spatial Databases",
+    "url": "https://users.cs.utah.edu/~lifeifei/tpq.html"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": []
+  },
+  {
+   "id": 29,
+   "name": "Maksuaukko",
+   "queries": [
+    "adaptive submodular object discovery worst case information gain exact budget two step binary stochastic Boolean coverage tests",
+    "decision tree adaptive test selection missing binary labels group disjunction maximum coverage adaptivity gap stochastic information",
+    "minimax decision tree adaptive worst case stochastic coverage adaptivity gap all negative Boolean unknown crowdsourcing",
+    "worst case adaptive submodular cover nonadaptive vs adaptive budget max coverage inspection paper"
+   ],
+   "workingName": "\"Maksuaukko\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 29,
+    "q": "\"adaptive submodular\"",
+    "scope": null,
+    "match": [
+     "fujiik/stream_adaptive_submodular",
+     "xifezhao/TurnFocus",
+     "chpyang0229/stream_adaptive_submodular"
+    ]
+   },
+   "addedComparator": {
+    "id": 29,
+    "title": "Worst-Case Adaptive Submodular Cover",
+    "url": "https://arxiv.org/abs/2210.13694"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "adaptive inspections fixed budget two probes dependence distributionally robust stochastic Boolean function evaluation ambiguity correlations expected benefit availability network information value",
+    "sharp adaptivity gap sequential inspection two tests OR dependent variables marginals value information coverage decisions worst case optimal correlated Bernoulli",
+    "distributionally robust submodular maximization marginal probabilities correlation gap comonotonic correlation robust facility location testing distribution-free",
+    "\"adaptivity gap\" two probes hypothesis verification expected fraction resolved robust correlations stochastic probing max coverage heterogeneous dependent fixed budget 2",
+    "\"adaptive\" \"Boolean\" maximum satisfaction limited budget querying unresolved weighted expected first choice correlations Boolean evaluation active classification exact bound adaptivity gap",
+    "\"adaptivity gap\" submodular two items budget adaptive 5/4 coverage probing 1.25 bound max coverage",
+    "adaptive vs nonadaptive probing \"5/4\" \"adaptivity gap\" coverage probing two query items k = 2 maximizing target coverage disjunctions",
+    "\"adaptivity gap\" \"1.25\" coverage stochastic maximum coverage budget 2 adaptivity gap tight k=2",
+    "adaptive or-of-bits inspection weighted OR boolean queries partial evaluation maximization adaptive correlated arbitrary marginal Bernoulli fixed budget probing 2",
+    "budgeted maximum coverage \"adaptivity gap\" stochastic coverage two probes boolean k = 2 e/(e-1) uncertain availability partial weighted \"evaluation\" maximum resolution OR",
+    "\"adaptive\" limited budget \"partial evaluation\" Boolean queries number of predicates maximization resolving disjunctions weighted OR stochastic probe utility partial proofs \"budget\" adaptivity gap",
+    "\"adaptive\" \"budget\" stochastic max coverage tight adaptivity gap k small 2 homogeneous Bernoulli resolution expected set cover probing"
+   ],
+   "secondComparison": [
+    {
+     "id": 29,
+     "title": "Correlation Robust Stochastic Optimization",
+     "url": "https://arxiv.org/abs/0902.1792"
+    },
+    {
+     "id": 29,
+     "title": "Trading off Worst and Expected Cost in Decision Tree Problems and a Value Dependent Model",
+     "url": "https://arxiv.org/abs/1406.3655"
+    }
+   ],
+   "comparisonBasis": "arXiv abstracts and retrieved article text for 0902.1792, 2208.03810 and 1406.3655. Fixed-budget resolution of many predicates differs from minimising evaluation cost.",
+   "discovery": {
+    "question": "Evaluate potential algorithmic novelty for sports facility data analysis. Look for prior results on (1) adaptivity gaps in two-check probing of weighted ORs with known marginals and unknown dependence, including worst-case expected value, (2) identifying critical pairs of facilities for residents with uncertain locations via disk coverage and minimax regret sets, and (3) optimal information discovery for joint proportions when estimating at least two of three events from marginals.",
+    "keywords": [
+     "adaptivity gap",
+     "Stochastic Boolean Function Evaluation",
+     "Correlation Robust Stochastic Optimization",
+     "Facility Interdiction",
+     "k-Coverage",
+     "minimax regret",
+     "Optimal Information Discovery"
+    ],
+    "difficulty": 8
+   },
+   "pdfQuestions": [
+    "Which quantity is optimized and how are adaptivity or correlation gaps defined?",
+    "Which restrictions, results or bounds apply to probing exactly two unknown items in order to maximize the weight of OR predicates resolved with a fixed budget? Give specific theorem numbers where present."
+   ],
+   "ancillary": {
+    "catalogue": "alphaXiv",
+    "records": [
+     "2208.03810",
+     "0902.1792",
+     "2507.05877",
+     "1406.3655",
+     "2601.06723",
+     "2611.02739",
+     "2609.37489"
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "name": "Tuntisiirto",
+   "queries": [
+    "one dimensional optimal partial transport matching intervals time series maximum matched mass tolerance Wasserstein infinity quantile",
+    "two-pointer matching sorted spike trains temporal tolerance maximum matching STTC time series event coincidence optimal transport",
+    "circular histograms matching Earth mover distance circular optimal transport circular histogram Delon",
+    "transportation distances on the circle histogram circular earth mover distance optimal Delon Rabin Gousseau arxiv"
+   ],
+   "workingName": "\"Tuntisiirto\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 30,
+    "q": "\"spike train\" \"matching\"",
+    "scope": null,
+    "match": []
+   },
+   "addedComparator": {
+    "id": 30,
+    "title": "Transportation Distances on the Circle and Applications",
+    "url": "https://arxiv.org/abs/0906.5499"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "optimal transport uncertain histogram interval mass partial matched mass robust marginal ambiguity histograms coarsened bins adversarial minmax network flows independent capacities",
+    "maximum flow uncertain sink capacities best worst interval demands fixed total moving window interdiction distributionally robust transportation time series bilateral P-box",
+    "Wasserstein infinity one dimensional Wasserstein circle Hall maximum partial transport interval condition contiguous arcs minimum tolerance Kolmogorov horizontal distance",
+    "uncertainty interval transportation problem demands correlated sum constrained worst optimal solution transportation problem polytope cut bipartite graph",
+    "robust matching with uncertain demand bipartite flow \"Hall\" budgeted uncertainty hospitals supply network design Fenchel cardinality minimum coverage",
+    "uncertain demand robust facility coverage adjustable robust network design Hall conditions bipartite intervals single commodity worst case max flow",
+    "\"Flexibility Design\" worst-case flow performance uncertain demand Jordan Graves cycle Hall sets Chou maximum flow demand uncertainty min cut",
+    "\"Worst-Case\" \"Process Flexibility\" demand uncertainty long chain maximum flow symmetric set subset neighborhoods Hall criteria",
+    "bipartite demand matching max flow uncertain marginals worst-case gap approximating Chou \"process flexibility\" maximum sales allocation long chain",
+    "partial optimal transport perturbation W infinity worst case over two distributions adversarial matching Prokhorov metric robust lower bound one dimensional data",
+    "adversarial optimal transport local budget class-conditional perturbations partial transport lower upper bounds max-flow Strassen dual neighborhood expansion distributions attacks",
+    "worst-case maximal coupling perturbing both distributions probability boxes Prokhorov horizontal distance interval censored one-dimensional histograms matching networks uncertainty",
+    "uncertain point sets matching bottleneck partial worst case geometric bipartite matching imprecise points 1D best worst intervals maximum size Hausdorff under uncertainty line",
+    "imprecise points bottleneck matching worst-case on the line interval realization maximizes bottleneck matching stochastic positions red blue matching radius size",
+    "minimum maximum matching size uncertainty bipartite matching adversarial imprecise vertices line intervals fixed radius realization adversarial points geometric matching combinatorial optimization",
+    "optimal transport robust matching on a line uncertainty incomplete data imprecise distributions worst cost W infinity perturbations minimum parities full displacement L-infinity worst-case both marginals intervals",
+    "worst case matching bipartite graph interval input robust Hall discrepancy max flow uncertain unit disk bipartite graph transportation Wasserstein contract dilation erosion set worst possible perturbation",
+    "Lévy Prokhorov distance time series partial couplings tolerance epsilon horizontal vertical discrepancy histogram thickening sets matching radius Strassen",
+    "site:projecteuclid.org \"The existence of probability measures with given marginals\" Strassen 1965 doi probability",
+    "\"10.1007/s00440-005-0453-4\" Strassen title \"Prohorov\"",
+    "\"Strassen’s Theorem\" \"marginals\" neighborhood coupling epsilon delta extension theorem inequalities finite probability measure theorem pdf lecture notes Strassen MIT Strassen coupling lecture notes 18.175"
+   ],
+   "conditionalReview": [
+    {
+     "title": "Worst-Case Analysis of Process Flexibility Designs",
+     "url": "https://doi.org/10.1287/opre.2014.1334",
+     "scope": "journal abstract (https://ideas.repec.org/a/inm/oropre/v63y2015i1p166-185.html) and working paper excerpts",
+     "difference": "Worst-case performance with uncertain demand via cut sets. The implementation uses local shifts on both hourly profiles and an interval gap decomposition."
+    },
+    {
+     "title": "Partial Stochastic Dominance",
+     "url": "https://faculty-research.ipag.edu/wp-content/uploads/recherche/WP/IPAG_WP_2014_403.pdf",
+     "scope": "working paper, Theorem 7.1, p. 19 of paper, PDF page 20",
+     "difference": "Strassen coupling criterion for fixed marginals. The application adds independent movements of a limited share per hour on both sides."
+    },
+    {
+     "title": "Lower Bounds on Adversarial Robustness from Optimal Transport",
+     "url": "https://arxiv.org/abs/1909.12272",
+     "scope": "arXiv abstract and proceedings PDF excerpts",
+     "difference": "Class distributions with neighbourhood perturbations provide a related transport framework. The practical task here is the extremal timing match of two aggregate profiles."
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Sohjojälki",
+   "queries": [
+    "bicycle traffic Helsinki snow depth persistence lag snowfall winter cycling counts distributed lag temperature cycling commuting",
+    "road snowmelt degree-day snowpack antecedent snow memory index weather lag winter bike ridership",
+    "bicycle winter cycling snow lag two days effect bicycle counts immediate lagged duration snow ridership Montreal Oslo data snow depth model access",
+    "Weather or not to cycle analyses climate snow bicycle winter weather lag Scandinavian cycling"
+   ],
+   "workingName": "\"Sohjojälki\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 31,
+    "q": "\"bicycle\" \"weather\" \"prediction\"",
+    "scope": null,
+    "match": [
+     "GonzaloGG91/bicycle-predictions",
+     "shrinath305/Bicycle-prediction",
+     "Alanperry1/Bicycle-demand-prediction",
+     "molayariasad/bicycle_users_prediction",
+     "EitanBakirov/bicycle-rental-demand-prediction"
+    ]
+   },
+   "addedComparator": {
+    "id": 31,
+    "title": "Weather or Not to Cycle: Temporal Trends and Impact of Weather on Cycling in an Urban Environment",
+    "url": "https://journals.sagepub.com/doi/10.3141/2247-06"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "Oulu pyörälaskurit avoin data pyöräily päiväkohtaiset laskurit Oulu mittauspisteet rajapinta csv tampere liikennemäärät pyöräily laskurit vuosittain 2022 2025 weather Jyväskylä",
+    "site:avoindata.suomi.fi pyöräliikenteen laskurit pyöräily avoin data Tampere Oulu Espoo Liikennemäärät automaattiset laskuri",
+    "site:data.tampere.fi polkupyörälaskurit vuorokausi pyöräily määrät rajapinta laskimet",
+    "Oulu pyöräily laskurit tilastot avoin rajapinta pyöräily päivittäiset määrät csv Oulun liikenne Oulun kaupunki eco counter API liikennedata Oulu pyöräliikenne github",
+    "site:data.ouka.fi kävely pyöräily pyöräilijämäärät liikennemäärät päivittäin laskin pyörät",
+    "site:github.com pyöräily Oulu bicycle counts daily city cycling data winters Finland Oulu eco counter käpy data portal",
+    "open data Canada Montreal bicycle counts 2023 2024 2025 vélo comptage open data annuel csv Montreal piste cyclable station",
+    "api meteo Canada historical daily climate Montreal snow on ground csv 2021 2022 2023 2024 2025 weather gcc climate daily geomet MONTREAL TRUDEAU",
+    "Oulunliikenne eco counters API url OuluFinland hourly /proxy/ city open data statistics daily Oulu traffic sql data csv public feed api",
+    "site:suomi.fi pyöräliikenne laskurit vuorokausi lataus liikenteen seuranta Oulu Lahti Eco-Counter uv data Jyväskylä",
+    "site:oulunliikenne.fi avoin data pyöräily apigateway export tietolähteet pyöräily eco counter rajapinta",
+    "site:donnees.montreal.ca comptage vélo pistes cyclables .csv 2025 comptage vélo 2024 2023 licence",
+    "site:statistique.quebec.ca Montreal comptage des vélos sur les pistes cyclables 2024 vélo comptage 2024",
+    "site:donneesquebec.ca/recherche/dataset/vmtl-velos-comptage csv eco-compteur Montreal vélos comptage sur les pistes cyclables 2024",
+    "site:donnees.montreal.ca \"Comptage\" velos-comptage Eco-Compteur Montréal archive 2022 download csv"
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Paluukaiku",
+   "queries": [
+    "bike sharing return journey inference same day aggregate origin destination flows commuting reciprocal flows OD permutations",
+    "common part of commuters CPC histogram intersection mobility permutation time series bike return flows weekday",
+    "common part of commuters CPC definition commuting flows minimum metric Lenormand spatial interaction arxiv",
+    "permutations exchangeability blocks repeated measures multilevel block permutation Winkler exact permutation restrictions"
+   ],
+   "workingName": "\"Paluukaiku\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 32,
+    "q": "\"bike sharing\" \"commuting\"",
+    "scope": null,
+    "match": [
+     "jiff3/will-there-be-a-bike",
+     "AnujM09/Seoul-Bike-Sharing-Demand-Prediction",
+     "1936196484leex-cloud/bike-sharing-analysis",
+     "balajiprime/Yulu-Bike-Sharing",
+     "soumya1999rta/Bike_Sharing_Demand_Prediction"
+    ]
+   },
+   "addedComparator": {
+    "id": 32,
+    "title": "Permutation inference for the general linear model",
+    "url": "https://doi.org/10.1016/j.neuroimage.2014.01.060"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": []
+  },
+  {
+   "id": 33,
+   "name": "Kiertovara",
+   "queries": [
+    "bike sharing worst case inventory station initial stock delayed return bicycles uncertainty interval scheduling robust stockout turnaround time",
+    "robust optimization budget uncertainty inventory lead times safety stock Bertsimas Sim resource scheduling",
+    "bounds initial stock cumulative bike-sharing station capacity feasibility repositioning bike flows inventory minimum impact of delay bike stations",
+    "bike sharing system initial fill level bike repositioning inventory station intervals minimum initial bikes station service level optimization paper"
+   ],
+   "workingName": "\"Kiertovara\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 33,
+    "q": "\"bike sharing\" \"inventory\"",
+    "scope": null,
+    "match": [
+     "DanieleGammelli/variational-poisson-rnn",
+     "rishi-kumar0208/divvy-bike-rebalancing",
+     "varunsingh2695/Lyft-Bike-Sharing-inventory-analysis-and-forecasting",
+     "sid-1698/dcBikeShare",
+     "yimingwang820/citibike-rebalancing-optimization"
+    ]
+   },
+   "addedComparator": {
+    "id": 33,
+    "title": "Inventory rebalancing and vehicle routing in bike sharing systems",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377221716306658"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": []
+  },
+  {
+   "id": 34,
+   "name": "Ikäviive",
+   "queries": [
+    "longitudinal primary physical fitness aggregate pseudo panel school districts repeated cross sections school cohort fifth eighth grade Move Finland predictive analysis",
+    "school level aggregate prediction relevant cohorts school achievement autoregression pseudo panels lagged grade group ecological cohort Finland Move physical functional capacity",
+    "pseudo panel cohorts dynamics estimator Verbeek Vella dynamic cohorts individual fixed repeated cross sections growth grade level cross cohort effects education",
+    "estimating dynamic models repeated cross sections Verbeek Vella synthetic cohort pseudopanel limitations"
+   ],
+   "workingName": "\"Ikäviive\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 34,
+    "q": "\"pseudo-panel\" regression",
+    "scope": null,
+    "match": []
+   },
+   "addedComparator": {
+    "id": 34,
+    "title": "Estimating dynamic models from repeated cross-sections",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0304407604001393"
+   },
+   "reviewBasis": "publisher-indexed record, abstract or bibliographic metadata",
+   "extra_queries": []
+  },
+  {
+   "id": 35,
+   "name": "Peittoraja",
+   "queries": [
+    "Manski bounds mean change incomplete panel outcomes missing baseline bounded change tipping point partial identification",
+    "tipping point sensitivity missing outcomes minimal number subjects overturn conclusion fragility index missing continuous data",
+    "tipping point bounds continuous outcome missing data sensitivity intervals delta adjustment distribution-free missing at random paper bounds mean",
+    "missing data bounds Manski Lipschitz robust violations smoothness bounded changes time Rambachan Roth sensitivity analyses parallel trends"
+   ],
+   "workingName": "\"Peittoraja\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 35,
+    "q": "\"partial identification\" missing",
+    "scope": null,
+    "match": [
+     "mleyvaz/piqca",
+     "haruki00430/ndb-known-censoring-dental-oral",
+     "danieldalygrafstein/partial-id-nonignorable-instrument"
+    ]
+   },
+   "addedComparator": {
+    "id": 35,
+    "title": "A More Credible Approach to Parallel Trends",
+    "url": "https://www.jonathandroth.com/assets/files/HonestParallelTrends_Main.pdf"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": []
+  },
+  {
+   "id": 36,
+   "name": "Kyselykolmio",
+   "queries": [
+    "tight bounds probability majority two out of three events partial information bivariate intersections selected joint probability bounds k-out-of-n marginal LP",
+    "optimal query minimax partial identification sharp bounds incomplete contingency table joint marginal disclosure survey design information width",
+    "linear programming probability bounds sharp Hailperin probability of a Boolean function classical problem partial pairwise intersections majority known probabilities",
+    "Hailperin best possible inequalities probability of logical function of events pdf 1965 probability bounds"
+   ],
+   "workingName": "\"Kyselykolmio\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 36,
+    "q": "\"probability bounds\" \"events\"",
+    "scope": null,
+    "match": []
+   },
+   "addedComparator": {
+    "id": 36,
+    "title": "Best Possible Inequalities for the Probability of a Logical Function of Events",
+    "url": "https://doi.org/10.1080/00029890.1965.11970533"
+   },
+   "reviewBasis": "publisher-indexed record, abstract or bibliographic metadata",
+   "extra_queries": [
+    "probability of at least two of three events partial information bivariate intersections marginal bounds best additional pair query design optimal information disclosure",
+    "Fréchet bounds k-out-of-n at least two events probability bounds pairwise intersections marginals optimal additional information broadest intersection",
+    "sharp bounds probability at least two of three events partial information interval-valued probabilities marginal pair correlations boolean programming Hailperin probability bounding",
+    "optimal additional marginal disclosure contingency table sharp bounds interval rounded probabilities Fréchet cuts probability bounds partial intersections",
+    "convex hull Boolean quadric polytope facets marginal polytope binary variables 3 all pairwise marginals marginal problem correlation inequalities",
+    "Minkowski sum of a polytope and a box facets common refinement normal fan zonotope polytope support sum theorem",
+    "partial probability information intervals marginal bounds k out of n system reliability sharp Prékopa linear programming",
+    "optimal experimental design partial identification minimax width bounds value of information extra data moments additional survey information identification region Manski",
+    "Frechet bounds k out of n probability system reliability choose additional known pairwise intersections optimal design probability bounds partial information acquisition value upper lower",
+    "partial identification optimal data collection additional information sharp bounds choice questions marginal distributions survey decision theory missing data minimax regret",
+    "query selection probability bounds shrink interval uncertainty partial order adaptive robust optimization pairwise marginal table value of information conditional quantification",
+    "\"minimax\" \"data collection\" partial identification Manski optimal missing information survey items choice data acquisition research design cost",
+    "\"information acquisition\" \"partial identification\" survey experiments optimal sample design value of information identification region sharp bounds partial data marginal rates",
+    "\"value of information\" robust optimization decision dependent information discovery partial observability multistage uncertainty sets inspection queries Vayanos",
+    "\"optimal\" \"pairwise\" probability bounds optimal data collection boolean events probability bounding problem joint forecast interval partial correlations Prékopa",
+    "\"2-out-of-3\" \"pairwise\" exact bounds reliability \"partial information\" Frechet two probabilities known sharp majority bounds",
+    "\"at least two\" \"probability\" \"pair\" marginal bounds select which intersection revealed optimisation partial identification minimax interval three events",
+    "\"Fréchet\" \"width\" \"which pair\" partial identification interval width collection of information item selection optimal experimental design binary variables joint probability logical functions",
+    "\"worst-case\" \"probability bounds\" \"information acquisition\" unknown correlations binary random variables marginal probability majority three events queries",
+    "\"active learning\" \"bounds\" elicitation optimal second order probabilities Fréchet optimal joint distribution reliability k-out-of-n worst-case dependence width",
+    "\"Easy and optimal queries to reduce set uncertainty\" stochastic worst-case length authors information elicitation interval exact linear combination",
+    "\"minimax\" \"information\" Frechet bounds reliability partial identification two out of three logical event pairwise reliability known marginals sharp bounds",
+    "\"probability bounds\" \"2-out-of-3\" \"pairwise\" tight intersection reliability exact probability at least two majority",
+    "\"optimal queries\" minimize output uncertainty binary logical functions optimal experimental design intersection probability bounds Fréchet upper lower arithmetic sum",
+    "bounds for k out of n event knowing univariate marginals and one bivariate probability improved probability bounds conditional dependence systems reliability optimization",
+    "sharp probability bounds Boolean functions three events partial information value of information pair selection interval estimator maximax width survey design Fréchet bounds"
+   ],
+   "decision_design_comparators": [
+    {
+     "id": 36,
+     "title": "Minimax-regret sample design in anticipation of missing data, with application to panel data",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0304407620304000",
+     "review": "publisher-indexed abstract and metadata"
+    },
+    {
+     "id": 36,
+     "title": "Exact and Approximate Schemes for Robust Optimization Problems with Decision Dependent Information Discovery",
+     "url": "https://optimization-online.org/wp-content/uploads/2021/07/8515.pdf",
+     "review": "full working paper, abstract and model structure"
+    },
+    {
+     "id": 36,
+     "title": "Optimal Information Discovery in Correlated Environments: Measuring the Value of Information",
+     "url": "https://optimization-online.org/2026/11/optimal-information-discovery-in-correlated-environments-measuring-the-value-of-information/",
+     "review": "working-paper catalogue and abstract"
+    },
+    {
+     "id": 36,
+     "title": "Easy and optimal queries to reduce set uncertainty",
+     "url": "https://doi.org/10.1016/j.ejor.2016.06.038",
+     "review": "RePEc abstract, publisher-indexed methods and metadata. One expert and threshold or pairwise comparison questions. This is a comparator for the minimax objective, not a proof of novelty of the bound.",
+     "record": "https://ideas.repec.org/a/eee/ejores/v256y2017i2p592-604.html"
+    }
+   ],
+   "decision_design_date": "2026-12-30"
+  },
+  {
+   "id": 37,
+   "name": "Vastapari",
+   "queries": [
+    "optimal order preserving time caliper one-to-one matching in time series sensitivity analysis outcomes range over optimal matching bounds causal inference",
+    "match bounds uncertainty choice of matching equal size causal effect Morucci Rudin sports ranking common opponents",
+    "matching bounds researcher degrees freedom causal inference Morucci Rudin arbitrary matching algorithms all possible matches treatment bounds",
+    "Matching bounds Marco Morucci how choice matching algorithm estimates matching bounds paper DOI"
+   ],
+   "workingName": "\"Vastapari\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 37,
+    "q": "\"matching bounds\" causal",
+    "scope": null,
+    "match": []
+   },
+   "addedComparator": {
+    "id": 37,
+    "title": "Matching Bounds: How Choice of Matching Algorithm Impacts Treatment Effects Estimates and What to Do about It",
+    "url": "https://arxiv.org/abs/2009.02776"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": []
+  },
+  {
+   "id": 38,
+   "name": "Tasoitusikkuna",
+   "queries": [
+    "soccer scoring conditional permutation null model exchangeability team goal ordering scoring times equalizing goals match football abstract",
+    "football momentum probability next goal conditioned final score goal order permutation tests equalizer random time sequence",
+    "soccer scoring goals football random permutation order timing conditional null model permutations probabilities random walk lead changes Heuer",
+    "Heuer Rubner Soccer scoring Poisson process conditional scoring rates previous goal independent score arxiv"
+   ],
+   "workingName": "\"Tasoitusikkuna\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 38,
+    "q": "\"football\" \"momentum\" goals",
+    "scope": null,
+    "match": [
+     "cyyyp100/Football_Analytics",
+     "Vext-Code/IT-IS-FOOTBALL-NOT-SOCCER",
+     "KingDayveed357/beyond-the-replay",
+     "Ola-Joshua/ROMEnglish-Premier-League-2024-2025-season-Review",
+     "yyashhp/Soccer-Data-Statistical-Analysis"
+    ]
+   },
+   "addedComparator": {
+    "id": 38,
+    "title": "Soccer: is scoring goals a predictable Poissonian process?",
+    "url": "https://arxiv.org/abs/1002.0797"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": []
+  },
+  {
+   "id": 39,
+   "name": "Leimavarjo",
+   "queries": [
+    "orienteering split time analysis error adjacent opposite sign split punch poor electronic timing errors robust residual missing intermediate times",
+    "detect time shift adjacent split timing errors endurance sport anomalies cancellation timestamp outliers negative paired robust",
+    "sports timing anomaly split times outlier paired times statistical orienteering performance errors model forest statistics Split orienteering performance time analysis",
+    "orienteering results splits analysing detecting mistakes errors orienteering performance analysing split times model race pace attackpoint Winsplits time losses O-Splits Gounaris thesis"
+   ],
+   "workingName": "\"Leimavarjo\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 39,
+    "q": "\"orienteering\" \"analysis\"",
+    "scope": null,
+    "match": [
+     "LukeWoodward/SplitsBrowser",
+     "mikoro/orientview",
+     "objorke/indoor-o-route-analysis",
+     "KiK0S/maps-analyzer",
+     "Jekblade/RouteAI"
+    ]
+   },
+   "addedComparator": {
+    "id": 39,
+    "title": "SplitsBrowser · Orienteering results analysis",
+    "url": "https://github.com/LukeWoodward/SplitsBrowser"
+   },
+   "reviewBasis": "repository description",
+   "extra_queries": [
+    "site:scikit-learn.org GradientBoostingClassifier logistic loss decision trees",
+    "site:arxiv.org gradient boosting learning to rank orienteering split time anomaly change point compensating GPS timing errors",
+    "path weighted matching cardinality constraint dynamic programming k maximum weight independent set path algorithm",
+    "active anomaly detection limited inspection budget non overlapping time series review alerts sport split times orienteering detect errors"
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Tahtipoimu",
+   "queries": [
+    "synchronized skating timing synchronization team movement leave one out median delay music choreography human pose synchronization error",
+    "group synchronization delays time series multivariate event synchrony median polish robust phase leader follower choreography timing reference",
+    "synchronization tapping ensemble performance timing asynchrony timing errors dyads and groups external reference beat interpersonal asynchrony metronome deviations",
+    "estimating clock offsets synchronization event timing sensors simultaneous events common reference time series wearable clock calibration offsets movement paper"
+   ],
+   "workingName": "\"Tahtipoimu\" urheilu tai liikunta algoritmi data ohjelmisto analyysi OR GitHub OR Zenodo",
+   "github": {
+    "id": 40,
+    "q": "\"group synchrony\" movement",
+    "scope": null,
+    "match": []
+   },
+   "addedComparator": {
+    "id": 40,
+    "title": "Accuracy of Marker Actions for the Offline Synchronization of Wearable Devices",
+    "url": "https://repositum.tuwien.at/bitstream/20.500.12708/226907/1/Kuegler%20Christoff%20-%202026%20-%20Accuracy%20of%20Marker%20Actions%20for%20the%20Offline...pdf"
+   },
+   "reviewBasis": "paper or abstract",
+   "extra_queries": [
+    "synchronised group tapping simultaneous drumming task data supplementary OSF dataset timing joint finger synchrony 4 groups Zenodo group tapping inter-tap onset milliseconds multisynchrony study",
+    "group sensorimotor synchronization tapping data group dyads 4 5 6 participants metronome group dynamical timing data CSV opensource Zenodo simulation human data open timing synchrony timing event timestamp OSF",
+    "research data ensemble timing onsets metronome annotated dataset musicians quartets timing group together annotated four musicians individual reference onset performance dataset expressive onsets string quartet score beats",
+    "synchronized skating team routine swimmers synchronization dataset group temporal markers beat trajectory human motion annotated time public dataset ensemble movements expected event dance volleyball synchronized diving skating time markers front",
+    "site:github.com timing synchronization finger tapping participants data csv sensorimotor interperson metronome group joint synchronization open dataset",
+    "site:zenodo.org rhythmic sensorimotor synchronisation synchronization tapping data group tapping rhythm task subjects tapping timing millisecond dataset csv metronome dataset",
+    "site:github.com \"tapping\" \"metronome\" tapping times synchronization data \"csv\" participants timing experiment public sensorimotor synchronization rhythmic behavior time registration",
+    "site:datadryad.org timing tapping synchronised sensorimotor synchronization musical beat timestamps group participant asynchronies CSV motor synchronization timing full taps experiment data",
+    "site:zenodo.org movement beat tracking annotated dance synchronization music dancer ground truth joint dance music events annotated datasets choreography rhythm team dancers times",
+    "rowing strokes crew synchrony dataset open data four rowers timing rowing data synchrony seats zenodo performance coordination rowing teams",
+    "site:figshare.com crew rowing coordination synchronization scull stroke timing data four rowers",
+    "site:github.com rowing power Crew synchronisation data strokes team rowing 4 rowing rowers dataset stroke lake sensors public timings catch angle boat synchronization",
+    "site:figshare.com \"tapping\" \"metronome\" tapping times timing task data stimuli participant data csv beat asynchron sensorimotor timing dataset multiple trials",
+    "site:github.com quartet group beat rhythmic synchronization tapping timing data metronome raw times tap onset timestamps rasmusab bayes timing",
+    "dataset motion synchronized walking treadmill metronome gait timing heel strike times stride event synchronization public open data csv time gait rhythm metronome timing interval group movement cues scientific research human",
+    "Killick Fearnhead Eckley 2012 Efficient detection changepoints optimal partitioning algorithm PELT paper arxiv",
+    "Bååth Madison 2012 \"The subjective difficulty\" slow beat pdf tapping data ICMPC",
+    "detection transient mean change monitoring multiple time series epidemic changes collective anomalies dynamic programming CAPA auto correlated outlier",
+    "time series covariance AR1 transient shifts unknown variance mean shift scan AR1 signal change epidemic mean series optimal gaussian penalty estimation baseline independent calibration interval serial correlation",
+    "subset multivariate collective contextual anomalies CAPA lag cross sectional epidemic multiple series subset affected likelihood Fisch Eckley Fearnhead original article",
+    "common change multivariate signals signal detection multisample sparsity mixture scan subset transient epidemic changes shared interval detection multivariate time series auto correlation"
+   ]
+  }
+ ],
+ "additionalDataSearches": [
+  {
+   "1": [
+    "liikunta-avustukset avoin data myönnetyt tukipäätökset urheiluseurat avustukset excel Turku Espoo Oulu Tampere 2024 liikunta",
+    "liikuntaseurojen toiminta-avustus tila-avustus excel jaetaan 2025 myönnetyt avustukset 2025 pdf kaupunki liikuntaseurojen avustukset",
+    "Suomen kaupungin avustukset avoin data tuet avustukset liikuntaseurat avoindata tiedostot espoo vantaa turku"
+   ],
+   "2": [
+    "Jyväskylä jalankulun pyöräilyn verkko avoin data WFS kevyenliikenteen väylät Digiroad Jyväskylä liikenneverkko shapefile",
+    "Geofabrik Jyväskylä Finland free download OSM city extracts Jyväskylä OpenStreetMap PBF Finland bbbike",
+    "Digiroad open data Keski Suomi download ZIP TieLinkki https lataus 2025 ESRI viiteaineisto väylävirasto"
+   ],
+   "3": [
+    "OpenStreetMap extract Finland Central Finland pbf Jyväskylä public open download Geofabrik OSM mapzen humanitarian urban Finland file",
+    "suomi avoin data kävijämäärät liikuntapaikat uimahallit liikuntapalvelut päiväkohtaiset kävijämäärät csv Oulu Vantaa Jyväskylä Tampere Helsinki",
+    "site:avoindata.suomi.fi liikuntapalvelut kävijämäärät uimahallien liikuntapaikkojen käyttö vuorot varauslista"
+   ],
+   "4": [
+    "site:github.com openfootball finland Veikkausliiga club results open source Finland goals minutes github",
+    "suunnistus väliajat harjoitusaineisto avoin data orienteering split times dataset research CC BY on Zenodo",
+    "synchronized movement dance time event synchrony group annotated beat dataset open videos multi performance Zenodo synchronisation movement motion group time stamps"
+   ],
+   "5": [
+    "site:dev.hsl.fi citybikes od-trips 2022 2023 HSL kaupunkipyörät open data 2022",
+    "Avoin data pyörälaskurit vuorokausi Oulu Tampere Espoo liikennetiedot pyora CSV automatic counts 2024",
+    "THL avoin data yhden kysymyksen ristiintaulukointi Kouluterveyskysely terveysliikunta uni yksinäisyys ristiintaulukointi yhteiset vastaajat"
+   ]
+  },
+  {
+   "21": [
+    "site:paatokset.hel.fi toiminta-avustus tilankäyttöavustus helsinki avustukset 2026 liite päätös myönnetyt summat liikuntaseuroille",
+    "liikuntaseurojen myönnetyt toiminta-avustukset ja tilavuokra-avustukset 2024 2025 yhteensä pdf yhdistys kaupunki myönnetty toiminta-avustus tilankäyttöavustus -helsinki -hel.fi",
+    "site:avoindata.suomi.fi avustukset myönnetyt avustukset Turku Jyväskylä Tampere Vantaa avustukset avustuslajeittain"
+   ],
+   "24": [
+    "avoindata vuorovaraukset liikuntapaikat Helsinki Oulu koulujen liikuntasalit timmi open data bookings sports facilities court hourly reservations sports centre open government data utilization times CSV",
+    "site:data.gov.uk open data sport leisure bookings sports slots historical bookings by hour pitch reservations open data sports spaces Toronto time occupancy permits"
+   ],
+   "25": [
+    "Zenodo physical activity classes exercise attendance open access fitness training class attendance group dataset fitness exercise visits per session attendance exercise gym total CC BY attendance physical education",
+    "open dataset group class fitness group visits number registered attended fitness gym training exercise classes attendance group weekly exercise fitness class csv data open bookings classes participation",
+    "site:data.gov.au gym class attendance group fitness sessions participation recreation sports facilities visits csv class size exercise classes open data numbers"
+   ],
+   "36": [
+    "open access sample physical activity sleep survey loneliness public use healthy data YRBS sleep hours physical activity loneliness data CDC 2023 combined dataset SPSS variable Q sleep hours lonely public use physical activity survey",
+    "site:who.int GSHS Microdata download loneliness physical activity sleep student GSHS public files",
+    "site:cdc.gov 2023 national youth risk behavior sleep active physical activity mental health sadness hopelessness data ascii race age variables 2023 file format download"
+   ],
+   "39": [
+    "site:zenodo.org orienteering results splits time between controls orienteering competition database orienteering datasets punching split times data split orienteers CC BY",
+    "site:figshare.com orienteering split times dataset control orienteering race GPS split data competitors race times riddle",
+    "site:github.com orienteering splits data sample results orienteering dataset license splits file IOF orienteering example samples public domain"
+   ],
+   "40": [
+    "dataset group synchronization timing asynchrony group onset timing synchronization task finger tapping group public CC0 experimental group leader feedback synchronized tapping ms zenodo",
+    "site:osf.io group synchronization tapping collective taps tapping times groups dyads experimental sensorimotor timing data csv",
+    "site:zenodo.org joint action ensemble synchronisation dataset string quartet ground truth onsets data timing annotated onsets music ensemble classical"
+   ]
+  },
+  {
+   "25": [
+    "open data \"attendance\" \"class\" gym exercise classes registered total participants fitness sports group gym participation data by date \"gym\" open data fitness center group class signups",
+    "physiotherapy exercise classes attendance session attendance number of participants open data class gym session weekday class attendance zenodo group anonymous \"data availability\"",
+    "site:openactive.io leisure centre fitness class historical session attendance MoveGB anonymised bookings open data sports class sessions rights attendance OpenActive data archive"
+   ],
+   "39": [
+    "site:pmc.ncbi.nlm.nih.gov orienteering \"split times\" data availability split time results supplementary race times Zenodo",
+    "\"orienteering\" \"split times\" data supplementary split times PLOS example running orienteering raw splits availability GitHub",
+    "site:github.com \"orienteering\" split results \"data\" sports competition split time analysis example data orienteering championship dataset",
+    "site:rg2stats.uk or site:map.o-ringen.se split times license British orienteering RouteGadget results split files Datasets example open license"
+   ],
+   "40": [
+    "\"onset times\" string quartet timing dataset CC-BY Music synchronization four ensemble onsets expressive timing team dataset data repository quartet Schubert music performance dataset",
+    "\"event\" \"tapping\" synchrony group experiment dataset public data supplementary finger tapping times data human groups data doi pairs groups drumming dataset timing metronome",
+    "\"synchrony\" \"dyads\" tapping dataset OSF Zenodo timing synchronization metronome groups \"tapping data\" data files synchronized rowers supplementary data"
+   ]
+  }
+ ]
+}

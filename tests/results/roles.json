@@ -1,0 +1,254 @@
+{
+  "node": "v20.7.0",
+  "n": 24,
+  "proposal": 1.3188,
+  "recompute": 20.55025,
+  "speedup": 15.582537154989383,
+  "checked": 6016,
+  "fixes": 78,
+  "rareFixes": 53,
+  "more": 3,
+  "less": 0,
+  "stats": [
+    {
+      "seed": 7540,
+      "exactMs": 4.1886,
+      "recomputeMs": 23.0172,
+      "candidates": 258,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 1,
+      "rareWorst": 1
+    },
+    {
+      "seed": 7541,
+      "exactMs": 1.8127,
+      "recomputeMs": 20.695,
+      "candidates": 249,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7542,
+      "exactMs": 2.278,
+      "recomputeMs": 29.957,
+      "candidates": 252,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7543,
+      "exactMs": 3.5304,
+      "recomputeMs": 21.4212,
+      "candidates": 256,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7544,
+      "exactMs": 1.1859,
+      "recomputeMs": 20.4227,
+      "candidates": 247,
+      "fixed": 0,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7545,
+      "exactMs": 1.4961,
+      "recomputeMs": 22.0888,
+      "candidates": 254,
+      "fixed": 0,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7546,
+      "exactMs": 2.0945,
+      "recomputeMs": 28.2355,
+      "candidates": 249,
+      "fixed": 5,
+      "rareFixed": 5,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7547,
+      "exactMs": 1.4326,
+      "recomputeMs": 24.3234,
+      "candidates": 252,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7548,
+      "exactMs": 0.7917,
+      "recomputeMs": 17.0463,
+      "candidates": 249,
+      "fixed": 0,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7549,
+      "exactMs": 1.8521,
+      "recomputeMs": 14.8462,
+      "candidates": 249,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7550,
+      "exactMs": 1.5673,
+      "recomputeMs": 24.1921,
+      "candidates": 244,
+      "fixed": 0,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7551,
+      "exactMs": 1.4266,
+      "recomputeMs": 20.0725,
+      "candidates": 256,
+      "fixed": 5,
+      "rareFixed": 5,
+      "worst": 1,
+      "rareWorst": 1
+    },
+    {
+      "seed": 7552,
+      "exactMs": 1.211,
+      "recomputeMs": 16.7544,
+      "candidates": 253,
+      "fixed": 14,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 1
+    },
+    {
+      "seed": 7553,
+      "exactMs": 0.9299,
+      "recomputeMs": 19.4885,
+      "candidates": 257,
+      "fixed": 5,
+      "rareFixed": 5,
+      "worst": 1,
+      "rareWorst": 1
+    },
+    {
+      "seed": 7554,
+      "exactMs": 1.9249,
+      "recomputeMs": 15.8448,
+      "candidates": 250,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7555,
+      "exactMs": 1.8161,
+      "recomputeMs": 29.9642,
+      "candidates": 249,
+      "fixed": 2,
+      "rareFixed": 2,
+      "worst": 1,
+      "rareWorst": 1
+    },
+    {
+      "seed": 7556,
+      "exactMs": 1.1219,
+      "recomputeMs": 15.3089,
+      "candidates": 248,
+      "fixed": 6,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 1
+    },
+    {
+      "seed": 7557,
+      "exactMs": 1.1779,
+      "recomputeMs": 15.6425,
+      "candidates": 248,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7558,
+      "exactMs": 1.0039,
+      "recomputeMs": 20.6778,
+      "candidates": 250,
+      "fixed": 9,
+      "rareFixed": 9,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7559,
+      "exactMs": 1.162,
+      "recomputeMs": 16.0694,
+      "candidates": 252,
+      "fixed": 3,
+      "rareFixed": 3,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7560,
+      "exactMs": 0.6661,
+      "recomputeMs": 15.6915,
+      "candidates": 255,
+      "fixed": 0,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7561,
+      "exactMs": 0.7574,
+      "recomputeMs": 19.5567,
+      "candidates": 243,
+      "fixed": 0,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7562,
+      "exactMs": 0.8888,
+      "recomputeMs": 22.2664,
+      "candidates": 246,
+      "fixed": 0,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 0
+    },
+    {
+      "seed": 7563,
+      "exactMs": 1.004,
+      "recomputeMs": 22.8471,
+      "candidates": 250,
+      "fixed": 5,
+      "rareFixed": 0,
+      "worst": 0,
+      "rareWorst": 1
+    }
+  ]
+}

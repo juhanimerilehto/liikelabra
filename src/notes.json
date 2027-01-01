@@ -1,0 +1,1092 @@
+{
+ "sources": {
+  "hel": {
+   "name": "Helsingin kaupunki · Avustukset",
+   "url": "https://avoindata.suomi.fi/data/fi/dataset/helsingin-kaupungin-avustukset"
+  },
+  "lipas": {
+   "name": "Jyväskylän yliopisto · Lipas Liikuntapaikat.fi",
+   "url": "https://www.jyu.fi/fi/liikunta/yhteistyo/lipas-liikunnan-paikkatietojarjestelma/avoimet-rajapinnat-ja-ladattavat-lipas-aineistot"
+  },
+  "grid": {
+   "name": "Tilastokeskus · Väestöruutuaineisto 1 km 2025",
+   "url": "https://stat.fi/fi/palvelut/tilastodatapalvelut/paikkatietoaineistot/vaestoruutuaineisto-1-km"
+  },
+  "bike": {
+   "name": "Helsingin kaupunki · Pyöräilijämäärät",
+   "url": "https://avoindata.suomi.fi/data/fi/dataset/helsingin-pyorailijamaarat"
+  },
+  "fmi": {
+   "name": "Ilmatieteen laitos · Avoin data",
+   "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
+  },
+  "hsl": {
+   "name": "HSL · Helsingin ja Espoon kaupunkipyörämatkat",
+   "url": "https://avoindata.suomi.fi/data/fi/dataset/helsingin-ja-espoon-kaupunkipyorilla-ajatut-matkat"
+  },
+  "thl": {
+   "name": "THL · Sotkanet.fi",
+   "url": "https://sotkanet.fi/"
+  },
+  "move": {
+   "name": "Opetushallitus · Move!",
+   "url": "https://www.oph.fi/fi/move/move-mittaustulokset"
+  },
+  "wball": {
+   "name": "Mart Jürisoo · Women’s international results",
+   "url": "https://github.com/martj42/womens-international-results",
+   "license": "Unlicense"
+  },
+  "mball": {
+   "name": "Mart Jürisoo · International results",
+   "url": "https://github.com/martj42/international_results",
+   "license": "CC0 1.0"
+  },
+  "syn": {
+   "name": "Liikelabra · src/prepare_data.py · tools/alternatives.py",
+   "license": "CC0 1.0"
+  },
+  "espoo1": {
+   "name": "Espoon kaupunki · Espoonlahti Hydrohex 9/2025",
+   "url": "https://admin.espoo.fi/sites/default/files/2025-09/Hydrohex%20viikkokalenteri%20syksy%202025%20Espoonlahti.pdf",
+   "license": "Kellonajat · Times only"
+  },
+  "espoo2": {
+   "name": "Espoon kaupunki · Espoonlahti Hydrohex 11/2025",
+   "url": "https://admin.espoo.fi/sites/default/files/2025-11/Hydrohex%20viikkokalenteri%20syksy%202025%20Espoonlahti.pdf",
+   "license": "Kellonajat · Times only"
+  },
+  "dc": {
+   "name": "District of Columbia · Department of Parks and Recreation · Recreation Center Attendance",
+   "url": "https://catalog.data.gov/dataset/recreation-center-attendance"
+  },
+  "roads": {
+   "name": "Väylävirasto · Digiroad K 3/2025 · Keski-Suomi",
+   "url": "https://www.nic.funet.fi/index/geodata/vayla/digiroad/2025/LICENCE.TXT"
+  },
+  "cdc": {
+   "name": "CDC · National Youth Risk Behavior Survey 2015–2023",
+   "url": "https://www.cdc.gov/yrbs/data/national-yrbs-datasets-documentation.html",
+   "license": "Kooste · Aggregate"
+  },
+  "league": {
+   "name": "OpenFootball · Finland · Veikkausliiga",
+   "url": "https://github.com/openfootball/europe/tree/ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab/finland",
+   "license": "Public domain"
+  },
+  "wc": {
+   "name": "O-Splits · Kuopio WOC 2025",
+   "url": "https://github.com/Mariana2000/O-Splits",
+   "license": "Tunnusluvut · Aggregates"
+  },
+  "taps": {
+   "name": "Bååth & Madison · ICMPC 2012 · bayes_timing",
+   "url": "https://github.com/rasmusab/bayes_timing",
+   "license": "MIT"
+  }
+ },
+ "notes": {
+  "21": {
+   "kind": "opt",
+   "sources": [
+    "hel"
+   ],
+   "action": [
+    "Avustusten valmistelija voi verrata saman säästötavoitteen seurauksia ennen päätöstä.",
+    "A grants officer can compare how the same saving falls on different recipients before a decision."
+   ],
+   "data": [
+    "Helsinki 2025. Liikunnan 607 myönteistä saaja–laji-yhdistelmää, yhteensä 8 009 953 euroa. Laitosavustus on rajattu pois.",
+    "Helsinki 2025. A total of €8,009,953 across 607 positive recipient–stream pairs in sports, excluding institutional aid."
+   ],
+   "how": [
+    "Leikkaus jaetaan enintään kahteen avustuslajiin. Lajin sisällä sama prosentti koskee kaikkia. Laskenta käy läpi kohdat, joissa saajan menetys saavuttaa rajan, sekä niiden välit.",
+    "Split the saving between at most two grant streams. Within a stream everyone loses the same fraction. Scan every point where a recipient reaches the threshold and every interval between points."
+   ],
+   "known": [
+    "Tukien hajautuminen on tuttu tutkimuskohde. Amaldin, Pfetschin ja Trotterin MaxFS-tehtävässä etsitään yhtä aikaa toteutuvia epäyhtälöitä. Tässä kiinteän lajiparin leikkaus jättää yhden vapaan muuttujan.",
+    "Grant diversification is well studied. The MaxFS problem of Amaldi, Pfetsch and Trotter counts inequalities that can hold simultaneously. A fixed pair of schemes here leaves just one variable."
+   ],
+   "proposal": [
+    "Ratkaise samalle säästölle molemmat ääriarvot ja pisin jaon väli, jolla enimmäismäärä säilyy. Sentti- ja europortaissa rajakohdat lasketaan kokonaisluvuilla. Taulukosta saa konkreettiset jaot kummallekin ääriarvolle.",
+    "Find both extremes at one savings target and the longest range attaining the maximum. Discrete allocations use exact integer breakpoints. The table gives a feasible allocation for each extreme."
+   ],
+   "pilot": [
+    "Helsingissä 2025 kymmenen prosentin leikkaus koskisi vähintään viidenneksen menetyksenä enintään 122 saajaa senttijaolla ja 121 saajaa tuhannen euron jaolla. Laskenta täsmäsi 10 034 vaihtoehtoon 159 pienessä kokeessa.",
+    "In Helsinki 2025 a 10% cut could reduce grants by at least a fifth for up to 122 recipients using cents and 121 using €1,000 increments. Enumeration checked 10,034 allocations across 159 tests."
+   ],
+   "test": [
+    "Tarkista myös toteutuva säästösumma. Porras pyöristää sitä, joten saajamäärän muutos voi johtua kahdesta asiasta. Helsingin kolme vuotta eivät osoita, että sama vaikutus toistuisi muissa kunnissa.",
+    "Inspect the actual saving as well. Rounding changes the target, so two effects can change the recipient count. Three Helsinki years cannot establish transfer to other towns."
+   ],
+   "limit": [
+    "Tarkastelu kattaa tiedoston avustukset. Saajan koko talous, muu rahoitus ja lakisääteiset rajat puuttuvat.",
+    "The denominator covers only the grants supplied. Other income, total budgets and legal restrictions are outside the model."
+   ],
+   "schema": [
+    "Anna pysyvä saajakoodi, avustuslaji ja positiivinen euromäärä. Saman saajan rivit yhdistetään. Lajeja saa olla enintään 24. Porrasjaossa summien pitää olla sentteinä esitettävissä.",
+    "Supply stable recipient codes, grant streams and positive euro amounts. Rows for the same recipient are combined. Up to 24 streams. Discrete mode requires amounts representable in cents."
+   ],
+   "verdict": [
+    "Täsmällinen erikoisratkaisu kahden tukilajin päätökseen. Porras koskee lajien jakoa. Saajakohtaista senttipyöristystä ei mallinneta.",
+    "Exact special case for allocating between two schemes. The grid applies between schemes. Per-recipient rounding is outside the model."
+   ],
+   "primarySources": [
+    "hel"
+   ]
+  },
+  "22": {
+   "kind": "bounds",
+   "sources": [
+    "hel"
+   ],
+   "action": [
+    "Seuratuen arvioija näkee, riippuuko myönteisten päätösten osuuden muutos siitä, millaisia hakemuksia tuli.",
+    "A funding analyst can check whether an apparent change in approval rates depends on the application mix."
+   ],
+   "data": [
+    "Helsinki 2023 ja 2025. Neljä yhteistä liikunta-avustuslajia, joissa on kumpanakin vuonna vähintään kymmenen riviä.",
+    "Helsinki, 2023 and 2025. Four shared sport grant streams with at least ten records in each year."
+   ],
+   "how": [
+    "Laske muutos lajeittain ja anna kummallekin vuodelle sama keskimääräinen lajijakauma. Siirrä sallittu paino pienimmän tai suurimman muutoksen suuntaan ja säilytä valittu osuus kummankin vuoden yhteisestä pohjasta.",
+    "Compute changes by stream and apply the same average mix to both years. Shift weight toward the smallest or largest change while preserving a chosen fraction of each stream’s smaller share."
+   ],
+   "known": [
+    "Vakiointi ja Simpsonin paradoksi kuvaavat ryhmäjakauman vaikutusta kokonaislukuun. Rajoitetun kokonaisvaihteluetäisyyden ääriarvot tunnetaan myös optimoinnissa.",
+    "Standardisation and Simpson’s paradox explain the role of mix in an aggregate comparison. Extremes under a total variation budget are also established in optimisation."
+   ],
+   "proposal": [
+    "Suojaa osa lajien painosta ja laske, paljonko painoa pitäisi siirtää tasatulokseen. Lisäkokeessa hakemusmäärät ja myöntöjen vuosisummat säilyvät. Kuinka monta myönteisen ja kielteisen kirjauksen vaihtoa tarvitaan, jos samaa korjausta vaaditaan kaikilla vuosipainoilla? Jos paino on ensin tiedossa, sama määrä tai yksi vaihto vähemmän riittää pahimmassakin tapauksessa.",
+    "Protect a share of each weight and find the minimum shift for a tie. The additional test holds application counts and each year’s total approvals fixed. How many label swaps would work for every annual mix? When the weight is known first, the worst case requires that many swaps or one fewer."
+   ],
+   "pilot": [
+    "Helsingissä 2023–2024 suunta vaihtui 17 vaihdolla jollakin vuosipainolla, 29 vaihdolla keskellä ja 36 vaihdolla kaikilla vuosipainoilla. Kun paino tiedettiin, 35 riitti pahimmillaan. Kahdessa muussa vuosiparissa suunta säilyi. Vaihtoehdot tarkistettiin 12 252 vertailussa, joissa lähtötilanteella oli suunta.",
+    "In Helsinki in 2023–2024 a reversal took 17 label swaps for some mix, 29 at the midpoint and 36 for a common plan covering every mix. With the weight known first, 35 sufficed in the worst case. Two other year pairs resisted reversal. Checks included 12,252 comparisons with a non-tied starting point."
+   ],
+   "test": [
+    "Valitse Helsinki · luokitusvaihdot ja avaa Päätösten vaihdot. Etsi viimeisestä esimerkistä äärijakauma. Vaihda siirtoraja yhteen prosenttiin. Tarkista taulukosta erikseen tasatulos ja suunnan vaihtuminen. Päätaulukko sallii muitakin painoja kuin vuosijakaumien sekoitukset.",
+    "Choose Helsinki · label swaps and open Decision swaps. Find the extreme allocation in the last example. Set the shift limit to 1%. Check ties and sign reversals separately. The main table also allows weights outside the set of annual mixtures."
+   ],
+   "limit": [
+    "Yksi vaihto muuttaa kahden saman vuoden hakemuksen luokitusta eri lajeissa. Tämä on herkkyyskoe. Se ei havaitse virheitä eikä arvioi päätösten oikeudenmukaisuutta. Positiivinen summa tulkitaan myönnöksi. Sama hakija voi toistua.",
+    "A swap changes two applications in different streams within one year. It is a sensitivity test. It cannot diagnose errors or assess fairness. A positive amount counts as an approval. Applicants can occur more than once."
+   ],
+   "schema": [
+    "Yksi rivi kutakin molempina vuosina mukana ollutta lajia kohti. Anna hakemusten ja myönteisten päätösten lukumäärät samoilla rajauksilla.",
+    "Supply one row per shared stream, with application and approval counts under consistent inclusion rules."
+   ],
+   "verdict": [
+    "Tarkka erityistulos kahden vuoden luokitusvaihdoille. Jälkikäteen valittavan vaihtotavan hyöty on rajattu yhteen vaihtoon, kun verrataan pahinta sallittua vuosipainoa ja kaikille yhteistä korjausta.",
+    "A bounded result for label swaps across two annual tables. Under the annual mixtures, the worst-case benefit of adjusting the swap plan to a known weight is at most one swap."
+   ],
+   "primarySources": [
+    "hel"
+   ]
+  },
+  "23": {
+   "kind": "opt",
+   "sources": [
+    "syn"
+   ],
+   "action": [
+    "Tapahtumavastaava voi valita yhden lisäkoulutuksen, joka auttaa useassa poissaolotilanteessa.",
+    "An organiser can choose one additional qualification that helps across multiple absence scenarios."
+   ],
+   "data": [
+    "Simuloitu tapahtuma, jossa on 12 vapaaehtoista, 7 tehtävätyyppiä ja 10 samanaikaista paikkaa.",
+    "A simulated event with 12 volunteers, seven role types and ten simultaneous slots."
+   ],
+   "how": [
+    "Kokeile jokaista yhden tai kahden henkilön poissaoloa. Täytä mahdollisimman moni paikka ja jäljitä sekä vapaat ihmiset että avoimet paikat tehtävävaihtojen ketjuissa.",
+    "For every single or double absence, fill as many slots as possible. Trace chains of reassignments from both unused people and empty slots."
+   ],
+   "known": [
+    "Tassan algoritmi löytää maksimaalisen kokoiseen paritukseen kelpaavat olemassa olevat yhteydet. Henkilöstön moniosaamista on tutkittu myös poissaolojen varalta.",
+    "Tassa’s algorithm identifies existing edges that belong to some maximum matching. Cross-training for absences is also well studied."
+   ],
+   "proposal": [
+    "Yhdestä parituksesta poissaoloa kohti voidaan löytää kaikki lisäpätevyydet, jotka kasvattaisivat täyttöä. Yhdistä niiden pisteet eri poissaoloista, aseta pahin vajaus etusijalle ja näytä toteuttava työnjako.",
+    "Use one matching per absence scenario to identify all new qualifications that would fill another slot. Pool scores across scenarios, prioritise worst shortfall and show a feasible assignment."
+   ],
+   "pilot": [
+    "170 pienessä poissaolokokeessa tarkistettiin 3 464 työnjakoriviä. Malli löysi parantavan lisäpätevyyden 146 kokeessa. Todellisen tapahtuman osallistujalistaa tai koulutuksen vaikutusta ei mitattu.",
+    "Tests checked 3,464 assignment rows across 170 small absence cases. An additional skill helped in 146. No real volunteer roster or training outcome was observed."
+   ],
+   "test": [
+    "Kokeile yhden ja kahden henkilön poissaoloa. Vertaa avoimia tehtäviä ennen lisäkoulutusta ja sen jälkeen. Varmista järjestäjältä, ovatko työnvaihdot ja tehtävien ehdot realistisia.",
+    "Try one and two absences. Compare vacancies before and after training. Verify with the organiser that role swaps and eligibility constraints are realistic."
+   ],
+   "limit": [
+    "Jokainen voi hoitaa yhden samanaikaisen tehtävän. Taito, suostumus ja pätevyys on varmistettava tapahtumassa.",
+    "One person covers one simultaneous slot. Confirm willingness and actual credentials with organisers."
+   ],
+   "schema": [
+    "Yksi rivi henkilö–tehtävä-paria kohti. Toista sama paikkatarve kaikilla tehtävän riveillä. Käytä nimien sijaan koodeja.",
+    "One row per qualified person–role pair. Repeat the total demand for that role. Use codes instead of names."
+   ],
+   "verdict": [
+    "Oma osaamistarpeen pisteytys ja tarkistettava työnjako. Taustalla oleva paritusperiaate on tunnettu.",
+    "A specific training score and checkable assignments based on established matching principles."
+   ],
+   "primarySources": [
+    "syn"
+   ]
+  },
+  "24": {
+   "kind": "opt",
+   "sources": [
+    "syn",
+    "espoo1",
+    "espoo2"
+   ],
+   "action": [
+    "Valmentaja saa viikoittaisen harjoitusajan ja varasuunnitelman yhden vuoron peruuntumisen varalle.",
+    "A coach gets a weekly training plan plus alternatives for one cancellation."
+   ],
+   "data": [
+    "Simuloitu 12 viikon harjoituskausi. Valittavana on yhteensä 50 aloitusaikaa klo 16–20.",
+    "A simulated 12-week season with 50 candidate start times from 16:00 to 20:00."
+   ],
+   "how": [
+    "Anna pisteitä sekä poikkeamasta toiveaikaan että peräkkäisten viikkojen aikaerosta. Laske peruutusviikon halvin korjaus ja salli halutessasi myös seuraavan viikon vaihto. Valitse suunnitelma, jonka pahin kausihaitta jää pienimmäksi.",
+    "Score distance from a preferred time and week-to-week changes. Find the cheapest repair for a cancelled week, optionally changing the next week too. Minimise the worst cost of the season."
+   ],
+   "known": [
+    "Palautuva optimointi sallii rajatun korjauksen häiriön jälkeen. Samaa periaatetta on käytetty sekä lukujärjestyksissä että muuttuvissa matkaketjuissa.",
+    "Recoverable robustness permits limited repair after disruption. It has been studied in both course timetables and disrupted travel itineraries."
+   ],
+   "proposal": [
+    "Riittää, että osasuunnitelmasta säilytetään kaksi tai kolme viimeistä aikaa, tavallinen kustannus ja suurin paikallinen lisähaitta. Karsi saman lopun vaihtoehto, jos toinen voittaa sekä perus- että häiriökustannuksessa.",
+    "Represent each partial plan by its last two or three times, normal cost and largest local extra cost. Prune a plan when another with the same ending dominates its normal and disrupted costs."
+   ],
+   "pilot": [
+    "260 simuloidusta kaudesta 47:ssä lisäjousto pienensi pahinta haittaa vähintään 5 %. Espoonlahden kahteen viikko-ohjelmaan perustuvissa 69 asetuksessa lisäviikko ei auttanut yhdessäkään. Varautuminen paransi perusohjelmaa yhdeksässä.",
+    "Allowing a second week reduced worst cost by at least 5% in 47 of 260 simulated seasons. It helped in none of 69 settings built from two Espoonlahti timetables. Robust planning itself improved nine."
+   ],
+   "test": [
+    "Tarkista myös tavallisen viikon lisähaitta. Aikataulujen keskinäinen korvattavuus, matkat ja ryhmän sitoutuminen ratkaisevat, voidaanko varasuunnitelma toteuttaa.",
+    "Inspect the cost of the normal schedule too. Interchangeability, travel and group commitments determine if the repair is feasible."
+   ],
+   "limit": [
+    "Vain yksi peruutus ja yksi ryhmä kerrallaan. Tarkista erikseen, voiko varavuoron oikeasti varata.",
+    "Allows a single cancellation for one group. Check whether a fallback can actually be reserved."
+   ],
+   "schema": [
+    "Yksi rivi vapaata vuoroa kohti. Anna viikon järjestysnumero sekä aloitus minuutteina keskiyöstä. Jokaisella viikolla tarvitaan 2–8 aikaa.",
+    "One row per available slot. Use a sequential week number and minutes after midnight. Supply 2–8 times per week."
+   ],
+   "verdict": [
+    "Kahden viikon rajattu korjaus on tarkka tämän kustannusfunktion puitteissa. Lisäjouston arvo riippuu kalenterista.",
+    "Two-week repair is exact for this objective. Its practical value depends on the timetable."
+   ],
+   "primarySources": [
+    "syn"
+   ]
+  },
+  "25": {
+   "kind": "ml",
+   "sources": [
+    "syn",
+    "dc"
+   ],
+   "action": [
+    "Ohjaaja näkee, auttaako välipäivien määrä arvioimaan seuraavan kerran osallistumisosuutta tai käyntimäärää.",
+    "An instructor can check whether days between sessions help predict attendance shares or counts."
+   ],
+   "data": [
+    "Simuloitu 45 hengen ryhmä, 440 kalenteripäivää. Harjoitusten aikataulu ja taukojen vaikutus ovat ennalta määriteltyjä.",
+    "A simulated group of 45 over 440 calendar days. The schedule and the effect of breaks are built into the generator."
+   ],
+   "how": [
+    "Etsi aiemmista harjoituksista samankaltaiset kerrat. Vertailuun vaikuttavat viikonpäivä, tauon pituus, viimeisin osallistumisaste, neljän kerran keskiarvo ja harjoituskertojen etäisyys.",
+    "Match past sessions using weekday, length of the break, previous attendance, a four-session average and recency in training sessions."
+   ],
+   "known": [
+    "Liikuntarutiinien katkeamista on tutkittu. Lähinaapurien avulla tehtävä aikasarjaennuste ja sen virheen arviointi löytyvät myös tsfknn-paketista.",
+    "Breaks in exercise routines have been studied. Nearest-neighbour time-series forecasts and accuracy checks are also available in tsfknn."
+   ],
+   "proposal": [
+    "Harjoituskerta ja kalenteripäivä ovat eri aikamittareita. Vertaa mallia tauon kanssa ja ilman sekä viikonpäivälukuun. Valitse aiemmilla kerroilla ja laske karkea virheväli. Voit vaatia lisähyötyä neljän kerran lohkojen vaihteluun nähden.",
+    "Session order and calendar time are separate clocks. Compare models with and without gaps to a weekday baseline. Select on earlier sessions and show an empirical error band. Optionally require a gain relative to four-session block variation."
+   ],
+   "pilot": [
+    "Washingtonissa 52 liikuntakeskuksen 1 259 testipäivänä taukomalli voitti molemmat vertailut 16 keskuksessa. Virhe oli keskimäärin 28,90 käyntiä ja ilman taukoa 28,70. Simulaatiossa varovainenkin valinta suosi taukoa 25 kertaa 120:stä ilman suoraa taukovaikutusta.",
+    "Across 1,259 test days in 52 Washington centres the gap model beat both alternatives at 16 sites. Mean error was 28.90 visits versus 28.70 without gaps. Even conservative selection favoured gaps in 25 of 120 simulations with no direct gap effect."
+   ],
+   "test": [
+    "Vertaa pitkän ja lyhyen tauon jälkeisiä saman viikonpäivän kertoja enintään 56 päivän etäisyydellä toisistaan. Simuloiduissa vahvoissa vaikutuksissa suunta löytyi 97 sarjasta 97:stä kumpaankin suuntaan. Washingtonissa kirjausaukot estivät kaikki parit.",
+    "Compare long and short gaps on matching weekdays up to 56 days apart. For each strong simulated effect all 97 eligible series had the right sign. Unreported days ruled out all such pairs in Washington."
+   ],
+   "limit": [
+    "Kirjaustauko voi johtua puuttuvasta tiedosta. Tulos ei osoita tauon syytä eikä sitä, lopettaako yksittäinen jäsen. Aitojen harjoitusryhmien näyttö puuttuu.",
+    "A gap may reflect missing records. The result cannot identify its cause or individual dropout. Real training groups have not been validated."
+   ],
+   "schema": [
+    "Yksi rivi joka päivälle. Pidetty kerta 1 ja osallistujamäärä, suljettu 0 ja 0. Jätä molemmat tyhjiksi tuntemattomalta päivältä. Ryhmäkoko kaikille päiville tuottaa prosentit. Jätä sarake pois käyntimääriä varten.",
+    "One row per day. Use 1 and attendance for sessions, 0 and 0 for closures. Leave both blank on unknown days. Supply all group sizes for percentages. Omit that column for counts."
+   ],
+   "verdict": [
+    "Käytä mallivertailuun ja seuraavan kerran suunnitteluun. Taukomuuttuja ei osoittanut yleistä ennuste-etua.",
+    "Use for model comparison and planning the next session. No general gap-feature advantage was established."
+   ],
+   "primarySources": [
+    "syn"
+   ]
+  },
+  "26": {
+   "kind": "space",
+   "sources": [
+    "lipas",
+    "grid"
+   ],
+   "action": [
+    "Kunta voi tunnistaa kenttäparin, jonka yhtäaikainen remontti vie viimeisen lähivaihtoehdon suurelta alueelta.",
+    "A municipality can spot pairs of pitches whose simultaneous renovation removes the last local option."
+   ],
+   "data": [
+    "Jyväskylä, Laukaa ja Muurame. LIPAS 29.12.2026, 119 pallokenttää. Väestöruudut vuodelta 2025, yhteensä 177 486 asukasta.",
+    "Jyväskylä, Laukaa and Muurame. 119 pitches in LIPAS on 29 Dec 2026. Population cells for 2025 cover 177,486 residents."
+   ],
+   "how": [
+    "Vertaa ensin kahden sulun lisämenetystä ruutujen keskeltä. Avaa Yhteinen sijainti. Se tarkistaa, yltävätkö molemmat kentät samaan kotiin ilman kolmatta vaihtoehtoa. Tarkistuslista valitsee 1–3 paria, joiden avulla suurin mahdollinen virhe pienenee tai pysyy samana.",
+    "Start with the extra loss at cell centres. Open Shared location to see if the same home can reach exactly those two sites. Pairs to review selects one to three pairs to keep the largest missed loss as small as possible."
+   ],
+   "known": [
+    "Usean toimipaikan menetyksiä, ympyröiden peittoa sekä pahimman valintavirheen minimointia on tutkittu aiemmin.",
+    "Multiple facility losses, disk coverage and minimax regret for sets of choices have been studied separately."
+   ],
+   "proposal": [
+    "Kun kotikiekossa viimeinen pari voi vaihtua, jossakin kohdassa vaihtoehtoja on muu määrä kuin kaksi. Tämän ominaisuuden avulla voi rajata kaikkien tarkistuslistojen valintavirheen samassa kartassa. Kahden listan vertailu riittää kussakin koossa.",
+    "If the last two sites change inside a home disk, there is also a location with a different number of options. This permits a sharp bound for the gap to the best pair on a single map. Compare two candidate lists per size."
+   ],
+   "pilot": [
+    "Kahden kilometrin kokeessa 16 kaupungissa tarkistettiin 54 645 kenttäparia. Yhteinen sijainti sulki pois 6 862 alun perin mahdollisesta 9 190 ruudun ja parin yhdistelmästä. Yhden parin suurin mahdollinen valintavirhe pieneni vähintään 10 % kuudessa kaupungissa.",
+    "The 2 km comparison covered 54,645 pairs in 16 Finnish cities. Requiring a shared home location ruled out 6,862 of 9,190 initial cell and pair combinations. Selecting one pair reduced the worst possible gap by at least 10% in six cities."
+   ],
+   "test": [
+    "Tarkista myös palveluetäisyyden raja ja yhteen yhdistetyt kentät. Pienissä kokeissa 251 karttaa laskettiin erikseen pystysuorien leikkausten avulla. Tarkistuslistoja verrattiin 6 527 sijaintiyhdistelmässä.",
+    "Check distance boundaries and grouped pitches. A separate vertical sweep verified 251 small maps. Review lists were checked against 6,527 combinations of locations."
+   ],
+   "limit": [
+    "Matka on linnuntietä. Kodit voivat sijaita vapaasti omissa kiekoissaan, eri ruudut toisistaan riippumatta. Kuntarajan takaiset paikat, kulkuesteet ja käyttöajat voivat muuttaa tulosta. Työrajan ylittyessä ohjelma näyttää väljemmät rajat.",
+    "Distances are straight lines. Homes move freely within their own disks, independently across cells. Other municipalities, barriers and opening times may change the result. The application marks loose bounds if a work limit is reached."
+   ],
+   "schema": [
+    "Anna yksilöllinen tunnus ja tasokoordinaatit kilometreinä. Asukasruutu on home ja kenttä site. Merkitse 2–500 kentän asukasmääräksi nolla.",
+    "Use unique IDs and projected coordinates in kilometres. Use home for inhabited cells and site for the 2–500 pitches. Enter zero residents for pitches."
+   ],
+   "verdict": [
+    "Tarkistettava laskenta huoltotöiden yhteensovittamiseen. Asukkaiden määrät kuvaavat laskennallista saavutettavuutta.",
+    "Auditable scheduling aid for maintenance. Counts describe modelled access."
+   ],
+   "primarySources": [
+    "lipas",
+    "grid"
+   ]
+  },
+  "27": {
+   "kind": "space",
+   "sources": [
+    "lipas",
+    "grid"
+   ],
+   "action": [
+    "Kaksi kuntaa voi arvioida, onko molemmille hyötyä samankokoisista vastavuoroisista salikiintiöistä.",
+    "Two municipalities can test whether equal reciprocal sports hall quotas could benefit both sides."
+   ],
+   "data": [
+    "Jyväskylä, Laukaa ja Muurame. LIPAS-aineistossa on 84 salia ja Tilastokeskuksen aineistossa 1 453 asuttua ruutua.",
+    "Jyväskylä, Laukaa and Muurame. The sample contains 84 halls and 1,453 inhabited cells."
+   ],
+   "how": [
+    "Laske kunkin kotiruudun etäisyyssäästö naapurikunnan saliin. Järjestä säästöt, varaa sama määrä paikkoja kumpaankin suuntaan ja maksimoi pienempi hyöty.",
+    "Bound distance savings for switching to a neighbouring hall. Sort robust savings, allocate equal quotas in both directions and maximise the smaller gain."
+   ],
+   "known": [
+    "Epävarman sijainnin Voronoi-alueet ja huonoimman hyödyn maksimointi tunnetaan. Tässä epävarma sijainti on asiakkaan kotiruutu ja hallit pysyvät paikallaan.",
+    "Voronoi regions under uncertainty and maximin allocation are established. Here the home location is uncertain and the halls are fixed."
+   ],
+   "proposal": [
+    "Vertaa etäisyyksien neliöitä samalla kotisijainnilla. Niiden erotus antaa tarkan säteen, jolla yhden kiinteän naapurihallin etu säilyy kaikkiin oman kunnan halleihin nähden. Näytä molemmat suunnat myös ilman vastavuoroisuutta.",
+    "Compare squared distances at the same home location. Their difference gives the exact radius preserving the advantage of one fixed neighbouring hall over every local hall. Report both directions even when reciprocity fails."
+   ],
+   "pilot": [
+    "Vain kahdessa kuudesta aluekokeesta löytyi oletuksilla molemminpuolinen hyöty. Jyväskylän ja Laukaan välillä alaraja oli 145 asukaspaikkaa suuntaansa. Yksisuuntainen hyöty saattoi säilyä muuallakin.",
+    "Only two of six regional panels showed two-way benefit at the defaults. Jyväskylä and Laukaa had a lower bound of 145 places each way. Some other panels still had one-way gains."
+   ],
+   "test": [
+    "Kokeile sijaintivirhettä kriittisen säteen molemmin puolin. Tarkka säde koskee ainakin yhtä hyötyvää asukasta ja hänelle kiinteää kohdetta, ei koko kiintiön toteutumista.",
+    "Try an error either side of the critical radius. Its exact interpretation concerns at least one resident using a fixed destination, independently of whether a whole quota can be filled."
+   ],
+   "limit": [
+    "Paikka tarkoittaa laskennallista asukasta. Malli ei tunne salien kapasiteettia, kysyntää eikä tieverkkoa.",
+    "A place is a theoretical resident slot. Hall capacity, demand and roads are unknown."
+   ],
+   "schema": [
+    "Anna tunnus, tasokoordinaatit kilometreinä, kunta ja tyyppi home tai site. Jokaisessa kunnassa tarvitaan asukkaita ja saleja. Saleilla on nolla asukasta.",
+    "Supply ID, projected kilometres, town and home or site. Include residents and halls in every town. Halls have zero residents."
+   ],
+   "verdict": [
+    "Geometrinen raja on perusteltu. Vastavuoroisuuden käytännön hyöty riippuu alueesta ja vapaista vuoroista.",
+    "The geometric bound is justified. The practical benefit of reciprocity depends on local geography and available sessions."
+   ],
+   "primarySources": [
+    "lipas",
+    "grid"
+   ]
+  },
+  "28": {
+   "kind": "space",
+   "sources": [
+    "lipas",
+    "grid",
+    "roads"
+   ],
+   "action": [
+    "Liikuntasuunnittelija voi selvittää, miltä alueilta kaksi liikuntapaikkaa mahtuu yhdelle rajatun pituiselle lenkille.",
+    "A planner can find neighbourhoods where a single outing can include two types of activity."
+   ],
+   "data": [
+    "Jyväskylä, Laukaa ja Muurame. Mukana on 113 uima- ja ulkokuntosalikohdetta sekä 1 453 väestöruutua.",
+    "Jyväskylä, Laukaa and Muurame. The example uses 113 swimming and outdoor gym sites plus 1,453 population cells."
+   ],
+   "how": [
+    "Etsi lyhin lenkki kotoa uimaan, ulkosalille ja takaisin. Laske suorien matkojen varma alaraja asukasmäärälle. Kun tuot yhteydet, tarkista myös kaikki annetut kolmen yhteyden lenkit ruutujen keskeltä.",
+    "Find the shortest loop from home to a swim, an outdoor gym and home again. Bound the covered population using direct distances. When links are supplied, also check every complete three-link loop from cell centres."
+   ],
+   "known": [
+    "Trip Planning Query -tutkimuksessa etsitään jo lyhyintä reittiä usean kohdetyypin kautta. Lenkin optimointi yksin on tunnettu ongelma.",
+    "Trip Planning Query research already finds short routes visiting several categories of sites. Loop optimisation itself is established."
+   ],
+   "proposal": [
+    "Jaa kodin epävarmuusalue 48 osaan. Kohdepari saa vaihtua osien välillä, kunhan se toimii koko osan alueella. Vertaa tulosta valmiiksi laskettujen verkkoyhteyksien parhaaseen pariin.",
+    "Split the uncertain home area into 48 parts. Allow a different pair for each part if it works throughout that part. Compare this with the best pair on precomputed network links."
+   ],
+   "pilot": [
+    "Jyväskylän seudulla 6 km:n suora geometrinen raja piti sijaintivirheestä huolimatta 145 212 asukkaalle. Heistä 122 763:lle (84,5 %) löytyi sopiva lenkki myös Digiroad-verkosta. Kohteiden vaihto toi verkossa mukaan 2 711 asukasta lisää.",
+    "In the Jyväskylä area the direct 6 km bound covered 145,212 residents under location uncertainty. Of these, 122,763 (84.5%) also had a qualifying Digiroad loop. Switching destinations added 2,711 residents in the network comparison."
+   ],
+   "test": [
+    "Avaa verkkoesimerkki ja vertaa alueita, joilla lenkki on pitkä tai yhteys puuttuu. Ennalta valittu 90 %:n vastaavuustavoite jäi saavuttamatta. Ohjelma käyttää annettuja yhteysmittoja sellaisinaan.",
+    "Open the network case and distinguish long routes from missing connections. The prespecified 90% agreement target was missed. The program uses supplied link lengths as given."
+   ],
+   "limit": [
+    "Verkko koskee ruutujen keskipisteitä. Puuttuva yhteys voi johtua aineiston rajauksesta. Esimerkin verkko voi sisältää yksityisteitä. Tarkista todellinen kulkuoikeus, turvallisuus ja esteettömyys erikseen.",
+    "The network applies at cell centres. Missing links may reflect data coverage. The example can include private roads. Verify real access rights, safety and accessibility separately."
+   ],
+   "schema": [
+    "Anna home-, swim- ja gym-riveille tasokoordinaatit kilometreinä. Linkkirivillä kind on link, tunnus oma, x, y ja people nollia. Sarakkeet from, to ja length kuvaavat kahden kohteen kaksisuuntaista yhteyttä kilometreinä.",
+    "Use projected kilometres for home, swim and gym. A link row has kind=link, a unique ID and zeros for x, y and people. Use from, to and length for a bidirectional link in kilometres."
+   ],
+   "verdict": [
+    "Suora etäisyys soveltuu ensimmäiseen seulontaan. Reittipäätös vaatii verkkotiedon ja paikallistarkistuksen.",
+    "Direct distance is suitable for initial screening. Route decisions require network data and local checks."
+   ],
+   "primarySources": [
+    "lipas",
+    "grid"
+   ]
+  },
+  "29": {
+   "kind": "opt",
+   "sources": [
+    "lipas",
+    "grid"
+   ],
+   "action": [
+    "Rekisterin ylläpitäjä saa järjestyksen kahdelle puhelulle. Ensimmäinen vastaus kertoo, mihin kannattaa soittaa seuraavaksi.",
+    "A register curator gets a two-call plan. The first answer tells them which venue to call next."
+   ],
+   "data": [
+    "Jyväskylä, Laukaa ja Muurame. LIPAS-aineiston 119 kentästä 68:lta puuttui tieto maksuttomuudesta 29.12.2026.",
+    "Jyväskylä, Laukaa and Muurame. Of 119 LIPAS pitches, 68 lacked a free-use flag on 29 Dec 2026."
+   ],
+   "how": [
+    "Avaa Tarkistuspolut ja vertaa vastauksia. Kahdella tarkistuksella Maksutietojen riippuvuus näyttää keskiarvon rajat myös silloin, kun kenttien hinnat liittyvät toisiinsa. Vertaa saman tavoitteen kiinteää ja vaihtuvaa paria.",
+    "Open Check outcomes. With two calls, Fee dependence shows bounds on the mean even if prices are related. Compare a fixed and an adaptive pair under the same objective."
+   ],
+   "known": [
+    "Mukautuvia tarkistuksia ja pahimman yhteisjakauman odotusarvoa on tutkittu aiemmin. Tässä ratkaistaan useita asuinalueen kysymyksiä kahdella puhelulla.",
+    "Adaptive checks and worst-case expectations over joint distributions are established. Here two calls address many neighbourhood questions at once."
+   ],
+   "proposal": [
+    "Kaksi puhelua voidaan valita alinta keskiarvoa varten vertaamalla haarakohtaisia valintoja ja kiinteitä pareja. Yhteisellä maksuttomuusoletuksella toisen puhelun mukauttaminen voi parantaa parasta keskiarvoa enintään 25 %. Ehto koskee riippumattomuutta ja erikseen huonointa yhteisjakaumaa ilman takuuehtoa.",
+    "Compare branch choices and fixed pairs to maximise the lowest expected count. With a common free rate, adaptivity improves the optimal mean by at most 25% under independence or, separately, against worst-case dependence. This bound requires a mean-first objective."
+   ],
+   "pilot": [
+    "Kymmenen kunnan 2 000 lisäkokeessa odotusarvon alaraja nousi 793 kertaa, kun valinta suojattiin riippuvilta hinnoilta. Peitettyjen rekisteritietojen perusteella ratkenneita asukastapauksia kertyi yhteensä 0,9 % vähemmän. Alaraja kertoo riskistä.",
+    "In 2,000 additional checks across ten municipalities, guarding against dependence raised the lower bound on the mean 793 times. The actual count of resolved resident cases across the masked records fell by 0.9%. Use the bound to assess risk."
+   ],
+   "test": [
+    "Vertaile hinnastojen jakaumia. 9 296 päätöspuun ylä- ja alarajat tarkistettiin lineaarisella optimoinnilla. Alimman odotusarvon ja riippumattomuusoletuksen valinnat testattiin peittämällä tunnettuja hintoja satunnaisesti ja alueittain.",
+    "Compare distributions over complete price lists. Linear optimisation checked the bounds for 9,296 trees. Plans for independence and worst-case dependence were tested by masking known records at random and in nearby groups."
+   ],
+   "limit": [
+    "Päätaulukko olettaa hintatiedot riippumattomiksi. Lisätaulukossa sallitaan kaikki riippuvuudet samalla oletetulla maksuttomuuden todennäköisyydellä. Hinta varmistuu vain kyseistä kenttää koskevalla tiedolla. Maksuttomuus ei takaa vapaata vuoroa.",
+    "The main table assumes independence. The extra table allows any dependence at a common assumed free rate. Only a direct check verifies a site. Free use does not guarantee an available slot."
+   ],
+   "schema": [
+    "Käytä kilometrikoordinaatteja sekä tyyppejä home ja site. Merkitse kentälle asukkaita 0 ja free-sarakkeeseen yes, no tai unknown. Jätä ruudun free tyhjäksi.",
+    "Use projected kilometres and types home and site. For sites use zero residents and free = yes, no or unknown. Leave free empty for homes."
+   ],
+   "verdict": [
+    "Pahin tapaus tunnetaan täsmällisesti. Mukautumisen hyöty voi näkyä keskiarvossa, jos vastausoletukset sopivat kuntaan.",
+    "The worst case is exact. Branching may improve the mean when answer assumptions fit the municipality."
+   ],
+   "primarySources": [
+    "lipas",
+    "grid"
+   ]
+  },
+  "30": {
+   "kind": "match",
+   "sources": [
+    "bike"
+   ],
+   "action": [
+    "Liikennesuunnittelija voi eritellä, kuinka suuri osa kahden päivän erosta liittyy kellonaikaan ja kuinka suuri osa kokonaismäärään.",
+    "A transport analyst can separate changes in timing from differences in total daily volume."
+   ],
+   "data": [
+    "Helsingin Auroransilta, touko–elokuu 2025. Vertailussa on 52 tiistain, keskiviikon tai torstain keskiprofiili ja 18 lauantain keskiprofiili.",
+    "Auroransilta, Helsinki, May–August 2025. Mean hourly profiles from 52 Tuesday-to-Thursday dates and 18 Saturdays."
+   ],
+   "how": [
+    "Kohdista mahdollisimman suuri määrä tuntien välillä annetun aikaeron sisällä. Toista sovitus skaalaamalla molemmat päivät sataan. Kiertovalinta sallii myös 23:n ja 0:n välisen tunnin.",
+    "Match the greatest possible volume within the allowed time difference. Repeat with both days scaled to 100. In circular mode, hours 23 and 0 are an hour apart."
+   ],
+   "known": [
+    "Kuljetusoptimointi, verkkovirtaukset ja ympyrällä määritellyt etäisyydet tunnetaan. Tässä kysytään, paljonko kahdesta profiilista voidaan kohdistaa annetulla tuntijoustolla.",
+    "Transport optimisation, network flows and distances on a circle are established. This question asks how much of two profiles can match at a fixed time tolerance."
+   ],
+   "proposal": [
+    "Erota määrän ja suhteellisen tuntijakauman erot. Salli haluttaessa vuorokauden kierto. Kun osa tunnin määrästä voi kuulua naapuritunnille, etsi heikoin ja vahvin sovitus kaikkien sallittujen siirtojen jälkeen. Molemmat rajat saa näkyviin tuntitaulukkoina.",
+    "Separate volume and hourly proportions. Optionally wrap around midnight. If a fraction of each hour might belong to a neighbouring bin, find the worst and best attainable matches after reassignment. Both bounds include example profiles."
+   ],
+   "pilot": [
+    "Kun 10 % tunnista sai siirtyä, 95 prosentin sovitus jäi epävarmaksi Eteläesplanadilla 15 päiväparissa 362:sta ja Kulosaaren sillalla 25 parissa 360:sta. Viiden prosentin tavoite täyttyi vain jälkimmäisellä. Kaikki 660 rajoja toteuttavaa tuntitaulukkojen paria tarkistettiin erillisellä optimoinnilla.",
+    "When 10% of each hour could shift, a 95% match was uncertain for 15 of 362 day pairs at Eteläesplanadi and 25 of 360 at Kulosaaren silta. Only the latter met the 5% study target. Independent optimisation confirmed all 660 pairs of endpoint profiles."
+   ],
+   "test": [
+    "Valitse Auroransillan perusesimerkissä 10 % viereiselle tunnille ja kahden tunnin aikaikkuna. Avaa Tunnin epävarmuus. Vertaa 5 ja 10 prosentin rajoja. Rajojen tuntijakaumat näyttävät, miten ääripäät syntyvät.",
+    "In the Auroransilta example allow 10% adjacent-hour error and a two-hour window. Open Hour uncertainty and compare the 5% and 10% limits. Endpoint profiles show how the extremes arise."
+   ],
+   "limit": [
+    "Kierto sopii toistuvien vuorokausiprofiilien vertailuun. Kunkin tunnin määrä voi jakautua useaan osaan. Siirto kuvaa mahdollista epävarmuutta. Se ei osoita kellovirhettä eikä yhdistä ihmisiä.",
+    "Wrapping suits repeating daily profiles. Hourly volumes may be split. The shifts describe uncertainty. They cannot diagnose clock errors or identify individual journeys."
+   ],
+   "schema": [
+    "Anna peräkkäiset tunnit 0–23. Kullekin tunnille tarvitaan molempien sarjojen määrä. Käytä samaa aikavyöhykettä ja mittayksikköä.",
+    "Use consecutive hours from 0 to 23, with both counts per hour. Use a common time zone and unit."
+   ],
+   "verdict": [
+    "Rajat koskevat kahden normalisoidun tuntijakauman parasta mahdollista sovitusta sen jälkeen, kun kirjausten epävarmuus on ratkennut. Todellista kellon virhettä ei tunneta.",
+    "The bounds concern the best match between two normalised hourly profiles after uncertain timings have been resolved. Actual clock errors are unknown."
+   ],
+   "primarySources": [
+    "bike"
+   ]
+  },
+  "31": {
+   "kind": "ml",
+   "sources": [
+    "bike",
+    "fmi"
+   ],
+   "action": [
+    "Pyöräliikenteen tutkija voi kokeilla, auttaako lumikerroksen hidas häviäminen selittämään laskurimääriä.",
+    "A cycling analyst can test whether a lingering snow signal explains daily counts."
+   ],
+   "data": [
+    "Helsingin Auroransilta ja Kaisaniemen sääasema 100971. Päivähavainnot 2019–2025. Erillisessä vertailussa on neljä muutakin laskuria.",
+    "Auroransilta counter and Helsinki Kaisaniemi station 100971. Daily records from 2019 to 2025, with four other counters in the stress test."
+   ],
+   "how": [
+    "Sovita pyöräilymäärään sää- ja kalenterimalli. Anna aiemman lumihuipun pienentyä eri tahtiin pakkasella ja suojasäällä. Valitse puoliintumisajat toiseksi viimeisellä vuodella ja arvioi viimeisellä.",
+    "Fit a calendar and weather model. Allow recent snow peaks to decay at different rates on cold and mild days. Select half-lives on the penultimate year and score the final year."
+   ],
+   "known": [
+    "Sään yhteyttä pyöräilyyn on tutkittu laskuriaineistoilla. Myös aiempien päivien lumitiedot, eksponentiaalinen vaimeneminen ja säännöllistetty regressio ovat tunnettuja.",
+    "Counter studies already examine weather and cycling. Lagged snow, exponential decay and regularised regression are established."
+   ],
+   "proposal": [
+    "Lisää aiemmasta lumihuipusta jäljellä oleva osa, joka ylittää tämänhetkisen syvyyden. Anna sen vaimentua eri tahtiin pakkasella ja suojasäällä. Vertaa samaa säätä, tavallista viivettä ja yhtä vaimenemisaikaa.",
+    "Add the remaining part of a previous snow peak that exceeds the current depth. Allow different decay rates below and above freezing. Compare current weather, an ordinary lag and a single decay rate."
+   ],
+   "pilot": [
+    "Viidestä uudesta Helsingin laskurista vain yhdellä kaksiosainen lumimuisti pienensi vuoden 2025 virhettä vähintään 3 % tavalliseen viiveeseen verrattuna. Tavoite oli kolme viidestä.",
+    "Only one of five additional Helsinki counters showed at least 3% lower 2025 error with two decay rates than with a conventional lag. The target was three of five."
+   ],
+   "test": [
+    "Katso sekä edeltävän vuoden perusteella valittu malli että viimeisen vuoden virheet. Toista toisessa kaupungissa, ennen kuin teet päätelmiä talvihoidosta.",
+    "Inspect both the choice based on the previous year and the final-year errors. Replicate in another city before drawing conclusions about winter maintenance."
+   ],
+   "limit": [
+    "Arvio käyttää saman päivän toteutunutta säätä. Varsinaiseen ennusteeseen tarvittaisiin myös ennustetun sään epävarmuus.",
+    "The estimate uses same-day observed weather. Forecasting would also require uncertainty about future weather."
+   ],
+   "schema": [
+    "Yksi rivi päivää kohti. Anna lämpötila celsiusasteina, sade millimetreinä ja lumi senttimetreinä. Laskurimäärä voi puuttua. Tarvitaan 250 opetuspäivää ja kahtena viimeisenä vuonna kummassakin 100 havaintopäivää.",
+    "One row per date. Temperature in °C, precipitation in mm, snow in cm. Counts may be missing. Supply 250 training days and 100 observed days in each of the last two years."
+   ],
+   "verdict": [
+    "Käytä neljän säämallin paikalliseen vertailuun. Lisämuistin yleinen etu jäi osoittamatta.",
+    "Use for local comparison of four weather models. A general advantage of the added memory was not established."
+   ],
+   "primarySources": [
+    "bike",
+    "fmi"
+   ]
+  },
+  "32": {
+   "kind": "match",
+   "sources": [
+    "hsl"
+   ],
+   "action": [
+    "Kaupunkipyörätiimi voi tutkia, vastaavatko illan vastakkaiset matkat juuri saman aamun reittijakaumaa.",
+    "A bike-share team can test whether evening reverse flows mirror that particular morning’s route mix."
+   ],
+   "data": [
+    "HSL 2021. Huhtikuun arkipäivien 24 vilkkainta aamureittiä. Varsinaisessa kokeessa on 43 arkipäivää touko–kesäkuussa.",
+    "HSL 2021. The 24 busiest April weekday morning routes, evaluated over 43 May–June weekdays."
+   ],
+   "how": [
+    "Muunna reitit osuuksiksi kunkin aamun ja illan kokonaismääristä. Laske pienempien osuuksien summa. Vertaa jokaista aamua kaikkiin muihin saman viikonpäivän iltoihin.",
+    "Convert route counts to shares of each morning and evening. Sum the smaller shares. Compare each morning with every other evening on the same weekday."
+   ],
+   "known": [
+    "Työmatkavirtoja on tutkittu matka-aineistoilla. Ryhmittäinen sekoittaminen on tuttu tapa säilyttää riippuvuuksia tilastollisessa testissä.",
+    "Commuter flows have been studied with trip data. Restricted permutations are an established way to preserve dependence in statistical tests."
+   ],
+   "proposal": [
+    "Laske vaihdettujen iltojen vertailuarvo järjestetyistä reittiosuuksista. Sekoita kokonaisia iltoja saman viikonpäivän sisällä, haluttaessa samassa kuussa. Tarkista myös yksittäisen reitin vakaus jättämällä viikonpäiviä pois.",
+    "Compute the other-evening reference from sorted route shares. Permute whole evenings within weekdays, optionally in the same month. Check individual route stability by leaving weekdays out."
+   ],
+   "pilot": [
+    "HSL:n vuoden 2022 kokeessa valittiin 24 reittiä huhtikuussa. Saman päivän lisä oli touko–elokuussa järjestyksessä 3,98, 2,88, 1,74 ja 2,03 prosenttiyksikköä. Kaikki neljä ylittivät yhden pisteen ja alittivat kuukausikohtaisen p-rajan 0,05.",
+    "The 2022 HSL test selected 24 routes in April. Same-day excess overlap in May through August was 3.98, 2.88, 1.74 and 2.03 percentage points. All four exceeded one point with monthly p below 0.05."
+   ],
+   "test": [
+    "Vertaa eri kuukausia. Testi käyttää 1 999 kokonaisten iltojen vaihtoa, kun aineiston koko sen sallii. Erillinen tarkistus käytti 9 999 vaihtoa. Tulkinta edellyttää iltojen vaihdettavuutta ryhmien sisällä.",
+    "Compare months. Where input size permits the test uses 1,999 whole-evening permutations. An independent check used 9,999. Interpretation assumes exchangeable evenings within each group."
+   ],
+   "limit": [
+    "Paluuta ei voi yhdistää henkilöön. Sää, lomat, kysyntäpiikit ja asemien täyttyminen voivat tuottaa saman havainnon.",
+    "Returns cannot be linked to individuals. Weather, holidays, peaks and full stations can create similar patterns."
+   ],
+   "schema": [
+    "Yksi rivi jokaiselle päivän ja reitin yhdistelmälle. Kirjaa samalle riville aamun A–B-määrä ja illan B–A-määrä. Merkitse aidot nollat.",
+    "One row per day and route. Enter morning A–B and evening B–A on the same row. Record true zeros explicitly."
+   ],
+   "verdict": [
+    "Uusi kausi tuki saman päivän reittijakaumien yhteyttä. Se koskee valittuja reittejä ja päiviä. Henkilöiden paluumatkoja ei tunnisteta.",
+    "A further season supported a same-day link for these routes and dates. Individual return journeys remain unknown."
+   ],
+   "primarySources": [
+    "hsl"
+   ]
+  },
+  "33": {
+   "kind": "opt",
+   "sources": [
+    "hsl",
+    "syn"
+   ],
+   "action": [
+    "Asemavastaava saa suuntaa antavan aloitusvaraston sekä arvion siitä, montako pyörää viiveisiin on varauduttava.",
+    "An operator can estimate opening inventory and a reserve for delayed returns."
+   ],
+   "data": [
+    "HSL, 8.6.2021. Huhtikuun arkipäivien tapahtumamäärällä valitut 24 asemaa. Aineistossa on 7 057 aktiivista asema–minuutti-yhdistelmää.",
+    "HSL, 8 June 2021. The 24 busiest stations by April weekday events, with 7,057 active station–minute pairs."
+   ],
+   "how": [
+    "Seuraa lähtöjen ja käyttövalmiiden palautusten kertymää. Suurin vajaus määrää aloitusvaraston. Kokeile aikaleimojen ääriasentoja ja rajattua määrää lisäviiveitä.",
+    "Track cumulative departures less usable returns. The peak deficit determines opening stock. Test extreme timestamp shifts and a limited number of extra delays."
+   ],
+   "known": [
+    "Kaupunkipyörien alkuvarastoja, asemien tasapainotusta ja siirtoautojen reittejä on tutkittu optimoinnissa.",
+    "Initial stocks, rebalancing and redistribution routes are established bike-share optimisation problems."
+   ],
+   "proposal": [
+    "Laske erikseen lähtöihin tarvittavat käyttövalmiit pyörät ja palautusten viemät telakat. Etsi kullakin hetkellä käyttövalmiutta uhkaavat lisäviiveet ilman kaikkien viivästyvien pyöräjoukkojen luettelointia.",
+    "Separate bikes ready to ride from docks occupied on return. Find the delays that could still affect readiness at each instant without listing every subset of delayed bikes."
+   ],
+   "pilot": [
+    "Pienissä kokeissa käytiin läpi 17 792 tapahtumapolkua. Vuoden 2022 kokeessa 336 asemapäivän 10 080 simuloitua häiriötilannetta pysyivät laskettujen rajojen sisällä.",
+    "Small tests enumerated 17,792 event paths. In the 2022 test, 10,080 simulated disturbances across 336 station-days stayed inside the calculated bounds."
+   ],
+   "test": [
+    "Vertaa pienintä turvallista alkuvarastoa tyhjien telakoiden tarpeeseen. Jos annetut telakat eivät riitä, muuta siirtojen ajoitusta ja laske uudelleen.",
+    "Compare the minimum robust opening stock with required empty spaces. When docks are insufficient, change transfer timing and recompute."
+   ],
+   "limit": [
+    "Ilman kapasiteettia ohjelma laskee tarvittavan tilan. Se ei tunne kirjaamattomia siirtoja, toteutumatta jäänyttä kysyntää eikä yksittäisten pyörien kiertoa.",
+    "Without capacity data the program estimates the space needed. Unrecorded transfers, unmet demand and individual bicycle circulation are unknown."
+   ],
+   "schema": [
+    "Anna yhden päivän asemat, minuutit keskiyöstä, lähdöt ja palautukset. Puuttuva minuutti merkitsee nollaa. Voit lisätä telakat (docks), käyttövalmiit tuonnit (add) ja viennit (remove).",
+    "Give station, minute from midnight, departures and returns for a single day. Missing minutes mean zero events. Optional columns give dock capacity (docks), ready bikes added (add) and removals (remove)."
+   ],
+   "verdict": [
+    "Varasto- ja tilarajat koskevat annettua tapahtumavirtaa ja viiveoletuksia. Tuleva kysyntä on arvioitava erikseen.",
+    "The stock and space bounds apply to the supplied events and delay assumptions. Future demand needs a separate estimate."
+   ],
+   "primarySources": [
+    "hsl"
+   ]
+  },
+  "34": {
+   "kind": "ml",
+   "sources": [
+    "thl",
+    "move"
+   ],
+   "action": [
+    "Hyvinvointikoordinaattori voi arvioida, tuoko 5. luokan kuntatulos lisätietoa 8. luokan tilanteesta kolme vuotta myöhemmin.",
+    "A wellbeing coordinator can test whether grade 5 municipal results add information about grade 8 three years later."
+   ],
+   "data": [
+    "Move! ja Sotkanet, indikaattorit 5477 ja 5478. Heikon fyysisen toimintakyvyn osuus 192 kunnassa, joissa kummankin luokan tiedot ovat saatavilla 2018–2026.",
+    "Move! and Sotkanet indicators 5477 and 5478. Share with low physical functional capacity in 192 municipalities with both grades available in 2018–2026."
+   ],
+   "how": [
+    "Mittaa kunnan ero saman vuoden kuntamediaanista kummallakin luokalla. Opi painot aiemmista kolmen vuoden siirtymistä. Vertailu lisää 8. luokan mediaaniin kolmasosan kummastakin erosta.",
+    "Measure deviations from each grade’s annual median. Learn weights from previous three-year transitions. A fixed rule adds one third of each deviation to the grade 8 median."
+   ],
+   "known": [
+    "Toistuvista poikkileikkauksista muodostettuja ryhmiä ja vakautettua regressiota on käytetty kehityksen arviointiin jo pitkään.",
+    "Pseudo-panels from repeated cross-sections and regularised regression are established approaches to modelling change."
+   ],
+   "proposal": [
+    "Sovita luokkien poikkeamille yhteiset painot. Vertaa kiinteisiin kolmasosiin ja aiempaan viidennen luokan tietoon. Muodosta kuntajoukko vain ennustehetken tiedoilla ja näytä myöhemmin puuttuvat tulokset.",
+    "Fit common weights to grade deviations. Compare with fixed thirds and an earlier grade 5 measure. Form each panel at the forecast date and report outcomes missing later."
+   ],
+   "pilot": [
+    "Vuosien 2024–2026 kokeessa pisteytettiin 580 kunta–vuosi-paria. Keskimääräinen itseisarvovirhe oli opituilla painoilla 6,59, kiinteillä 6,54 ja pelkällä kahdeksannella luokalla 7,11 prosenttiyksikköä.",
+    "Tests in 2024–2026 scored 580 municipality-years. Mean absolute error was 6.59 percentage points with learned weights, 6.54 with fixed weights and 7.11 with grade 8 only."
+   ],
+   "test": [
+    "Tarkista kattavuustaulukko ja kiinteä vertailu. Vuodelle 2027 on tallessa erilliset ennusteet 192 kunnalle. Pisteytä ne tulosten valmistuttua muuttamatta tiedostoja.",
+    "Inspect coverage and the fixed comparison. Separate forecasts are saved for 192 municipalities for 2027. Score them when outcomes arrive, keeping the files unchanged."
+   ],
+   "limit": [
+    "Kuntataso ei seuraa samoja lapsia. Muuttoliike, peitto ja puuttuvat tulokset voivat vääristää vertailua. Vuoden 2027 toteumia ei ole vielä arvioitu.",
+    "Municipalities do not track the same pupils. Migration, coverage and missing results can bias the comparison. The 2027 outcomes have yet to be evaluated."
+   ],
+   "schema": [
+    "Anna kunta, vuosi ja kummankin luokan prosenttiosuus samasta mittarista. Vähintään seitsemän peräkkäistä vuotta. Kussakin lähtövuodessa tarvitaan neljä kuntaa, joiden aiempi sarja on täydellinen.",
+    "Give municipality, year and both grade shares for the same measure. At least seven consecutive years. Each forecast origin needs four municipalities with complete histories to that date."
+   ],
+   "verdict": [
+    "Kahden luokan yhdistelmä tuotti pienemmän virheen kuin yhden luokan vertailu. Kiinteät painot riittivät tässä kokeessa.",
+    "Combining both grades reduced error relative to grade 8 alone. Fixed weights were sufficient in this test."
+   ],
+   "primarySources": [
+    "thl",
+    "move"
+   ]
+  },
+  "35": {
+   "kind": "bounds",
+   "sources": [
+    "thl"
+   ],
+   "action": [
+    "Kuntaraportin tekijä näkee, voiko puuttuvien kuntien tulos muuttaa koko tarkastelun suunnan.",
+    "A municipal analyst can check whether missing results could reverse the reported direction of change."
+   ],
+   "data": [
+    "THL:n Kouluterveyskysely, indikaattori 4727. Vähintään tunnin päivässä liikkuvat 8.- ja 9.-luokkalaiset. Vuosina 2017–2025 mukana on 266 kuntaa, joilta saatiin vähintään yksi tieto.",
+    "THL School Health Promotion study, indicator 4727. Grade 8–9 pupils active for an hour daily. Includes 266 municipalities reporting at least once in 2017–2025."
+   ],
+   "how": [
+    "Pidä havaitut muutokset ennallaan. Salli puutteelliselle kuntaparille valittu enimmäismuutos ja huomioi prosenttien rajat 0 ja 100. Laske keskiarvon pienin ja suurin arvo.",
+    "Keep observed changes fixed. Bound incomplete municipal pairs by a chosen change limit and the 0–100 scale. Compute the smallest and largest mean change."
+   ],
+   "known": [
+    "Vaihteluvälit puuttuvan tiedon vallitessa ja herkkyys oletusten rikkomiselle ovat tunnettuja. Tässä rajataan puutteellisten kuntaparien muutosta.",
+    "Partial identification and sensitivity to violated assumptions are established. Here the constraint concerns changes for incomplete municipality pairs."
+   ],
+   "proposal": [
+    "Laske sekä pienin suunnan kadottava muutosraja että poikkeavien kuntien määrä. Salli käyttäjän valitsema määrä poikkeuksia ja etsi rajaa eniten muuttavat kunnat erikseen kummallekin suunnalle.",
+    "Compute both a tipping change limit and the number of exceptions that can erase the direction. Allow a chosen number of exceptions and find the most influential municipalities for each bound separately."
+   ],
+   "pilot": [
+    "1 120 asetuksen tulokset täsmäsivät 17 920 poikkeusjoukon läpikäyntiin. THL:n vuosien 2023–2025 aineistossa 30 kuntaa 241 havaitusta ylitti kymmenen prosenttiyksikön muutoksen.",
+    "Results for 1,120 settings agreed with enumeration of 17,920 exception sets. In THL data for 2023–2025, 30 of 241 observed municipalities changed by more than ten percentage points."
+   ],
+   "test": [
+    "Vertaa havaittuja ylityksiä oletukseen. Suuren muutoksen kuntien peittäminen koetteli rajoja neljällä vuosiparilla. Poikkeusten oikea määrä ei ole tiedossa puuttuville kunnille.",
+    "Compare observed exceedances with the assumption. Masking municipalities with large changes tested the bounds on four year pairs. The true number of exceptions among missing municipalities is unknown."
+   ],
+   "limit": [
+    "Jokainen kunta painaa yhtä paljon. Rajat koskevat valittua oletusta ja yhtä vuosiparia kerrallaan. Kyseessä ei ole väestöpainotettu valtakunnan tulos.",
+    "Each town has equal weight. Bounds apply to the chosen assumption and one transition at a time. This is not a population-weighted national figure."
+   ],
+   "schema": [
+    "Kunta ja vuosi tarvitaan myös silloin, kun osuus puuttuu. Jätä puuttuva prosentti tyhjäksi. Älä korvaa sitä nollalla.",
+    "Supply municipality and year even for missing values. Leave missing percentages blank rather than entering zero."
+   ],
+   "verdict": [
+    "Täsmällinen herkkyyslaskelma valitulle poikkeusmäärälle. Johtopäätöksen suunta voi riippua oletuksesta.",
+    "Exact sensitivity calculation for the chosen number of exceptions. The direction of the conclusion can depend on that assumption."
+   ],
+   "primarySources": [
+    "thl"
+   ]
+  },
+  "36": {
+   "kind": "bounds",
+   "sources": [
+    "thl",
+    "cdc",
+    "syn"
+   ],
+   "action": [
+    "Kyselyn suunnittelija saa ehdotuksen yhdestä lisätaulukosta, joka rajaisi usean huolen päällekkäisyyttä tehokkaimmin.",
+    "A survey designer can request the most informative additional cross-tabulation for overlapping concerns."
+   ],
+   "data": [
+    "Kouluterveyskysely 2025, 19 maakuntaa. Indikaattori 4727 vähennetään sadasta. Näin saadaan alle tunti liikuntaa päivässä. Muut ehdot ovat alle kahdeksan tuntia unta arkena (3725) ja yksinäisyys (4712).",
+    "School Health Promotion study 2025, 19 regions. Subtract indicator 4727 from 100 for below one hour of activity per day. The other indicators are below eight hours of sleep on weekdays (3725) and loneliness (4712)."
+   ],
+   "how": [
+    "Laske, kuinka monella voisi täyttyä vähintään kaksi kolmesta ehdosta. Kokeile jokaista kysymysparia ja etsi suurin jäljelle jäävä vaihteluväli, kun myös vastauksen tarkkuus huomioidaan.",
+    "Bound the share meeting at least two of three conditions. For each question pair, find the widest remaining interval while allowing for imprecision in the answer."
+   ],
+   "known": [
+    "Vähintään k ehtoa täyttävän osuuden rajat, Fréchet-rajat ja tapahtumayhdistelmien lineaarinen optimointi ovat vakiintunutta todennäköisyyslaskentaa.",
+    "Bounds on k-out-of-n events, Fréchet bounds and linear optimisation of event probabilities are established."
+   ],
+   "proposal": [
+    "Täsmällisillä lähtöluvuilla yhdelle alueelle riittää kahden lähimpänä 50 prosenttia olevan osuuden valinta. Usealle alueelle optimoi yhden yhteisen parin taattu keskimääräinen kavennus. Laske myös riittävä raportointitarkkuus ja huomioi lähtölukujen pyöristys. Tarkkojen lähtölukujen vertailu näyttää, paljonko yksinkertaisella valintasäännöllä voi enintään menettää. Raja ottaa huomioon ryhmämäärän ja tasatilanteet.",
+    "For one region with exact inputs, choose the two shares closest to 50%. For several regions maximise the mean guaranteed gain of one common pair. Also compute sufficient reporting precision and account for rounded inputs. With exact margins the comparison gives a sharp upper bound on the loss from the shortcut. It accounts for the group count and possible ties."
+   ],
+   "pilot": [
+    "Yhdysvaltain kyselyn 12 112 vastauksella sama A–C-pari kavensi neljän luokkatason keskimääräisen välin 46,39 pisteestä 23,18 pisteeseen. Luokkakohtainen valinta ja luokittain sovellettu yksinkertainen sääntö antoivat kumpikin 23,09. Kahden kuvitteellisen alueen yhteisoptimointi toi 9 pisteen lisähyödyn.",
+    "In 12,112 US survey responses, using A and C for all four grades narrowed mean width from 46.39 to 23.18 points. Choosing by grade and the grade-specific simple rule both gave 23.09. Joint optimisation gained 9 more points in a two-area simulation."
+   ],
+   "test": [
+    "Neljässä aiemmassa YRBS-kyselyssä (43 357 täydellistä vastausta) yksi pari vuodessa kavensi keskileveyden 44,81 pisteestä 24,23 pisteeseen. Yksinkertainen sääntö valitsi joka vuosi saman parin kuin optimointi. Kaikki 96 tarkistettua väliä sisälsivät havaitun osuuden, myös pyöristyskokeessa.",
+    "In four earlier YRBS waves (43,357 complete responses), one pair per year reduced mean width from 44.81 to 24.23 points. The simple rule chose the same pair as the optimiser in every year. All 96 checked intervals included the observed share, including the sensitivity test with rounded inputs."
+   ],
+   "limit": [
+    "Osuuksien on kuvattava samaa joukkoa. Muuten tulos on suunnitteluskenaario. Säädä lähtöosuuksien ja ristiosuuksien tarkkuus erikseen. Virhemarginaalit eivät poista vastauskatoa. Yhdysvaltain esimerkin kolmas ehto on joukkueurheiluun osallistumattomuus.",
+    "Shares must refer to the same population. Otherwise treat the result as a planning scenario. Set input and joint tolerances separately. Rounding bounds cannot correct nonresponse. The US example uses no sports team participation as the third item."
+   ],
+   "schema": [
+    "Yksi rivi aluetta kohti. Anna kolme prosenttiosuutta samasta perusjoukosta. Sarakkeet ab, bc ja ca ovat ehdot täyttävien yhteisosuuksia koko joukosta. Vaihda aiheiden nimet sarakkeilla label_a, label_b ja label_c.",
+    "One row per region with three percentages from a common population. Optional ab, bc and ca give pairwise intersections as percentages of the entire group. Customise names with label_a, label_b and label_c."
+   ],
+   "verdict": [
+    "Aluekohtaiselle säännölle on matemaattinen perustelu. Eri alueiden yhteisen valinnan etu riippuu osuuksista ja tarkkuudesta.",
+    "The single-region rule has a mathematical derivation. Gains from a common choice across regions depend on the shares and precision."
+   ],
+   "primarySources": [
+    "thl"
+   ]
+  },
+  "37": {
+   "kind": "match",
+   "sources": [
+    "wball",
+    "league"
+   ],
+   "action": [
+    "Joukkueanalyytikko voi verrata kahta joukkuetta saman vastustajan ja pelipaikan otteluissa ja tarkistaa, paljonko tulos riippuu peliparien valinnasta.",
+    "An analyst can compare two teams facing the same opponents at equivalent venues and inspect how much the result depends on the matched games."
+   ],
+   "data": [
+    "Suomen ja Ruotsin naisten maajoukkueiden 552 ottelua muita maita vastaan 2000–2025.",
+    "The Finnish and Swedish women’s national teams played 552 included matches against other opponents in 2000–2025."
+   ],
+   "how": [
+    "Ryhmittele ottelut vastustajan ja pelipaikan mukaan. Muodosta aikajärjestyksen säilyttäen mahdollisimman monta paria annetun päivärajan sisällä. Kukin peli käytetään vain kerran.",
+    "Group games by opponent and venue type. Make as many chronological pairs as possible within the day limit. Use each match at most once."
+   ],
+   "known": [
+    "Matching Bounds -tutkimuksessa tarkastellaan useiden sallittujen paritusten tuottamia eri tuloksia. Myös vastustajien huomiointi joukkuevertailussa on vakiintunutta.",
+    "Matching Bounds research considers the range of estimates across valid pairings. Controlling for opposition in sports comparisons is also established."
+   ],
+   "proposal": [
+    "Rajaa vastustaja, pelipaikka, päiväväli ja aikajärjestys. Etsi suurimmalla parimäärällä pienin aikaero sekä tuloksen molemmat ääriarvot. Näytä kaikki kolme toteuttavaa otteluparilistaa.",
+    "Constrain opponent, venue, date distance and order. Among maximum-size matches find minimum time distance and the two extreme results. Show the three sets of fixture pairs that attain them."
+   ],
+   "pilot": [
+    "Veikkausliigan runkosarjoissa 2023 ja 2024 kaikki 132 joukkueparivertailua saivat täyden peiton pitkällä aikarajalla. 30 päivän rajalla vain 81 vertailua saavutti 30 %:n peiton. Naisten Suomi–Ruotsi-esimerkissä peitto oli 22,5 %.",
+    "In the 2023 and 2024 Finnish league regular seasons all 132 comparisons reached full coverage with a long window. At 30 days, only 81 reached 30% coverage. Coverage was 22.5% for Finland and Sweden women."
+   ],
+   "test": [
+    "Vaihda päiväraja 30:stä 180:een. Tarkista peitto, parimäärä ja tuloksen suunta myös muilla suurimman koon parituksilla.",
+    "Change the day limit from 30 to 180. Inspect coverage, pair count and the sign of the comparison under alternative maximum-size pairings."
+   ],
+   "limit": [
+    "Vaihteluväli kertoo parituksen herkkyydestä. Se ei ole joukkueiden tasoeron luottamusväli. Matala peitto rajaa tulkinnan vain pieneen osaan peleistä.",
+    "The range describes matching sensitivity. It is not a confidence interval for team strength. Low coverage restricts conclusions to a small share of matches."
+   ],
+   "schema": [
+    "Anna kahden joukkueen pelit muita vastaan, yksi ottelu päivässä joukkuetta kohti. Merkitse koti H, vieras A tai neutraali N ja maaliero oman joukkueen suunnasta.",
+    "Include games by two teams against other sides, at most one per team and date. Use H, A or N for venue and goal difference from the focal team’s perspective."
+   ],
+   "verdict": [
+    "Toimii varsinkin tasapainoisissa sarjoissa. Tarkista otteluohjelman peitto ennen joukkueiden vertailua.",
+    "Particularly useful for balanced leagues. Inspect fixture coverage before comparing teams."
+   ],
+   "primarySources": [
+    "wball"
+   ]
+  },
+  "38": {
+   "kind": "match",
+   "sources": [
+    "mball"
+   ],
+   "action": [
+    "Valmennus voi verrata nopeita tasoituksia tilanteeseen, jossa maalien ajat ja loppulukemat säilyvät mutta maalintekijäjoukkueiden järjestys vaihtelee.",
+    "Coaches can compare quick equalisers with a reference preserving goal times and final scores while varying who scores when."
+   ],
+   "data": [
+    "Suomen miesten maajoukkue 1990–2025. Aineiston 392 ottelusta 188 täytti ehdot. Mukana on 492 maalia yksikäsitteisillä minuuteilla.",
+    "Finland men’s national team, 1990–2025. Of 392 matches, 188 qualified, with 492 goals at distinct recorded minutes."
+   ],
+   "how": [
+    "Aloita seuranta, kun tasatilanne muuttuu yhden maalin tappioksi. Tasoituksen on oltava seuraava maali. Laske vertailun odotetut tilanteet ja tasoitukset täsmällisesti kaikista sallituista järjestyksistä.",
+    "Start when a draw becomes a one-goal deficit. The equaliser must be the next goal. Compute expected opportunities and successes exactly across admissible scoring sequences."
+   ],
+   "known": [
+    "Maaliprosesseja, maalien ajoitusta ja pelitilanteen yhteyttä seuraavaan maaliin on tutkittu muun muassa Poisson-malleilla.",
+    "Goal processes, timing and the relation between score state and the next goal have been studied with models including Poisson processes."
+   ],
+   "proposal": [
+    "Pidä maaliajat ja loppulukema ennallaan. Jaa odotettu tasoitusten lukumäärä odotetulla tilannemäärällä erikseen kullekin aikaikkunalle. Arvo kokonaisia otteluita, jotta kahden joukkueen näkökulmat pysyvät yhdessä.",
+    "Keep goal times and final scores. Divide expected equalisers by expected opportunities for each time window. Resample whole matches so views of both teams stay together."
+   ],
+   "pilot": [
+    "Miesten EM-aineiston 323 ottelusta 273 soveltui analyysiin. Joukkue tasoitti 15 minuutissa 40 kertaa 299 tilanteessa (13,38 %). Vertailuarvo oli 13,87 % ja eron 95 %:n uudelleenotantaväli −2,87…+1,80 prosenttiyksikköä.",
+    "Of 323 men’s EURO matches, 273 were eligible. Equalisers followed in 15 minutes on 40 of 299 occasions (13.38%). The comparison gave 13.87%, with a 95% resampling interval for the gap of −2.87 to +1.80 percentage points."
+   ],
+   "test": [
+    "Tarkista riittävä seuranta-aika ja maaliaikojen yksiselitteisyys. Vertailu tarkistettiin 1 546 maalijärjestyksellä. Epävarmuutta tutkittiin 2 000 ottelutason uusintaotoksella.",
+    "Check available follow-up and unambiguous goal times. The comparison was verified against 1,546 goal orders. Uncertainty used 2,000 match-level resamples."
+   ],
+   "limit": [
+    "Maalittomat, ristiriitaiset ja epäselvästi ajoitetut pelit on rajattu pois. Loppulukemaan ehdollistettu vertailu ei mittaa henkistä kanttia.",
+    "Scoreless, inconsistent and ambiguous games are excluded. Conditioning on the final score cannot measure mental resilience."
+   ],
+   "schema": [
+    "Anna kaikki maalit, yksi rivi maalia kohti. Minuutti 1–90, yksilöllinen pelinäkökulman (game) sisällä. Oma maali 1, vastustajan 0. Kahden vastakkaisen näkökulman yhteinen ottelutunnus kuuluu fixture-sarakkeeseen.",
+    "Supply every goal as one row. Minutes 1–90 must be unique within each view (game). A goal for the team is 1, against is 0. Use a shared fixture ID for two opposite views of a match."
+   ],
+   "verdict": [
+    "Esimerkissä eron suunta jäi avoimeksi. Käytä tapahtumajärjestysten vertailuun, vältä tulkintoja joukkueen henkisistä ominaisuuksista.",
+    "The gap had no clear direction in this sample. Compare event sequences without attributing differences to team psychology."
+   ],
+   "primarySources": [
+    "mball"
+   ]
+  },
+  "39": {
+   "kind": "detect",
+   "sources": [
+    "syn",
+    "wc"
+   ],
+   "action": [
+    "Suunnistuskilpailun tulospalvelu voi poimia leimaukset, joiden molemmin puolin näkyy toisiaan kumoavia aikapoikkeamia.",
+    "An orienteering results team can find controls with offsetting time deviations on the two adjacent legs."
+   ],
+   "data": [
+    "Simulaatio, jossa 30 suunnistajaa juoksee 18 rastiväliä. Kymmenen leimaa on siirretty ja kymmeneen suoritukseen on lisätty pysähdys.",
+    "Simulation with 30 runners on 18 legs. Ten timestamps are shifted and ten runners have a genuine stop."
+   ],
+   "how": [
+    "Etsi hitaasti ja nopeasti kuljettujen vierekkäisten rastivälien pareja, joiden yhteisaika on tavanomainen. Vertaa sääntöä erikseen opetettuun malliin. Avaa taulukosta tarkistettavat leimat.",
+    "Look for adjacent slow and fast legs with a near-ordinary combined time. Compare the rule with a separately trained model. Inspect the flagged controls in the table."
+   ],
+   "known": [
+    "SplitsBrowser ja muut suunnistustyökalut vertaavat rastiväliaikoja ja arvioivat aikahukkaa. Päätöspuiden tehostaminen ja polun optimointi ovat tunnettuja.",
+    "SplitsBrowser and other orienteering tools compare split times and estimate losses. Boosted decision trees and path optimisation are established."
+   ],
+   "proposal": [
+    "Sovita vauhti ilman kahta tutkittavaa väliä. Pisteytä vastakkaisia poikkeamia joko säännöllä tai 70 puun mallilla. Erilliselle listalle voit jakaa tarkistusajan koko tapahtuman kesken niin, ettei yksikään väliaika toistu. Listan vähimmäispisteet tarkistetaan ennen valintaa.",
+    "Leave both inspected legs out of the pace fit. Score compensating deviations with a rule or a 70-tree model. Optionally allocate a fixed number of checks across the entire event without reusing a split. The minimum queue score is applied before selection."
+   ],
+   "pilot": [
+    "Kuopion MM-kilpailujen neljästä profiilista muodostetuissa 320 simulaatiossa opitun mallin F1 oli 0,746 ja vastamerkkisäännön 0,458. Väärät löydöt vähenivät 3 814:stä 451:een. Löytyneiden siirtojen osuus laski 74:stä 70 prosenttiin.",
+    "Across 320 simulations based on four Kuopio world championship profiles, learned F1 was 0.746 versus 0.458 for an opposite-sign rule. False positives fell from 3,814 to 451. Recall fell from 74% to 70%."
+   ],
+   "test": [
+    "Toisessa kokeessa 30 pisteen vähimmäisraja vähensi turhia tarkistuksia 1 280:stä 292:een 160 simulaatioradalla ilman siirrettyjä leimoja. Virheitä sisältäneillä 400 radalla havaittiin 2 228 siirtoa 3 200:sta. Ilman rajaa löytyi 2 372. Pistemäärä ei vahvista virhettä.",
+    "With a minimum queue score of 30, unnecessary checks fell from 1,280 to 292 on 160 simulated courses with no shifts. On 400 courses with shifts, 2,228 of 3,200 were found, compared with 2,372 without a minimum. Scores cannot confirm errors."
+   ],
+   "limit": [
+    "Virheet lisättiin simulaatioon. Mallin piste ei ole havainnon virhetodennäköisyys. Myös reitinvalinta voi synnyttää kuvion. Tarkista alkuperäinen loki ja rata ennen johtopäätöksiä.",
+    "Shifts were injected into simulations. The score is not a probability that the observed time is wrong. Route choice can look similar. Verify the original log and course."
+   ],
+   "schema": [
+    "Syötä 5 tai useamman suunnistajan kaikki väliajat sekunteina samalta radalta. Käytä 7–55 peräkkäistä väliä. Anna välin kesto, älä kertynyttä aikaa. Vähimmäispisteet vaikuttavat erilliseen tarkistuslistaan, kun listan koko on vähintään yksi.",
+    "Supply all individual leg durations in seconds for at least five runners on the same 7–55 consecutive legs. Use split durations, not cumulative times. Set the queue size above zero to use the minimum score."
+   ],
+   "verdict": [
+    "Kokeellinen tarkistuslista ajanottajalle. Kahdeksasta profiilin ja kohinan yhdistelmästä neljä saavutti molemmat alkuperäiset tavoitteet. Todellisista virheistä tarvitaan varmennettu loki.",
+    "An experimental review list for timekeepers. Four of eight profile and noise combinations met both original targets. Real errors require independent log evidence."
+   ],
+   "primarySources": [
+    "syn"
+   ]
+  },
+  "40": {
+   "kind": "detect",
+   "sources": [
+    "syn",
+    "taps"
+   ],
+   "action": [
+    "Muodostelmaluistelun valmentaja saa listan liikkeistä, jotka kannattaa katsoa uudelleen musiikin kanssa.",
+    "A synchronised skating coach gets a shortlist of movements to review against the music."
+   ],
+   "data": [
+    "Simuloitu ohjelma, 12 luistelijaa ja 32 liikettä. Mukana on suunniteltuja aaltoja, yhteistä rytminvaihtelua, puuttuvia havaintoja ja 12 viivästettyä suoritusta.",
+    "Simulated programme with 12 skaters and 32 cues. It includes planned waves, collective drift, missing observations and 12 delayed events."
+   ],
+   "how": [
+    "Vähennä suunniteltu porrastus. Vertaa ryhmään tai ulkoiseen kelloon. Kun otat käyttöön sekä ulkoisen kellon että jaksot, saat myös erillisen listan samaan suuntaan siirtyvistä ryhmistä ja yksittäisistä mittauksista.",
+    "Subtract the planned stagger. Compare against peers or an external clock. Turn on both the external clock and interval fitting to obtain a separate list of groups shifting in the same direction, plus their recorded cues."
+   ],
+   "known": [
+    "Ryhmäliikkeen synkronia, anturien kellokorjaukset ja muutospisteiden haku ovat tuttuja tutkimusaiheita.",
+    "Group synchrony, clock offsets in sensors and change-point detection are established research topics."
+   ],
+   "proposal": [
+    "Sovita enintään 20 liikkeen yhteinen jakso kalibroidusta ajasta. Salli puuttuvia havaintoja ja anna etukäteen mitattu virheiden riippuvuus. Optimoi erillisten jaksojen kokonaispisteet ja pidä yksilömalli vertailuna. Jos käytössä on riippumaton vertailupulssi, vähennä mitattu kellovirhe liikkeittäin.",
+    "Fit common shifts lasting up to 20 cues against calibrated time. Allow missing observations and known noise correlation. Optimise the total score of separated intervals, keeping the individual model as a comparison. If available, subtract an independently measured, cue-specific clock error."
+   ],
+   "pilot": [
+    "Yksilömallin F1 oli 0,826 tunnetulla 70 ms:n satunnaiskohinalla. Peräkkäisten virheiden riippuvuus heikensi tulosta. Korjaus poisti vääriä jaksoja, mutta löysi tällöin vain pienen osan oikeista viiveistä.",
+    "The individual model reached F1 0.826 for known, independent 70 ms noise. Serial correlation reduced performance. The correction removed false intervals but found only a small fraction of real shifts in that simulation."
+   ],
+   "test": [
+    "Simulaatiossa 8 henkilöä myöhästyi 180 ms viidessä liikkeessä. Kun mittauskohina oli 70 ms ja peräkkäisten virheiden riippuvuus 0,7, ryhmämalli sai F1-arvon 0,988. Erillisessä kellokokeessa väärä ryhmäjakso näkyi kaikissa 120 ohjelmassa ilman korjausta. Vertailupulssin 10 ms:n kohinalla tällaisia ohjelmia oli 0 ja 50 ms:n kohinalla 116.",
+    "Eight simulated participants were 180 ms late on five cues. With 70 ms noise and autocorrelation 0.7, group F1 was 0.988. In the separate clock stress test, a false group interval appeared in all 120 programmes without correction. With 10 ms reference pulse noise this fell to 0 programmes and with 50 ms noise to 116."
+   ],
+   "limit": [
+    "Yhteinen kellovirhe voi näyttää ryhmän viiveeltä. Varmista kellot ja tarkista ehdotukset videolta. Yksilömallin riippuvuuskorjaus voi peittää viiveitä. Luisteluharjoituksista ei vielä ole varmennettua aineistoa. Älä päättele vertailukellon lukemaa luistelijoiden omasta ajoituksesta.",
+    "A shared clock error can look like a group delay. Verify timing and review the video. Individual correlation correction can hide delays. There is no verified on-ice dataset yet. Do not infer the reference from the athletes themselves."
+   ],
+   "schema": [
+    "Anna tunnus ja liikenumero sekä suunniteltu ja havaittu aika millisekunteina samasta nollapisteestä. Tarvitaan 4–80 osallistujaa, jokaiselta vähintään viisi liikettä ja kullekin liikkeelle neljä havaintoa. offset_ms on henkilökohtainen kellokorjaus. clock_ms on mittauskellon aika miinus riippumaton vertailuaika. Anna sama arvo liikkeen vähintään yhdelle riville jokaiselle liikkeelle tai jätä sarake pois. Molemmat vähennetään ulkoisessa aikavertailussa.",
+    "Supply a code, cue and planned and recorded times in ms relative to the same origin. Use 4–80 people, at least five cues per person and four observations per cue. offset_ms is a personal calibration. clock_ms is the recording clock minus an independent reference. Include one consistent value on at least one row of every cue, or omit the column. Both corrections are subtracted for external timing."
+   ],
+   "verdict": [
+    "Kokeellinen työkalu harjoitusvideon ajoituksen tarkistamiseen. Varmenna kello ja katso liike videolta.",
+    "Experimental timing review for training footage. Check the clock and inspect the movement on video."
+   ],
+   "primarySources": [
+    "syn"
+   ]
+  }
+ }
+}

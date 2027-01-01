@@ -1,12 +1,12 @@
 # Liikelabra
 
-[Suomeksi](README.md) · Pilots 21–40 · Reserved DOI 10.5281/zenodo.25854249 · [Citation](CITATION.cff)
+[Suomeksi](README.md) · Pilots 21–40 · [DOI 10.5281/zenodo.25854249](https://doi.org/10.5281/zenodo.25854249) · [Citation](CITATION.cff)
 
 **Which sports facilities are within reach if two sites close? Can missing municipal data change the direction of a trend?** Explore these and 18 other questions in a local browser. The pilots combine data analysis, optimisation, simulation and machine learning. Switch between Finnish and English at any time.
 
-[Browser app](jakelu/Liikelabra.html) · [Excel samples](jakelu/Liikelabra-esimerkit.xlsx) · [PDF guide](jakelu/Liikelabra-guide.pdf) · [Editable slides](jakelu/Liikelabra-guide.pptx) · [Research report in Finnish](jakelu/Liikelabra-tutkimus.pdf)
+[Download the browser app · HTML](https://github.com/juhanimerilehto/liikelabra/releases/download/v1.0.0/Liikelabra.html) · [Download the collection · ZIP](https://github.com/juhanimerilehto/liikelabra/releases/download/v1.0.0/Liikelabra-1.0.zip) · [Excel samples](jakelu/Liikelabra-esimerkit.xlsx) · [PDF guide](jakelu/Liikelabra-guide.pdf) · [Editable slides](jakelu/Liikelabra-guide.pptx) · [Research report in Finnish](jakelu/Liikelabra-tutkimus.pdf)
 
-Right-click [Liikelabra.html](https://raw.githubusercontent.com/juhanimerilehto/liikelabra/main/jakelu/Liikelabra.html), choose **Save link as**, keep the `.html` extension and open the saved file in a browser. To get all materials, use [Download ZIP](https://github.com/juhanimerilehto/liikelabra/archive/refs/heads/main.zip).
+The HTML file works on its own. The ZIP also includes the guides, examples and source code.
 
 ## Try a first example
 
@@ -85,8 +85,10 @@ Python accepts a path object, table text, dictionary records or a DataFrame with
 
 Browser checks covered Brave, Chrome, Edge and Firefox on Windows. Verify experimental flags against the original records. Consider uncertainty and context before relying on any result, particularly for decisions affecting people.
 
-## About this collection
+## Credits and terms
 
-Juhani Merilehto maintains this collection. Development and documentation were AI-assisted. The software is available under the [MIT license](LICENSE). The illustration and external data have separate terms. The evaluation does not establish worldwide priority or independent field validation.
+Collection maintainer · Juhani Merilehto · University of Turku - Faculty of Technology
 
-See also [Sports Data Pilots](https://github.com/juhanimerilehto/sports-data-pilots), the first 20 Python pilots.
+AI-assisted development and documentation. [MIT](LICENSE) covers the code. External data and artwork have their own terms.
+
+[Sports Data Pilots](https://github.com/juhanimerilehto/sports-data-pilots) includes pilots 01–20.

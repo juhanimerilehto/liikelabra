@@ -1,0 +1,32 @@
+{
+  "Brave": {
+    "version": "159.0.8154.113",
+    "standalone": 20,
+    "SUITE": 20,
+    "FI": 20,
+    "EN": 20,
+    "XLSX": 20,
+    "PNG": 5,
+    "errors": []
+  },
+  "Chrome": {
+    "version": "159.0.8154.113",
+    "standalone": 20,
+    "SUITE": 20,
+    "FI": 20,
+    "EN": 20,
+    "XLSX": 20,
+    "PNG": 5,
+    "errors": []
+  },
+  "Edge": {
+    "version": "159.0.4402.78",
+    "standalone": 20,
+    "SUITE": 20,
+    "FI": 20,
+    "EN": 20,
+    "XLSX": 20,
+    "PNG": 5,
+    "errors": []
+  }
+}

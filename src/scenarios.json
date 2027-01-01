@@ -1,0 +1,186 @@
+{
+ "21": {
+  "options": {
+   "cut": 15
+  },
+  "text": [
+   "Nosta säästötavoite 15 prosenttiin.",
+   "Raise the target cut to 15%."
+  ]
+ },
+ "22": {
+  "options": {
+   "protect": 0
+  },
+  "text": [
+   "Poista avustuslajien vähimmäispainot.",
+   "Remove the minimum weight for each stream."
+  ]
+ },
+ "23": {
+  "options": {
+   "absent": 2
+  },
+  "text": [
+   "Kokeile kahta yhtäaikaista poissaoloa.",
+   "Test two simultaneous absences."
+  ]
+ },
+ "24": {
+  "options": {
+   "preferred": 1100
+  },
+  "text": [
+   "Siirrä toiveaika kello 18.20:een.",
+   "Move the preferred time to 18:20."
+  ]
+ },
+ "25": {
+  "options": {
+   "gapWeight": 0
+  },
+  "text": [
+   "Jätä tauon pituus huomioimatta.",
+   "Ignore the duration of a break."
+  ]
+ },
+ "26": {
+  "options": {
+   "cluster": 150
+  },
+  "text": [
+   "Yhdistä kentät 150 metrin etäisyydellä.",
+   "Merge pitches within 150 metres."
+  ]
+ },
+ "27": {
+  "options": {
+   "error": 0
+  },
+  "text": [
+   "Käsittele ruutujen keskikohdat tarkkoina.",
+   "Treat cell centres as exact positions."
+  ]
+ },
+ "28": {
+  "options": {
+   "sectors": 1
+  },
+  "text": [
+   "Tarkista myös ruudun osat. Kohdepari saa vaihtua kodin tarkan sijainnin mukaan.",
+   "Check smaller areas. Allow the pair of venues to change with the exact home location."
+  ]
+ },
+ "29": {
+  "options": {
+   "audits": 1
+  },
+  "text": [
+   "Käytä aikaa vain yhteen tarkistukseen.",
+   "Allow just one site check."
+  ]
+ },
+ "30": {
+  "options": {
+   "window": 0
+  },
+  "text": [
+   "Vertaa vain täsmälleen samoja tunteja.",
+   "Only match the exact same hours."
+  ]
+ },
+ "31": {
+  "options": {
+   "maxDays": 1
+  },
+  "text": [
+   "Rajaa muistiaika yhteen päivään.",
+   "Limit the memory search to one day."
+  ]
+ },
+ "32": {
+  "options": {
+   "withinMonth": 1
+  },
+  "text": [
+   "Vertaa vain saman kuukauden päiviä.",
+   "Compare only dates in the same month."
+  ]
+ },
+ "33": {
+  "options": {
+   "delay": 0,
+   "clock": 0,
+   "faults": 0
+  },
+  "text": [
+   "Ota palautukset heti takaisin käyttöön.",
+   "Make returns available immediately."
+  ]
+ },
+ "34": {
+  "options": {
+   "ridge": 0
+  },
+  "text": [
+   "Kokeile ilman painojen vakautusta.",
+   "Remove weight regularisation."
+  ]
+ },
+ "35": {
+  "options": {
+   "step": 10
+  },
+  "text": [
+   "Rajaa puuttuvien parien muutos 10 prosenttiyksikköön.",
+   "Cap changes in incomplete pairs at 10 percentage points."
+  ]
+ },
+ "36": {
+  "options": {
+   "marginal": 0.5
+  },
+  "text": [
+   "Oleta lähtöosuuksien pyöristys kokonaisprosenttiin ja salli ±0,5 prosenttiyksikön virhe.",
+   "Allow ±0.5 points for input shares rounded to whole percents."
+  ]
+ },
+ "37": {
+  "options": {
+   "days": 720
+  },
+  "text": [
+   "Laajenna paritusikkuna 720 päivään.",
+   "Extend the matching window to 720 days."
+  ]
+ },
+ "38": {
+  "options": {
+   "window": 25
+  },
+  "text": [
+   "Salli tasoitukseen 25 minuuttia.",
+   "Allow 25 minutes for an equaliser."
+  ]
+ },
+ "39": {
+  "options": {
+   "ranked": 1,
+   "review": 8
+  },
+  "text": [
+   "Kokeile opetettua mallia ja avaa lisätuloksista kahdeksan leiman tarkistuslista.",
+   "Try the trained model and open the eight-control review queue in further results."
+  ]
+ },
+ "40": {
+  "options": {
+   "episodes": 1,
+   "external": 1
+  },
+  "text": [
+   "Sovita poikkeamajaksot ulkoiseen aikaan ja arvioi kohina aineistosta. Tarkista kellokorjaukset.",
+   "Fit intervals against external time and estimate noise from the data. Check clock offsets."
+  ]
+ }
+}

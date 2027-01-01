@@ -1,0 +1,154 @@
+{
+  "Python": "3.10.9",
+  "node": "v20.7.0",
+  "assertions": "compare integers, keys and tables, floating values abs 1e-7 rel 1e-8, excluding machine times and Node version in roles",
+  "checks": [
+    "sources",
+    "examples",
+    "excel-data",
+    "forecast",
+    "planes"
+  ],
+  "results": {
+    "reference": {
+      "seconds": 3.64,
+      "passed": true
+    },
+    "stress": {
+      "seconds": 16.02,
+      "passed": true
+    },
+    "holdout": {
+      "seconds": 6.39,
+      "passed": true
+    },
+    "transfer": {
+      "seconds": 11.44,
+      "passed": true
+    },
+    "priority": {
+      "seconds": 1.62,
+      "passed": true
+    },
+    "stability": {
+      "seconds": 3.11,
+      "passed": true
+    },
+    "sectors": {
+      "seconds": 1.81,
+      "passed": true
+    },
+    "inverse": {
+      "seconds": 5.56,
+      "passed": true
+    },
+    "roles": {
+      "seconds": 0.8,
+      "passed": true
+    },
+    "train39": {
+      "seconds": 71.2,
+      "passed": true
+    },
+    "product-clubs": {
+      "seconds": 9.31,
+      "passed": true
+    },
+    "product-places": {
+      "seconds": 8.27,
+      "passed": true
+    },
+    "product-travel": {
+      "seconds": 8.55,
+      "passed": true
+    },
+    "product-health": {
+      "seconds": 2.14,
+      "passed": true
+    },
+    "product-identity": {
+      "seconds": 5.86,
+      "passed": true
+    },
+    "product-sports": {
+      "seconds": 21.86,
+      "passed": true
+    },
+    "product-followup": {
+      "seconds": 23.64,
+      "passed": true
+    },
+    "selection25": {
+      "seconds": 20.64,
+      "passed": true
+    },
+    "transfer39": {
+      "seconds": 17.47,
+      "passed": true
+    },
+    "interval40": {
+      "seconds": 59.14,
+      "passed": true
+    },
+    "clock40": {
+      "seconds": 11.41,
+      "passed": true
+    },
+    "applications": {
+      "seconds": 18.48,
+      "passed": true
+    },
+    "queue39": {
+      "seconds": 131.05,
+      "passed": true
+    },
+    "rounding36": {
+      "seconds": 5.33,
+      "passed": true
+    },
+    "pairs-clock": {
+      "seconds": 40.89,
+      "passed": true
+    },
+    "group40": {
+      "seconds": 46.92,
+      "passed": true
+    },
+    "cohorts36": {
+      "seconds": 1.31,
+      "passed": true
+    },
+    "review39": {
+      "seconds": 112.62,
+      "passed": true
+    },
+    "reference40": {
+      "seconds": 19.78,
+      "passed": true
+    },
+    "regret36": {
+      "seconds": 4.98,
+      "passed": true
+    },
+    "geometry26": {
+      "seconds": 6.31,
+      "passed": true
+    },
+    "dependence29": {
+      "seconds": 18.39,
+      "passed": true
+    },
+    "swaps22": {
+      "seconds": 6.64,
+      "passed": true
+    },
+    "annual22": {
+      "seconds": 21.05,
+      "passed": true
+    },
+    "drift30": {
+      "seconds": 48.38,
+      "passed": true
+    }
+  }
+}

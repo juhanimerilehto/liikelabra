@@ -1,0 +1,266 @@
+[
+  {
+    "city": "Espoo",
+    "code": 49,
+    "cells": 302,
+    "population": 318071,
+    "venues": {
+      "hall": 103,
+      "pitch": 194,
+      "swim": 27,
+      "gym": 110
+    },
+    "fee": {
+      "unknown": 91,
+      "yes": 98,
+      "no": 5
+    }
+  },
+  {
+    "city": "Vantaa",
+    "code": 92,
+    "cells": 211,
+    "population": 244088,
+    "venues": {
+      "hall": 116,
+      "gym": 90,
+      "swim": 8,
+      "pitch": 185
+    },
+    "fee": {
+      "yes": 155,
+      "unknown": 26,
+      "no": 4
+    }
+  },
+  {
+    "city": "Lahti",
+    "code": 398,
+    "cells": 398,
+    "population": 120430,
+    "venues": {
+      "hall": 42,
+      "swim": 22,
+      "gym": 54,
+      "pitch": 63
+    },
+    "fee": {
+      "unknown": 60,
+      "yes": 3
+    }
+  },
+  {
+    "city": "Pori",
+    "code": 609,
+    "cells": 712,
+    "population": 81810,
+    "venues": {
+      "hall": 31,
+      "swim": 12,
+      "gym": 17,
+      "pitch": 76
+    },
+    "fee": {
+      "unknown": 40,
+      "yes": 31,
+      "no": 5
+    }
+  },
+  {
+    "city": "Kouvola",
+    "code": 286,
+    "cells": 1422,
+    "population": 77016,
+    "venues": {
+      "hall": 33,
+      "swim": 18,
+      "gym": 18,
+      "pitch": 61
+    },
+    "fee": {
+      "unknown": 40,
+      "yes": 20,
+      "no": 1
+    }
+  },
+  {
+    "city": "Joensuu",
+    "code": 167,
+    "cells": 1087,
+    "population": 78017,
+    "venues": {
+      "hall": 28,
+      "pitch": 39,
+      "swim": 35,
+      "gym": 18
+    },
+    "fee": {
+      "yes": 3,
+      "unknown": 36
+    }
+  },
+  {
+    "city": "Lappeenranta",
+    "code": 405,
+    "cells": 795,
+    "population": 72477,
+    "venues": {
+      "hall": 24,
+      "swim": 27,
+      "gym": 18,
+      "pitch": 56
+    },
+    "fee": {
+      "unknown": 53,
+      "yes": 2,
+      "no": 1
+    }
+  },
+  {
+    "city": "Hämeenlinna",
+    "code": 109,
+    "cells": 1038,
+    "population": 67946,
+    "venues": {
+      "hall": 27,
+      "gym": 32,
+      "pitch": 84,
+      "swim": 40
+    },
+    "fee": {
+      "unknown": 49,
+      "yes": 34,
+      "no": 1
+    }
+  },
+  {
+    "city": "Vaasa",
+    "code": 905,
+    "cells": 217,
+    "population": 71458,
+    "venues": {
+      "hall": 35,
+      "swim": 12,
+      "gym": 11,
+      "pitch": 77
+    },
+    "fee": {
+      "unknown": 35,
+      "yes": 37,
+      "no": 5
+    }
+  },
+  {
+    "city": "Kotka",
+    "code": 285,
+    "cells": 174,
+    "population": 49461,
+    "venues": {
+      "hall": 32,
+      "swim": 5,
+      "gym": 7,
+      "pitch": 37
+    },
+    "fee": {
+      "yes": 23,
+      "unknown": 14
+    }
+  },
+  {
+    "city": "Mikkeli",
+    "code": 491,
+    "cells": 1598,
+    "population": 50964,
+    "venues": {
+      "hall": 23,
+      "swim": 30,
+      "gym": 25,
+      "pitch": 44
+    },
+    "fee": {
+      "unknown": 43,
+      "yes": 1
+    }
+  },
+  {
+    "city": "Tuusula",
+    "code": 858,
+    "cells": 216,
+    "population": 42111,
+    "venues": {
+      "hall": 21,
+      "pitch": 39,
+      "swim": 6,
+      "gym": 13
+    },
+    "fee": {
+      "unknown": 31,
+      "yes": 7,
+      "no": 1
+    }
+  },
+  {
+    "city": "Järvenpää",
+    "code": 186,
+    "cells": 40,
+    "population": 45723,
+    "venues": {
+      "hall": 14,
+      "swim": 2,
+      "gym": 6,
+      "pitch": 22
+    },
+    "fee": {
+      "yes": 13,
+      "unknown": 9
+    }
+  },
+  {
+    "city": "Kerava",
+    "code": 245,
+    "cells": 29,
+    "population": 38525,
+    "venues": {
+      "hall": 23,
+      "gym": 12,
+      "pitch": 23
+    },
+    "fee": {
+      "yes": 14,
+      "unknown": 8,
+      "no": 1
+    }
+  },
+  {
+    "city": "Sipoo",
+    "code": 753,
+    "cells": 298,
+    "population": 22917,
+    "venues": {
+      "hall": 12,
+      "swim": 4,
+      "gym": 5,
+      "pitch": 24
+    },
+    "fee": {
+      "unknown": 20,
+      "yes": 4
+    }
+  },
+  {
+    "city": "Ylöjärvi",
+    "code": 980,
+    "cells": 565,
+    "population": 33180,
+    "venues": {
+      "hall": 17,
+      "swim": 14,
+      "gym": 12,
+      "pitch": 31
+    },
+    "fee": {
+      "unknown": 26,
+      "yes": 5
+    }
+  }
+]

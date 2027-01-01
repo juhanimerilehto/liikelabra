@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Eteläesplanadi",
+    "position": 5,
+    "valid_days": {
+      "2019": 304,
+      "2020": 364,
+      "2021": 308,
+      "2022": 364,
+      "2023": 352,
+      "2024": 351,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": true
+  },
+  {
+    "name": "Kulosaaren silta et.",
+    "position": 9,
+    "valid_days": {
+      "2019": 365,
+      "2020": 364,
+      "2021": 364,
+      "2022": 363,
+      "2023": 286,
+      "2024": 365,
+      "2025": 363
+    },
+    "eligible": true,
+    "chosen": true
+  },
+  {
+    "name": "Kulosaaren silta po.",
+    "position": 10,
+    "valid_days": {
+      "2019": 365,
+      "2020": 349,
+      "2021": 218,
+      "2022": 258,
+      "2023": 363,
+      "2024": 283,
+      "2025": 359
+    },
+    "eligible": true,
+    "chosen": true
+  },
+  {
+    "name": "Käpylä - Pohjoisbaana",
+    "position": 12,
+    "valid_days": {
+      "2019": 307,
+      "2020": 364,
+      "2021": 312,
+      "2022": 364,
+      "2023": 333,
+      "2024": 247,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": true
+  },
+  {
+    "name": "Lauttasaaren silta eteläpuoli",
+    "position": 13,
+    "valid_days": {
+      "2019": 365,
+      "2020": 218,
+      "2021": 362,
+      "2022": 250,
+      "2023": 209,
+      "2024": 365,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": true
+  },
+  {
+    "name": "Lauttasaaren silta pohjoispuoli",
+    "position": 14,
+    "valid_days": {
+      "2020": 197,
+      "2021": 362,
+      "2022": 250,
+      "2023": 209,
+      "2024": 365,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": false
+  },
+  {
+    "name": "Merikannontie",
+    "position": 15,
+    "valid_days": {
+      "2019": 365,
+      "2020": 364,
+      "2021": 364,
+      "2022": 364,
+      "2023": 363,
+      "2024": 288,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": false
+  },
+  {
+    "name": "Munkkiniemen silta eteläpuoli",
+    "position": 16,
+    "valid_days": {
+      "2019": 352,
+      "2020": 364,
+      "2021": 341,
+      "2022": 321,
+      "2023": 362,
+      "2024": 255,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": false
+  },
+  {
+    "name": "Munkkiniemi silta pohjoispuoli",
+    "position": 17,
+    "valid_days": {
+      "2019": 365,
+      "2020": 364,
+      "2021": 224,
+      "2022": 364,
+      "2023": 214,
+      "2024": 285,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": false
+  },
+  {
+    "name": "Hesperian puisto/Ooppera",
+    "position": 18,
+    "valid_days": {
+      "2019": 365,
+      "2020": 344,
+      "2021": 364,
+      "2022": 364,
+      "2023": 363,
+      "2024": 286,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": false
+  },
+  {
+    "name": "Pitkäsilta itäpuoli",
+    "position": 19,
+    "valid_days": {
+      "2019": 365,
+      "2020": 364,
+      "2021": 364,
+      "2022": 364,
+      "2023": 295
+    },
+    "eligible": false,
+    "chosen": false
+  },
+  {
+    "name": "Pitkäsilta länsipuoli",
+    "position": 20,
+    "valid_days": {
+      "2019": 365,
+      "2020": 364,
+      "2021": 281,
+      "2022": 364,
+      "2023": 363,
+      "2024": 365,
+      "2025": 329
+    },
+    "eligible": true,
+    "chosen": false
+  },
+  {
+    "name": "Ratapihantie",
+    "position": 21,
+    "valid_days": {
+      "2019": 365,
+      "2020": 364,
+      "2021": 364,
+      "2022": 305,
+      "2023": 363,
+      "2024": 365,
+      "2025": 364
+    },
+    "eligible": true,
+    "chosen": false
+  },
+  {
+    "name": "Viikintie",
+    "position": 22,
+    "valid_days": {
+      "2019": 50,
+      "2020": 210,
+      "2021": 364,
+      "2022": 364,
+      "2023": 361,
+      "2024": 87
+    },
+    "eligible": false,
+    "chosen": false
+  },
+  {
+    "name": "Baana",
+    "position": 23,
+    "valid_days": {
+      "2019": 365,
+      "2020": 364,
+      "2021": 364,
+      "2022": 364,
+      "2023": 92,
+      "2024": 14,
+      "2025": 363
+    },
+    "eligible": false,
+    "chosen": false
+  },
+  {
+    "name": "Viikin Baana",
+    "position": 24,
+    "valid_days": {
+      "2024": 49,
+      "2025": 364
+    },
+    "eligible": false,
+    "chosen": false
+  }
+]

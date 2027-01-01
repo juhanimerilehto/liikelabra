@@ -1,0 +1,24 @@
+{
+  "name": "liikelabra",
+  "version": "1.0.0",
+  "description": "Twenty offline data analysis and machine learning pilots for sport, active travel and wellbeing",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/smoke.cjs tests/product.cjs",
+    "build": "node build.cjs",
+    "list": "node cli.cjs list",
+    "browser": "node tests/browser.cjs"
+  },
+  "homepage": "https://github.com/juhanimerilehto/liikelabra",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juhanimerilehto/liikelabra.git"
+  },
+  "author": "Juhani Merilehto"
+}

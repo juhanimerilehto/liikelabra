@@ -1,0 +1,54 @@
+{
+  "identities": 27783,
+  "choices": 55566,
+  "simple_ambiguous": 3468,
+  "one_tie": [
+    [
+      [
+        5,
+        5,
+        10
+      ],
+      0,
+      [
+        5.0,
+        5.0,
+        0
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  ],
+  "product_comparisons": 360,
+  "margins": [
+    [
+      90,
+      5,
+      35
+    ],
+    [
+      25,
+      50,
+      75
+    ]
+  ],
+  "guaranteed_reductions": [
+    13.0,
+    4,
+    11.5
+  ],
+  "frechet_widths": [
+    15,
+    17.5,
+    15
+  ],
+  "difference": 9.0,
+  "actual_widths": [
+    19.5,
+    28.5,
+    21
+  ]
+}

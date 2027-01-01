@@ -1,0 +1,265 @@
+day,team,opponent,venue,margin
+2023-04-05,AC Oulu,KTP,A,2
+2023-04-05,FC Honka,HJK Helsinki,A,-2
+2023-04-05,FC Lahti,Vaasan PS,A,0
+2023-04-05,HJK Helsinki,FC Honka,H,2
+2023-04-05,Haka Valkeakoski,SJK Seinäjoki,A,-1
+2023-04-05,IFK Mariehamn,Ilves Tampere,H,0
+2023-04-05,Ilves Tampere,IFK Mariehamn,A,0
+2023-04-05,Inter Turku,Kuopion PS,A,1
+2023-04-05,KTP,AC Oulu,H,-2
+2023-04-05,Kuopion PS,Inter Turku,H,-1
+2023-04-05,SJK Seinäjoki,Haka Valkeakoski,H,1
+2023-04-05,Vaasan PS,FC Lahti,H,0
+2023-04-14,AC Oulu,Haka Valkeakoski,A,0
+2023-04-14,Haka Valkeakoski,AC Oulu,H,0
+2023-04-14,KTP,Kuopion PS,H,0
+2023-04-14,Kuopion PS,KTP,A,0
+2023-04-15,FC Honka,SJK Seinäjoki,H,0
+2023-04-15,HJK Helsinki,Vaasan PS,A,1
+2023-04-15,Ilves Tampere,Inter Turku,H,1
+2023-04-15,Inter Turku,Ilves Tampere,A,-1
+2023-04-15,SJK Seinäjoki,FC Honka,A,0
+2023-04-15,Vaasan PS,HJK Helsinki,H,-1
+2023-04-16,FC Lahti,IFK Mariehamn,A,1
+2023-04-16,IFK Mariehamn,FC Lahti,H,-1
+2023-04-19,FC Honka,Kuopion PS,A,1
+2023-04-19,HJK Helsinki,Vaasan PS,H,4
+2023-04-19,Kuopion PS,FC Honka,H,-1
+2023-04-19,Vaasan PS,HJK Helsinki,A,-4
+2023-04-22,FC Lahti,SJK Seinäjoki,A,0
+2023-04-22,IFK Mariehamn,KTP,A,-1
+2023-04-22,KTP,IFK Mariehamn,H,1
+2023-04-22,SJK Seinäjoki,FC Lahti,H,0
+2023-04-23,AC Oulu,HJK Helsinki,A,0
+2023-04-23,HJK Helsinki,AC Oulu,H,0
+2023-04-23,Ilves Tampere,Kuopion PS,A,-1
+2023-04-23,Kuopion PS,Ilves Tampere,H,1
+2023-04-24,FC Honka,Haka Valkeakoski,A,0
+2023-04-24,Haka Valkeakoski,FC Honka,H,0
+2023-04-29,AC Oulu,SJK Seinäjoki,H,-3
+2023-04-29,FC Honka,Vaasan PS,A,0
+2023-04-29,HJK Helsinki,Haka Valkeakoski,H,2
+2023-04-29,Haka Valkeakoski,HJK Helsinki,A,-2
+2023-04-29,Ilves Tampere,KTP,H,1
+2023-04-29,KTP,Ilves Tampere,A,-1
+2023-04-29,SJK Seinäjoki,AC Oulu,A,3
+2023-04-29,Vaasan PS,FC Honka,H,0
+2023-04-30,IFK Mariehamn,Kuopion PS,H,-2
+2023-04-30,Kuopion PS,IFK Mariehamn,A,2
+2023-05-05,AC Oulu,Ilves Tampere,A,1
+2023-05-05,FC Honka,FC Lahti,H,3
+2023-05-05,FC Lahti,FC Honka,A,-3
+2023-05-05,HJK Helsinki,Kuopion PS,A,-1
+2023-05-05,Haka Valkeakoski,KTP,H,2
+2023-05-05,IFK Mariehamn,Vaasan PS,A,-1
+2023-05-05,Ilves Tampere,AC Oulu,H,-1
+2023-05-05,Inter Turku,SJK Seinäjoki,A,-1
+2023-05-05,KTP,Haka Valkeakoski,A,-2
+2023-05-05,Kuopion PS,HJK Helsinki,H,1
+2023-05-05,SJK Seinäjoki,Inter Turku,H,1
+2023-05-05,Vaasan PS,IFK Mariehamn,H,1
+2023-05-09,AC Oulu,Kuopion PS,H,-2
+2023-05-09,FC Honka,Haka Valkeakoski,H,-2
+2023-05-09,HJK Helsinki,KTP,A,0
+2023-05-09,Haka Valkeakoski,FC Honka,A,2
+2023-05-09,KTP,HJK Helsinki,H,0
+2023-05-09,Kuopion PS,AC Oulu,A,2
+2023-05-13,AC Oulu,Vaasan PS,H,1
+2023-05-13,FC Honka,Kuopion PS,H,-1
+2023-05-13,FC Lahti,KTP,H,0
+2023-05-13,HJK Helsinki,Inter Turku,H,3
+2023-05-13,Haka Valkeakoski,IFK Mariehamn,A,-1
+2023-05-13,IFK Mariehamn,Haka Valkeakoski,H,1
+2023-05-13,Ilves Tampere,SJK Seinäjoki,A,-1
+2023-05-13,Inter Turku,HJK Helsinki,A,-3
+2023-05-13,KTP,FC Lahti,A,0
+2023-05-13,Kuopion PS,FC Honka,A,1
+2023-05-13,SJK Seinäjoki,Ilves Tampere,H,1
+2023-05-13,Vaasan PS,AC Oulu,A,-1
+2023-05-20,FC Lahti,Kuopion PS,A,-2
+2023-05-20,Kuopion PS,FC Lahti,H,2
+2023-05-21,HJK Helsinki,Ilves Tampere,A,0
+2023-05-21,Ilves Tampere,HJK Helsinki,H,0
+2023-05-22,AC Oulu,FC Honka,H,-2
+2023-05-22,FC Honka,AC Oulu,A,2
+2023-05-22,Haka Valkeakoski,Vaasan PS,H,0
+2023-05-22,IFK Mariehamn,Inter Turku,A,0
+2023-05-22,Inter Turku,IFK Mariehamn,H,0
+2023-05-22,KTP,SJK Seinäjoki,H,-2
+2023-05-22,SJK Seinäjoki,KTP,A,2
+2023-05-22,Vaasan PS,Haka Valkeakoski,A,0
+2023-05-26,AC Oulu,FC Lahti,A,1
+2023-05-26,FC Honka,KTP,H,-1
+2023-05-26,FC Lahti,AC Oulu,H,-1
+2023-05-26,Haka Valkeakoski,Inter Turku,A,-3
+2023-05-26,Ilves Tampere,Vaasan PS,A,2
+2023-05-26,Inter Turku,Haka Valkeakoski,H,3
+2023-05-26,KTP,FC Honka,A,1
+2023-05-26,Kuopion PS,SJK Seinäjoki,A,-1
+2023-05-26,SJK Seinäjoki,Kuopion PS,H,1
+2023-05-26,Vaasan PS,Ilves Tampere,H,-2
+2023-05-27,HJK Helsinki,IFK Mariehamn,A,0
+2023-05-27,IFK Mariehamn,HJK Helsinki,H,0
+2023-06-03,AC Oulu,IFK Mariehamn,H,1
+2023-06-03,FC Honka,Inter Turku,A,-2
+2023-06-03,FC Lahti,Ilves Tampere,A,0
+2023-06-03,HJK Helsinki,SJK Seinäjoki,H,0
+2023-06-03,Haka Valkeakoski,Kuopion PS,A,-3
+2023-06-03,IFK Mariehamn,AC Oulu,A,-1
+2023-06-03,Ilves Tampere,FC Lahti,H,0
+2023-06-03,Inter Turku,FC Honka,H,2
+2023-06-03,KTP,Vaasan PS,H,1
+2023-06-03,Kuopion PS,Haka Valkeakoski,H,3
+2023-06-03,SJK Seinäjoki,HJK Helsinki,A,0
+2023-06-03,Vaasan PS,KTP,A,-1
+2023-06-07,AC Oulu,Kuopion PS,A,-1
+2023-06-07,FC Honka,IFK Mariehamn,H,1
+2023-06-07,FC Lahti,HJK Helsinki,H,-1
+2023-06-07,HJK Helsinki,FC Lahti,A,1
+2023-06-07,Haka Valkeakoski,Ilves Tampere,H,0
+2023-06-07,IFK Mariehamn,FC Honka,A,-1
+2023-06-07,Ilves Tampere,Haka Valkeakoski,A,0
+2023-06-07,Inter Turku,KTP,H,1
+2023-06-07,KTP,Inter Turku,A,-1
+2023-06-07,Kuopion PS,AC Oulu,H,1
+2023-06-08,SJK Seinäjoki,Vaasan PS,H,1
+2023-06-08,Vaasan PS,SJK Seinäjoki,A,-1
+2023-06-11,AC Oulu,Inter Turku,H,0
+2023-06-11,FC Honka,Ilves Tampere,A,0
+2023-06-11,FC Lahti,Haka Valkeakoski,H,1
+2023-06-11,HJK Helsinki,KTP,H,1
+2023-06-11,Haka Valkeakoski,FC Lahti,A,-1
+2023-06-11,IFK Mariehamn,SJK Seinäjoki,H,-2
+2023-06-11,Ilves Tampere,FC Honka,H,0
+2023-06-11,Inter Turku,AC Oulu,A,0
+2023-06-11,KTP,HJK Helsinki,A,-1
+2023-06-11,Kuopion PS,Vaasan PS,A,2
+2023-06-11,SJK Seinäjoki,IFK Mariehamn,A,2
+2023-06-11,Vaasan PS,Kuopion PS,H,-2
+2023-06-27,AC Oulu,SJK Seinäjoki,A,3
+2023-06-27,FC Honka,Vaasan PS,H,1
+2023-06-27,FC Lahti,KTP,A,-2
+2023-06-27,HJK Helsinki,Haka Valkeakoski,A,0
+2023-06-27,Haka Valkeakoski,HJK Helsinki,H,0
+2023-06-27,IFK Mariehamn,Kuopion PS,A,1
+2023-06-27,Ilves Tampere,Inter Turku,A,-1
+2023-06-27,Inter Turku,Ilves Tampere,H,1
+2023-06-27,KTP,FC Lahti,H,2
+2023-06-27,Kuopion PS,IFK Mariehamn,H,-1
+2023-06-27,SJK Seinäjoki,AC Oulu,H,-3
+2023-06-27,Vaasan PS,FC Honka,A,-1
+2023-07-01,AC Oulu,Haka Valkeakoski,H,3
+2023-07-01,FC Honka,HJK Helsinki,H,0
+2023-07-01,FC Lahti,Kuopion PS,H,-1
+2023-07-01,HJK Helsinki,FC Honka,A,0
+2023-07-01,Haka Valkeakoski,AC Oulu,A,-3
+2023-07-01,IFK Mariehamn,KTP,H,0
+2023-07-01,Ilves Tampere,SJK Seinäjoki,H,0
+2023-07-01,Inter Turku,Vaasan PS,A,-3
+2023-07-01,KTP,IFK Mariehamn,A,0
+2023-07-01,Kuopion PS,FC Lahti,A,1
+2023-07-01,SJK Seinäjoki,Ilves Tampere,A,0
+2023-07-01,Vaasan PS,Inter Turku,H,3
+2023-07-08,FC Honka,SJK Seinäjoki,A,-1
+2023-07-08,FC Lahti,HJK Helsinki,A,1
+2023-07-08,HJK Helsinki,FC Lahti,H,-1
+2023-07-08,Haka Valkeakoski,Inter Turku,H,0
+2023-07-08,Ilves Tampere,KTP,A,0
+2023-07-08,Inter Turku,Haka Valkeakoski,A,0
+2023-07-08,KTP,Ilves Tampere,H,0
+2023-07-08,Kuopion PS,Vaasan PS,H,-1
+2023-07-08,SJK Seinäjoki,FC Honka,H,1
+2023-07-08,Vaasan PS,Kuopion PS,A,1
+2023-07-09,AC Oulu,IFK Mariehamn,A,1
+2023-07-09,IFK Mariehamn,AC Oulu,H,-1
+2023-07-12,Inter Turku,Vaasan PS,H,-2
+2023-07-12,Vaasan PS,Inter Turku,A,2
+2023-07-15,AC Oulu,Vaasan PS,A,-3
+2023-07-15,IFK Mariehamn,Ilves Tampere,A,0
+2023-07-15,Ilves Tampere,IFK Mariehamn,H,0
+2023-07-15,Vaasan PS,AC Oulu,H,3
+2023-07-16,FC Lahti,SJK Seinäjoki,H,0
+2023-07-16,SJK Seinäjoki,FC Lahti,A,0
+2023-07-17,Inter Turku,Kuopion PS,H,0
+2023-07-17,Kuopion PS,Inter Turku,A,0
+2023-07-22,AC Oulu,KTP,H,2
+2023-07-22,HJK Helsinki,Ilves Tampere,H,1
+2023-07-22,Ilves Tampere,HJK Helsinki,A,-1
+2023-07-22,Inter Turku,SJK Seinäjoki,H,-1
+2023-07-22,KTP,AC Oulu,A,-2
+2023-07-22,SJK Seinäjoki,Inter Turku,A,1
+2023-07-23,FC Lahti,IFK Mariehamn,H,-2
+2023-07-23,Haka Valkeakoski,Vaasan PS,A,-3
+2023-07-23,IFK Mariehamn,FC Lahti,A,2
+2023-07-23,Vaasan PS,Haka Valkeakoski,H,3
+2023-07-28,Ilves Tampere,Vaasan PS,H,-2
+2023-07-28,Vaasan PS,Ilves Tampere,A,2
+2023-07-29,HJK Helsinki,SJK Seinäjoki,A,1
+2023-07-29,SJK Seinäjoki,HJK Helsinki,H,-1
+2023-07-30,AC Oulu,FC Honka,A,-3
+2023-07-30,FC Honka,AC Oulu,H,3
+2023-07-30,FC Lahti,Haka Valkeakoski,A,0
+2023-07-30,Haka Valkeakoski,FC Lahti,H,0
+2023-07-30,IFK Mariehamn,Inter Turku,H,-2
+2023-07-30,Inter Turku,IFK Mariehamn,A,2
+2023-07-30,KTP,Kuopion PS,A,-2
+2023-07-30,Kuopion PS,KTP,H,2
+2023-08-04,Haka Valkeakoski,Ilves Tampere,A,1
+2023-08-04,Ilves Tampere,Haka Valkeakoski,H,-1
+2023-08-05,HJK Helsinki,IFK Mariehamn,H,2
+2023-08-05,IFK Mariehamn,HJK Helsinki,A,-2
+2023-08-07,FC Honka,FC Lahti,A,-1
+2023-08-07,FC Lahti,FC Honka,H,1
+2023-08-07,Inter Turku,KTP,A,3
+2023-08-07,KTP,Inter Turku,H,-3
+2023-08-09,SJK Seinäjoki,Vaasan PS,A,-1
+2023-08-09,Vaasan PS,SJK Seinäjoki,H,1
+2023-08-11,Haka Valkeakoski,IFK Mariehamn,H,0
+2023-08-11,IFK Mariehamn,Haka Valkeakoski,A,0
+2023-08-12,AC Oulu,FC Lahti,H,0
+2023-08-12,FC Lahti,AC Oulu,A,0
+2023-08-13,FC Honka,Inter Turku,H,1
+2023-08-13,Ilves Tampere,Kuopion PS,H,-3
+2023-08-13,Inter Turku,FC Honka,A,-1
+2023-08-13,Kuopion PS,Ilves Tampere,A,3
+2023-08-15,KTP,SJK Seinäjoki,A,1
+2023-08-15,SJK Seinäjoki,KTP,H,-1
+2023-08-18,FC Honka,IFK Mariehamn,A,1
+2023-08-18,FC Lahti,Vaasan PS,H,-2
+2023-08-18,IFK Mariehamn,FC Honka,H,-1
+2023-08-18,Vaasan PS,FC Lahti,A,2
+2023-08-19,AC Oulu,Ilves Tampere,H,-3
+2023-08-19,Ilves Tampere,AC Oulu,A,3
+2023-08-20,HJK Helsinki,Inter Turku,A,2
+2023-08-20,Inter Turku,HJK Helsinki,H,-2
+2023-08-20,Kuopion PS,SJK Seinäjoki,H,3
+2023-08-20,SJK Seinäjoki,Kuopion PS,A,-3
+2023-08-21,Haka Valkeakoski,KTP,A,1
+2023-08-21,KTP,Haka Valkeakoski,H,-1
+2023-08-25,KTP,Vaasan PS,A,-1
+2023-08-25,Vaasan PS,KTP,H,1
+2023-08-26,FC Lahti,Inter Turku,A,-1
+2023-08-26,IFK Mariehamn,SJK Seinäjoki,A,-1
+2023-08-26,Inter Turku,FC Lahti,H,1
+2023-08-26,SJK Seinäjoki,IFK Mariehamn,H,1
+2023-08-27,AC Oulu,HJK Helsinki,H,-2
+2023-08-27,FC Honka,Ilves Tampere,H,2
+2023-08-27,HJK Helsinki,AC Oulu,A,2
+2023-08-27,Haka Valkeakoski,Kuopion PS,H,0
+2023-08-27,Ilves Tampere,FC Honka,A,-2
+2023-08-27,Kuopion PS,Haka Valkeakoski,A,0
+2023-08-30,FC Lahti,Inter Turku,H,-1
+2023-08-30,Inter Turku,FC Lahti,A,1
+2023-09-03,AC Oulu,Inter Turku,A,-1
+2023-09-03,FC Honka,KTP,A,1
+2023-09-03,FC Lahti,Ilves Tampere,H,1
+2023-09-03,HJK Helsinki,Kuopion PS,H,0
+2023-09-03,Haka Valkeakoski,SJK Seinäjoki,H,1
+2023-09-03,IFK Mariehamn,Vaasan PS,H,-1
+2023-09-03,Ilves Tampere,FC Lahti,A,-1
+2023-09-03,Inter Turku,AC Oulu,H,1
+2023-09-03,KTP,FC Honka,H,-1
+2023-09-03,Kuopion PS,HJK Helsinki,A,0
+2023-09-03,SJK Seinäjoki,Haka Valkeakoski,A,-1
+2023-09-03,Vaasan PS,IFK Mariehamn,A,1

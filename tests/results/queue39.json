@@ -1,0 +1,1666 @@
+{
+  "model_hash": "66407c114f16c0d4bad4fb66caae530057a21b6dc168f34dba10eea789647d11",
+  "enumeration": {
+    "cases": 90,
+    "choices": 36525,
+    "worst_error": 2.220446049250313e-16
+  },
+  "by_group": [
+    {
+      "profile": "middle-MEN",
+      "scale": 0.7,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 1,
+          "improved": 0,
+          "extra_score": 0.0,
+          "under_cut": 0,
+          "scores": {
+            "model": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            },
+            "greedy": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            },
+            "min": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            },
+            "cancel": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            },
+            "z": {
+              "tp": 199,
+              "fp": 1,
+              "fn": 201,
+              "recall": 0.4975,
+              "precision": 0.995,
+              "f1": 0.6633333333333333
+            },
+            "z_cancel": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": 0.0,
+          "under_cut": 2,
+          "scores": {
+            "model": {
+              "tp": 393,
+              "fp": 7,
+              "fn": 7,
+              "recall": 0.9825,
+              "precision": 0.9825,
+              "f1": 0.9825
+            },
+            "greedy": {
+              "tp": 393,
+              "fp": 7,
+              "fn": 7,
+              "recall": 0.9825,
+              "precision": 0.9825,
+              "f1": 0.9825
+            },
+            "min": {
+              "tp": 384,
+              "fp": 16,
+              "fn": 16,
+              "recall": 0.96,
+              "precision": 0.96,
+              "f1": 0.96
+            },
+            "cancel": {
+              "tp": 385,
+              "fp": 15,
+              "fn": 15,
+              "recall": 0.9625,
+              "precision": 0.9625,
+              "f1": 0.9625
+            },
+            "z": {
+              "tp": 374,
+              "fp": 26,
+              "fn": 26,
+              "recall": 0.935,
+              "precision": 0.935,
+              "f1": 0.935
+            },
+            "z_cancel": {
+              "tp": 381,
+              "fp": 19,
+              "fn": 19,
+              "recall": 0.9525,
+              "precision": 0.9525,
+              "f1": 0.9525
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 1,
+          "improved": 1,
+          "extra_score": 0.13622,
+          "under_cut": 388,
+          "scores": {
+            "model": {
+              "tp": 397,
+              "fp": 403,
+              "fn": 3,
+              "recall": 0.9925,
+              "precision": 0.49625,
+              "f1": 0.6616666666666666
+            },
+            "greedy": {
+              "tp": 398,
+              "fp": 402,
+              "fn": 2,
+              "recall": 0.995,
+              "precision": 0.4975,
+              "f1": 0.6633333333333333
+            },
+            "min": {
+              "tp": 395,
+              "fp": 405,
+              "fn": 5,
+              "recall": 0.9875,
+              "precision": 0.49375,
+              "f1": 0.6583333333333333
+            },
+            "cancel": {
+              "tp": 396,
+              "fp": 404,
+              "fn": 4,
+              "recall": 0.99,
+              "precision": 0.495,
+              "f1": 0.66
+            },
+            "z": {
+              "tp": 389,
+              "fp": 411,
+              "fn": 11,
+              "recall": 0.9725,
+              "precision": 0.48625,
+              "f1": 0.6483333333333333
+            },
+            "z_cancel": {
+              "tp": 389,
+              "fp": 411,
+              "fn": 11,
+              "recall": 0.9725,
+              "precision": 0.48625,
+              "f1": 0.6483333333333333
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "middle-MEN",
+      "scale": 1.4,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": -0.0,
+          "under_cut": 0,
+          "scores": {
+            "model": {
+              "tp": 195,
+              "fp": 5,
+              "fn": 205,
+              "recall": 0.4875,
+              "precision": 0.975,
+              "f1": 0.65
+            },
+            "greedy": {
+              "tp": 195,
+              "fp": 5,
+              "fn": 205,
+              "recall": 0.4875,
+              "precision": 0.975,
+              "f1": 0.65
+            },
+            "min": {
+              "tp": 190,
+              "fp": 10,
+              "fn": 210,
+              "recall": 0.475,
+              "precision": 0.95,
+              "f1": 0.6333333333333333
+            },
+            "cancel": {
+              "tp": 188,
+              "fp": 12,
+              "fn": 212,
+              "recall": 0.47,
+              "precision": 0.94,
+              "f1": 0.6266666666666667
+            },
+            "z": {
+              "tp": 190,
+              "fp": 10,
+              "fn": 210,
+              "recall": 0.475,
+              "precision": 0.95,
+              "f1": 0.6333333333333333
+            },
+            "z_cancel": {
+              "tp": 192,
+              "fp": 8,
+              "fn": 208,
+              "recall": 0.48,
+              "precision": 0.96,
+              "f1": 0.64
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": 0.0,
+          "under_cut": 57,
+          "scores": {
+            "model": {
+              "tp": 324,
+              "fp": 76,
+              "fn": 76,
+              "recall": 0.81,
+              "precision": 0.81,
+              "f1": 0.81
+            },
+            "greedy": {
+              "tp": 324,
+              "fp": 76,
+              "fn": 76,
+              "recall": 0.81,
+              "precision": 0.81,
+              "f1": 0.81
+            },
+            "min": {
+              "tp": 313,
+              "fp": 87,
+              "fn": 87,
+              "recall": 0.7825,
+              "precision": 0.7825,
+              "f1": 0.7825
+            },
+            "cancel": {
+              "tp": 297,
+              "fp": 103,
+              "fn": 103,
+              "recall": 0.7425,
+              "precision": 0.7425,
+              "f1": 0.7425
+            },
+            "z": {
+              "tp": 296,
+              "fp": 104,
+              "fn": 104,
+              "recall": 0.74,
+              "precision": 0.74,
+              "f1": 0.74
+            },
+            "z_cancel": {
+              "tp": 295,
+              "fp": 105,
+              "fn": 105,
+              "recall": 0.7375,
+              "precision": 0.7375,
+              "f1": 0.7375
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 1,
+          "improved": 1,
+          "extra_score": 0.198685,
+          "under_cut": 445,
+          "scores": {
+            "model": {
+              "tp": 369,
+              "fp": 431,
+              "fn": 31,
+              "recall": 0.9225,
+              "precision": 0.46125,
+              "f1": 0.615
+            },
+            "greedy": {
+              "tp": 370,
+              "fp": 430,
+              "fn": 30,
+              "recall": 0.925,
+              "precision": 0.4625,
+              "f1": 0.6166666666666667
+            },
+            "min": {
+              "tp": 358,
+              "fp": 442,
+              "fn": 42,
+              "recall": 0.895,
+              "precision": 0.4475,
+              "f1": 0.5966666666666667
+            },
+            "cancel": {
+              "tp": 345,
+              "fp": 455,
+              "fn": 55,
+              "recall": 0.8625,
+              "precision": 0.43125,
+              "f1": 0.575
+            },
+            "z": {
+              "tp": 332,
+              "fp": 468,
+              "fn": 68,
+              "recall": 0.83,
+              "precision": 0.415,
+              "f1": 0.5533333333333333
+            },
+            "z_cancel": {
+              "tp": 333,
+              "fp": 467,
+              "fn": 67,
+              "recall": 0.8325,
+              "precision": 0.41625,
+              "f1": 0.555
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "middle-WOMEN",
+      "scale": 0.7,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": 0.0,
+          "under_cut": 0,
+          "scores": {
+            "model": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            },
+            "greedy": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            },
+            "min": {
+              "tp": 194,
+              "fp": 6,
+              "fn": 206,
+              "recall": 0.485,
+              "precision": 0.97,
+              "f1": 0.6466666666666666
+            },
+            "cancel": {
+              "tp": 195,
+              "fp": 5,
+              "fn": 205,
+              "recall": 0.4875,
+              "precision": 0.975,
+              "f1": 0.65
+            },
+            "z": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            },
+            "z_cancel": {
+              "tp": 200,
+              "fp": 0,
+              "fn": 200,
+              "recall": 0.5,
+              "precision": 1.0,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 1,
+          "improved": 1,
+          "extra_score": 0.477803,
+          "under_cut": 17,
+          "scores": {
+            "model": {
+              "tp": 376,
+              "fp": 24,
+              "fn": 24,
+              "recall": 0.94,
+              "precision": 0.94,
+              "f1": 0.94
+            },
+            "greedy": {
+              "tp": 377,
+              "fp": 23,
+              "fn": 23,
+              "recall": 0.9425,
+              "precision": 0.9425,
+              "f1": 0.9425
+            },
+            "min": {
+              "tp": 359,
+              "fp": 41,
+              "fn": 41,
+              "recall": 0.8975,
+              "precision": 0.8975,
+              "f1": 0.8975
+            },
+            "cancel": {
+              "tp": 355,
+              "fp": 45,
+              "fn": 45,
+              "recall": 0.8875,
+              "precision": 0.8875,
+              "f1": 0.8875
+            },
+            "z": {
+              "tp": 344,
+              "fp": 56,
+              "fn": 56,
+              "recall": 0.86,
+              "precision": 0.86,
+              "f1": 0.86
+            },
+            "z_cancel": {
+              "tp": 354,
+              "fp": 46,
+              "fn": 46,
+              "recall": 0.885,
+              "precision": 0.885,
+              "f1": 0.885
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 2,
+          "improved": 2,
+          "extra_score": 0.558883,
+          "under_cut": 399,
+          "scores": {
+            "model": {
+              "tp": 392,
+              "fp": 408,
+              "fn": 8,
+              "recall": 0.98,
+              "precision": 0.49,
+              "f1": 0.6533333333333333
+            },
+            "greedy": {
+              "tp": 393,
+              "fp": 407,
+              "fn": 7,
+              "recall": 0.9825,
+              "precision": 0.49125,
+              "f1": 0.655
+            },
+            "min": {
+              "tp": 378,
+              "fp": 422,
+              "fn": 22,
+              "recall": 0.945,
+              "precision": 0.4725,
+              "f1": 0.63
+            },
+            "cancel": {
+              "tp": 376,
+              "fp": 424,
+              "fn": 24,
+              "recall": 0.94,
+              "precision": 0.47,
+              "f1": 0.6266666666666667
+            },
+            "z": {
+              "tp": 374,
+              "fp": 426,
+              "fn": 26,
+              "recall": 0.935,
+              "precision": 0.4675,
+              "f1": 0.6233333333333333
+            },
+            "z_cancel": {
+              "tp": 380,
+              "fp": 420,
+              "fn": 20,
+              "recall": 0.95,
+              "precision": 0.475,
+              "f1": 0.6333333333333333
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "middle-WOMEN",
+      "scale": 1.4,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": -0.0,
+          "under_cut": 1,
+          "scores": {
+            "model": {
+              "tp": 186,
+              "fp": 14,
+              "fn": 214,
+              "recall": 0.465,
+              "precision": 0.93,
+              "f1": 0.62
+            },
+            "greedy": {
+              "tp": 186,
+              "fp": 14,
+              "fn": 214,
+              "recall": 0.465,
+              "precision": 0.93,
+              "f1": 0.62
+            },
+            "min": {
+              "tp": 152,
+              "fp": 48,
+              "fn": 248,
+              "recall": 0.38,
+              "precision": 0.76,
+              "f1": 0.5066666666666667
+            },
+            "cancel": {
+              "tp": 154,
+              "fp": 46,
+              "fn": 246,
+              "recall": 0.385,
+              "precision": 0.77,
+              "f1": 0.5133333333333333
+            },
+            "z": {
+              "tp": 169,
+              "fp": 31,
+              "fn": 231,
+              "recall": 0.4225,
+              "precision": 0.845,
+              "f1": 0.5633333333333334
+            },
+            "z_cancel": {
+              "tp": 175,
+              "fp": 25,
+              "fn": 225,
+              "recall": 0.4375,
+              "precision": 0.875,
+              "f1": 0.5833333333333334
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 2,
+          "improved": 2,
+          "extra_score": 0.293631,
+          "under_cut": 73,
+          "scores": {
+            "model": {
+              "tp": 305,
+              "fp": 95,
+              "fn": 95,
+              "recall": 0.7625,
+              "precision": 0.7625,
+              "f1": 0.7625
+            },
+            "greedy": {
+              "tp": 307,
+              "fp": 93,
+              "fn": 93,
+              "recall": 0.7675,
+              "precision": 0.7675,
+              "f1": 0.7675
+            },
+            "min": {
+              "tp": 252,
+              "fp": 148,
+              "fn": 148,
+              "recall": 0.63,
+              "precision": 0.63,
+              "f1": 0.63
+            },
+            "cancel": {
+              "tp": 240,
+              "fp": 160,
+              "fn": 160,
+              "recall": 0.6,
+              "precision": 0.6,
+              "f1": 0.6
+            },
+            "z": {
+              "tp": 255,
+              "fp": 145,
+              "fn": 145,
+              "recall": 0.6375,
+              "precision": 0.6375,
+              "f1": 0.6375
+            },
+            "z_cancel": {
+              "tp": 261,
+              "fp": 139,
+              "fn": 139,
+              "recall": 0.6525,
+              "precision": 0.6525,
+              "f1": 0.6525
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 6,
+          "improved": 6,
+          "extra_score": 0.917808,
+          "under_cut": 465,
+          "scores": {
+            "model": {
+              "tp": 335,
+              "fp": 465,
+              "fn": 65,
+              "recall": 0.8375,
+              "precision": 0.41875,
+              "f1": 0.5583333333333333
+            },
+            "greedy": {
+              "tp": 340,
+              "fp": 460,
+              "fn": 60,
+              "recall": 0.85,
+              "precision": 0.425,
+              "f1": 0.5666666666666667
+            },
+            "min": {
+              "tp": 315,
+              "fp": 485,
+              "fn": 85,
+              "recall": 0.7875,
+              "precision": 0.39375,
+              "f1": 0.525
+            },
+            "cancel": {
+              "tp": 304,
+              "fp": 496,
+              "fn": 96,
+              "recall": 0.76,
+              "precision": 0.38,
+              "f1": 0.5066666666666667
+            },
+            "z": {
+              "tp": 286,
+              "fp": 514,
+              "fn": 114,
+              "recall": 0.715,
+              "precision": 0.3575,
+              "f1": 0.4766666666666667
+            },
+            "z_cancel": {
+              "tp": 293,
+              "fp": 507,
+              "fn": 107,
+              "recall": 0.7325,
+              "precision": 0.36625,
+              "f1": 0.48833333333333334
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "long-MEN",
+      "scale": 0.7,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": 0.0,
+          "under_cut": 1,
+          "scores": {
+            "model": {
+              "tp": 188,
+              "fp": 12,
+              "fn": 212,
+              "recall": 0.47,
+              "precision": 0.94,
+              "f1": 0.6266666666666667
+            },
+            "greedy": {
+              "tp": 188,
+              "fp": 12,
+              "fn": 212,
+              "recall": 0.47,
+              "precision": 0.94,
+              "f1": 0.6266666666666667
+            },
+            "min": {
+              "tp": 143,
+              "fp": 57,
+              "fn": 257,
+              "recall": 0.3575,
+              "precision": 0.715,
+              "f1": 0.4766666666666667
+            },
+            "cancel": {
+              "tp": 140,
+              "fp": 60,
+              "fn": 260,
+              "recall": 0.35,
+              "precision": 0.7,
+              "f1": 0.4666666666666667
+            },
+            "z": {
+              "tp": 162,
+              "fp": 38,
+              "fn": 238,
+              "recall": 0.405,
+              "precision": 0.81,
+              "f1": 0.54
+            },
+            "z_cancel": {
+              "tp": 174,
+              "fp": 26,
+              "fn": 226,
+              "recall": 0.435,
+              "precision": 0.87,
+              "f1": 0.58
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 1,
+          "improved": 1,
+          "extra_score": 0.019887,
+          "under_cut": 56,
+          "scores": {
+            "model": {
+              "tp": 309,
+              "fp": 91,
+              "fn": 91,
+              "recall": 0.7725,
+              "precision": 0.7725,
+              "f1": 0.7725
+            },
+            "greedy": {
+              "tp": 310,
+              "fp": 90,
+              "fn": 90,
+              "recall": 0.775,
+              "precision": 0.775,
+              "f1": 0.775
+            },
+            "min": {
+              "tp": 229,
+              "fp": 171,
+              "fn": 171,
+              "recall": 0.5725,
+              "precision": 0.5725,
+              "f1": 0.5725
+            },
+            "cancel": {
+              "tp": 224,
+              "fp": 176,
+              "fn": 176,
+              "recall": 0.56,
+              "precision": 0.56,
+              "f1": 0.56
+            },
+            "z": {
+              "tp": 231,
+              "fp": 169,
+              "fn": 169,
+              "recall": 0.5775,
+              "precision": 0.5775,
+              "f1": 0.5775
+            },
+            "z_cancel": {
+              "tp": 258,
+              "fp": 142,
+              "fn": 142,
+              "recall": 0.645,
+              "precision": 0.645,
+              "f1": 0.645
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 1,
+          "improved": 1,
+          "extra_score": 0.180782,
+          "under_cut": 441,
+          "scores": {
+            "model": {
+              "tp": 339,
+              "fp": 461,
+              "fn": 61,
+              "recall": 0.8475,
+              "precision": 0.42375,
+              "f1": 0.565
+            },
+            "greedy": {
+              "tp": 340,
+              "fp": 460,
+              "fn": 60,
+              "recall": 0.85,
+              "precision": 0.425,
+              "f1": 0.5666666666666667
+            },
+            "min": {
+              "tp": 307,
+              "fp": 493,
+              "fn": 93,
+              "recall": 0.7675,
+              "precision": 0.38375,
+              "f1": 0.5116666666666667
+            },
+            "cancel": {
+              "tp": 302,
+              "fp": 498,
+              "fn": 98,
+              "recall": 0.755,
+              "precision": 0.3775,
+              "f1": 0.5033333333333333
+            },
+            "z": {
+              "tp": 269,
+              "fp": 531,
+              "fn": 131,
+              "recall": 0.6725,
+              "precision": 0.33625,
+              "f1": 0.4483333333333333
+            },
+            "z_cancel": {
+              "tp": 286,
+              "fp": 514,
+              "fn": 114,
+              "recall": 0.715,
+              "precision": 0.3575,
+              "f1": 0.4766666666666667
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "long-MEN",
+      "scale": 1.4,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": 0.0,
+          "under_cut": 11,
+          "scores": {
+            "model": {
+              "tp": 155,
+              "fp": 45,
+              "fn": 245,
+              "recall": 0.3875,
+              "precision": 0.775,
+              "f1": 0.5166666666666667
+            },
+            "greedy": {
+              "tp": 155,
+              "fp": 45,
+              "fn": 245,
+              "recall": 0.3875,
+              "precision": 0.775,
+              "f1": 0.5166666666666667
+            },
+            "min": {
+              "tp": 52,
+              "fp": 148,
+              "fn": 348,
+              "recall": 0.13,
+              "precision": 0.26,
+              "f1": 0.17333333333333334
+            },
+            "cancel": {
+              "tp": 55,
+              "fp": 145,
+              "fn": 345,
+              "recall": 0.1375,
+              "precision": 0.275,
+              "f1": 0.18333333333333332
+            },
+            "z": {
+              "tp": 104,
+              "fp": 96,
+              "fn": 296,
+              "recall": 0.26,
+              "precision": 0.52,
+              "f1": 0.3466666666666667
+            },
+            "z_cancel": {
+              "tp": 111,
+              "fp": 89,
+              "fn": 289,
+              "recall": 0.2775,
+              "precision": 0.555,
+              "f1": 0.37
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 1,
+          "improved": 1,
+          "extra_score": 0.031498,
+          "under_cut": 143,
+          "scores": {
+            "model": {
+              "tp": 198,
+              "fp": 202,
+              "fn": 202,
+              "recall": 0.495,
+              "precision": 0.495,
+              "f1": 0.495
+            },
+            "greedy": {
+              "tp": 199,
+              "fp": 201,
+              "fn": 201,
+              "recall": 0.4975,
+              "precision": 0.4975,
+              "f1": 0.4975
+            },
+            "min": {
+              "tp": 90,
+              "fp": 310,
+              "fn": 310,
+              "recall": 0.225,
+              "precision": 0.225,
+              "f1": 0.225
+            },
+            "cancel": {
+              "tp": 104,
+              "fp": 296,
+              "fn": 296,
+              "recall": 0.26,
+              "precision": 0.26,
+              "f1": 0.26
+            },
+            "z": {
+              "tp": 137,
+              "fp": 263,
+              "fn": 263,
+              "recall": 0.3425,
+              "precision": 0.3425,
+              "f1": 0.3425
+            },
+            "z_cancel": {
+              "tp": 144,
+              "fp": 256,
+              "fn": 256,
+              "recall": 0.36,
+              "precision": 0.36,
+              "f1": 0.36
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 1,
+          "improved": 1,
+          "extra_score": 0.108939,
+          "under_cut": 535,
+          "scores": {
+            "model": {
+              "tp": 241,
+              "fp": 559,
+              "fn": 159,
+              "recall": 0.6025,
+              "precision": 0.30125,
+              "f1": 0.40166666666666667
+            },
+            "greedy": {
+              "tp": 242,
+              "fp": 558,
+              "fn": 158,
+              "recall": 0.605,
+              "precision": 0.3025,
+              "f1": 0.4033333333333333
+            },
+            "min": {
+              "tp": 165,
+              "fp": 635,
+              "fn": 235,
+              "recall": 0.4125,
+              "precision": 0.20625,
+              "f1": 0.275
+            },
+            "cancel": {
+              "tp": 170,
+              "fp": 630,
+              "fn": 230,
+              "recall": 0.425,
+              "precision": 0.2125,
+              "f1": 0.2833333333333333
+            },
+            "z": {
+              "tp": 172,
+              "fp": 628,
+              "fn": 228,
+              "recall": 0.43,
+              "precision": 0.215,
+              "f1": 0.2866666666666667
+            },
+            "z_cancel": {
+              "tp": 187,
+              "fp": 613,
+              "fn": 213,
+              "recall": 0.4675,
+              "precision": 0.23375,
+              "f1": 0.31166666666666665
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "long-WOMEN",
+      "scale": 0.7,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": -0.0,
+          "under_cut": 1,
+          "scores": {
+            "model": {
+              "tp": 181,
+              "fp": 19,
+              "fn": 219,
+              "recall": 0.4525,
+              "precision": 0.905,
+              "f1": 0.6033333333333334
+            },
+            "greedy": {
+              "tp": 181,
+              "fp": 19,
+              "fn": 219,
+              "recall": 0.4525,
+              "precision": 0.905,
+              "f1": 0.6033333333333334
+            },
+            "min": {
+              "tp": 139,
+              "fp": 61,
+              "fn": 261,
+              "recall": 0.3475,
+              "precision": 0.695,
+              "f1": 0.4633333333333333
+            },
+            "cancel": {
+              "tp": 131,
+              "fp": 69,
+              "fn": 269,
+              "recall": 0.3275,
+              "precision": 0.655,
+              "f1": 0.43666666666666665
+            },
+            "z": {
+              "tp": 163,
+              "fp": 37,
+              "fn": 237,
+              "recall": 0.4075,
+              "precision": 0.815,
+              "f1": 0.5433333333333333
+            },
+            "z_cancel": {
+              "tp": 170,
+              "fp": 30,
+              "fn": 230,
+              "recall": 0.425,
+              "precision": 0.85,
+              "f1": 0.5666666666666667
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 2,
+          "improved": 2,
+          "extra_score": 0.090739,
+          "under_cut": 58,
+          "scores": {
+            "model": {
+              "tp": 279,
+              "fp": 121,
+              "fn": 121,
+              "recall": 0.6975,
+              "precision": 0.6975,
+              "f1": 0.6975
+            },
+            "greedy": {
+              "tp": 279,
+              "fp": 121,
+              "fn": 121,
+              "recall": 0.6975,
+              "precision": 0.6975,
+              "f1": 0.6975
+            },
+            "min": {
+              "tp": 207,
+              "fp": 193,
+              "fn": 193,
+              "recall": 0.5175,
+              "precision": 0.5175,
+              "f1": 0.5175
+            },
+            "cancel": {
+              "tp": 203,
+              "fp": 197,
+              "fn": 197,
+              "recall": 0.5075,
+              "precision": 0.5075,
+              "f1": 0.5075
+            },
+            "z": {
+              "tp": 213,
+              "fp": 187,
+              "fn": 187,
+              "recall": 0.5325,
+              "precision": 0.5325,
+              "f1": 0.5325
+            },
+            "z_cancel": {
+              "tp": 228,
+              "fp": 172,
+              "fn": 172,
+              "recall": 0.57,
+              "precision": 0.57,
+              "f1": 0.57
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 3,
+          "improved": 3,
+          "extra_score": 0.524462,
+          "under_cut": 444,
+          "scores": {
+            "model": {
+              "tp": 308,
+              "fp": 492,
+              "fn": 92,
+              "recall": 0.77,
+              "precision": 0.385,
+              "f1": 0.5133333333333333
+            },
+            "greedy": {
+              "tp": 310,
+              "fp": 490,
+              "fn": 90,
+              "recall": 0.775,
+              "precision": 0.3875,
+              "f1": 0.5166666666666667
+            },
+            "min": {
+              "tp": 268,
+              "fp": 532,
+              "fn": 132,
+              "recall": 0.67,
+              "precision": 0.335,
+              "f1": 0.44666666666666666
+            },
+            "cancel": {
+              "tp": 266,
+              "fp": 534,
+              "fn": 134,
+              "recall": 0.665,
+              "precision": 0.3325,
+              "f1": 0.44333333333333336
+            },
+            "z": {
+              "tp": 247,
+              "fp": 553,
+              "fn": 153,
+              "recall": 0.6175,
+              "precision": 0.30875,
+              "f1": 0.4116666666666667
+            },
+            "z_cancel": {
+              "tp": 258,
+              "fp": 542,
+              "fn": 142,
+              "recall": 0.645,
+              "precision": 0.3225,
+              "f1": 0.43
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "long-WOMEN",
+      "scale": 1.4,
+      "cases": {
+        "4": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": -0.0,
+          "under_cut": 25,
+          "scores": {
+            "model": {
+              "tp": 135,
+              "fp": 65,
+              "fn": 265,
+              "recall": 0.3375,
+              "precision": 0.675,
+              "f1": 0.45
+            },
+            "greedy": {
+              "tp": 135,
+              "fp": 65,
+              "fn": 265,
+              "recall": 0.3375,
+              "precision": 0.675,
+              "f1": 0.45
+            },
+            "min": {
+              "tp": 29,
+              "fp": 171,
+              "fn": 371,
+              "recall": 0.0725,
+              "precision": 0.145,
+              "f1": 0.09666666666666666
+            },
+            "cancel": {
+              "tp": 34,
+              "fp": 166,
+              "fn": 366,
+              "recall": 0.085,
+              "precision": 0.17,
+              "f1": 0.11333333333333333
+            },
+            "z": {
+              "tp": 103,
+              "fp": 97,
+              "fn": 297,
+              "recall": 0.2575,
+              "precision": 0.515,
+              "f1": 0.3433333333333333
+            },
+            "z_cancel": {
+              "tp": 104,
+              "fp": 96,
+              "fn": 296,
+              "recall": 0.26,
+              "precision": 0.52,
+              "f1": 0.3466666666666667
+            }
+          }
+        },
+        "8": {
+          "n": 50,
+          "different": 0,
+          "improved": 0,
+          "extra_score": 0.0,
+          "under_cut": 166,
+          "scores": {
+            "model": {
+              "tp": 183,
+              "fp": 217,
+              "fn": 217,
+              "recall": 0.4575,
+              "precision": 0.4575,
+              "f1": 0.4575
+            },
+            "greedy": {
+              "tp": 183,
+              "fp": 217,
+              "fn": 217,
+              "recall": 0.4575,
+              "precision": 0.4575,
+              "f1": 0.4575
+            },
+            "min": {
+              "tp": 71,
+              "fp": 329,
+              "fn": 329,
+              "recall": 0.1775,
+              "precision": 0.1775,
+              "f1": 0.1775
+            },
+            "cancel": {
+              "tp": 71,
+              "fp": 329,
+              "fn": 329,
+              "recall": 0.1775,
+              "precision": 0.1775,
+              "f1": 0.1775
+            },
+            "z": {
+              "tp": 128,
+              "fp": 272,
+              "fn": 272,
+              "recall": 0.32,
+              "precision": 0.32,
+              "f1": 0.32
+            },
+            "z_cancel": {
+              "tp": 131,
+              "fp": 269,
+              "fn": 269,
+              "recall": 0.3275,
+              "precision": 0.3275,
+              "f1": 0.3275
+            }
+          }
+        },
+        "16": {
+          "n": 50,
+          "different": 2,
+          "improved": 0,
+          "extra_score": -0.0,
+          "under_cut": 562,
+          "scores": {
+            "model": {
+              "tp": 214,
+              "fp": 586,
+              "fn": 186,
+              "recall": 0.535,
+              "precision": 0.2675,
+              "f1": 0.3566666666666667
+            },
+            "greedy": {
+              "tp": 214,
+              "fp": 586,
+              "fn": 186,
+              "recall": 0.535,
+              "precision": 0.2675,
+              "f1": 0.3566666666666667
+            },
+            "min": {
+              "tp": 121,
+              "fp": 679,
+              "fn": 279,
+              "recall": 0.3025,
+              "precision": 0.15125,
+              "f1": 0.20166666666666666
+            },
+            "cancel": {
+              "tp": 130,
+              "fp": 670,
+              "fn": 270,
+              "recall": 0.325,
+              "precision": 0.1625,
+              "f1": 0.21666666666666667
+            },
+            "z": {
+              "tp": 152,
+              "fp": 648,
+              "fn": 248,
+              "recall": 0.38,
+              "precision": 0.19,
+              "f1": 0.25333333333333335
+            },
+            "z_cancel": {
+              "tp": 169,
+              "fp": 631,
+              "fn": 231,
+              "recall": 0.4225,
+              "precision": 0.21125,
+              "f1": 0.2816666666666667
+            }
+          }
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "4": {
+      "n": 400,
+      "different": 1,
+      "improved": 0,
+      "extra_score": 0.0,
+      "under_cut": 39,
+      "scores": {
+        "model": {
+          "tp": 1440,
+          "fp": 160,
+          "fn": 1760,
+          "recall": 0.45,
+          "precision": 0.9,
+          "f1": 0.6
+        },
+        "greedy": {
+          "tp": 1440,
+          "fp": 160,
+          "fn": 1760,
+          "recall": 0.45,
+          "precision": 0.9,
+          "f1": 0.6
+        },
+        "min": {
+          "tp": 1099,
+          "fp": 501,
+          "fn": 2101,
+          "recall": 0.3434375,
+          "precision": 0.686875,
+          "f1": 0.4579166666666667
+        },
+        "cancel": {
+          "tp": 1097,
+          "fp": 503,
+          "fn": 2103,
+          "recall": 0.3428125,
+          "precision": 0.685625,
+          "f1": 0.45708333333333334
+        },
+        "z": {
+          "tp": 1290,
+          "fp": 310,
+          "fn": 1910,
+          "recall": 0.403125,
+          "precision": 0.80625,
+          "f1": 0.5375
+        },
+        "z_cancel": {
+          "tp": 1326,
+          "fp": 274,
+          "fn": 1874,
+          "recall": 0.414375,
+          "precision": 0.82875,
+          "f1": 0.5525
+        }
+      }
+    },
+    "8": {
+      "n": 400,
+      "different": 7,
+      "improved": 7,
+      "extra_score": 0.913558,
+      "under_cut": 572,
+      "scores": {
+        "model": {
+          "tp": 2367,
+          "fp": 833,
+          "fn": 833,
+          "recall": 0.7396875,
+          "precision": 0.7396875,
+          "f1": 0.7396875
+        },
+        "greedy": {
+          "tp": 2372,
+          "fp": 828,
+          "fn": 828,
+          "recall": 0.74125,
+          "precision": 0.74125,
+          "f1": 0.74125
+        },
+        "min": {
+          "tp": 1905,
+          "fp": 1295,
+          "fn": 1295,
+          "recall": 0.5953125,
+          "precision": 0.5953125,
+          "f1": 0.5953125
+        },
+        "cancel": {
+          "tp": 1879,
+          "fp": 1321,
+          "fn": 1321,
+          "recall": 0.5871875,
+          "precision": 0.5871875,
+          "f1": 0.5871875
+        },
+        "z": {
+          "tp": 1978,
+          "fp": 1222,
+          "fn": 1222,
+          "recall": 0.618125,
+          "precision": 0.618125,
+          "f1": 0.618125
+        },
+        "z_cancel": {
+          "tp": 2052,
+          "fp": 1148,
+          "fn": 1148,
+          "recall": 0.64125,
+          "precision": 0.64125,
+          "f1": 0.64125
+        }
+      }
+    },
+    "16": {
+      "n": 400,
+      "different": 17,
+      "improved": 15,
+      "extra_score": 2.62578,
+      "under_cut": 3679,
+      "scores": {
+        "model": {
+          "tp": 2595,
+          "fp": 3805,
+          "fn": 605,
+          "recall": 0.8109375,
+          "precision": 0.40546875,
+          "f1": 0.540625
+        },
+        "greedy": {
+          "tp": 2607,
+          "fp": 3793,
+          "fn": 593,
+          "recall": 0.8146875,
+          "precision": 0.40734375,
+          "f1": 0.543125
+        },
+        "min": {
+          "tp": 2307,
+          "fp": 4093,
+          "fn": 893,
+          "recall": 0.7209375,
+          "precision": 0.36046875,
+          "f1": 0.480625
+        },
+        "cancel": {
+          "tp": 2289,
+          "fp": 4111,
+          "fn": 911,
+          "recall": 0.7153125,
+          "precision": 0.35765625,
+          "f1": 0.476875
+        },
+        "z": {
+          "tp": 2221,
+          "fp": 4179,
+          "fn": 979,
+          "recall": 0.6940625,
+          "precision": 0.34703125,
+          "f1": 0.46270833333333333
+        },
+        "z_cancel": {
+          "tp": 2295,
+          "fp": 4105,
+          "fn": 905,
+          "recall": 0.7171875,
+          "precision": 0.35859375,
+          "f1": 0.478125
+        }
+      }
+    }
+  },
+  "main": {
+    "best": "z_cancel",
+    "difference": 0.7875,
+    "interval": [
+      0.6950000000000001,
+      0.8825
+    ],
+    "groups": 8,
+    "prominent": true
+  },
+  "control": {
+    "n": 80,
+    "different": 1,
+    "improved": 0,
+    "extra_score": -0.0,
+    "under_cut": 475,
+    "scores": {
+      "model": {
+        "tp": 0,
+        "fp": 640,
+        "fn": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "greedy": {
+        "tp": 0,
+        "fp": 640,
+        "fn": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "min": {
+        "tp": 0,
+        "fp": 640,
+        "fn": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "cancel": {
+        "tp": 0,
+        "fp": 640,
+        "fn": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "z": {
+        "tp": 0,
+        "fp": 640,
+        "fn": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      },
+      "z_cancel": {
+        "tp": 0,
+        "fp": 640,
+        "fn": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0
+      }
+    }
+  }
+}

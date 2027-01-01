@@ -1,0 +1,1781 @@
+{
+  "plan_sha256": "739c986eb3d26a9709c9dfe89c0620fa77a2d644bda0681bc2d8358a906a6702",
+  "exact": {
+    "cells": 600,
+    "states": 1183,
+    "combinations": 6527,
+    "lists": 1691,
+    "possible": 358,
+    "ruled_out": 639,
+    "lower_added": 1,
+    "maps": 251,
+    "corner_cases": 19,
+    "fallback": true
+  },
+  "main": {
+    "pairs": 388,
+    "possible": 93,
+    "cells": 272,
+    "initial": 1091,
+    "excluded": 705,
+    "raised": 0,
+    "exact": true,
+    "skipped": 0,
+    "sum_initial": 251484,
+    "sum_refined": 66654,
+    "centre_top": 2261,
+    "centre_regret": [
+      4563,
+      4563,
+      4563
+    ],
+    "minimax_regret": [
+      4413,
+      2872,
+      2040
+    ],
+    "first_better": false
+  },
+  "cities": [
+    {
+      "radius": 2,
+      "cluster": 0,
+      "n": 16,
+      "totals": {
+        "initial": 9190,
+        "excluded": 6862,
+        "raised": 0,
+        "pairs": 3973,
+        "possible": 594,
+        "sum_initial": 2265583,
+        "sum_refined": 412106,
+        "skipped": 0,
+        "first_better": 6
+      },
+      "passed": true,
+      "details": [
+        {
+          "code": 109,
+          "city": "Hämeenlinna",
+          "pairs": 336,
+          "possible": 49,
+          "cells": 125,
+          "initial": 779,
+          "excluded": 596,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 95864,
+          "sum_refined": 16248,
+          "centre_top": 968,
+          "centre_regret": [
+            1262,
+            1262,
+            1262
+          ],
+          "minimax_regret": [
+            1252,
+            1011,
+            905
+          ],
+          "first_better": false
+        },
+        {
+          "code": 167,
+          "city": "Joensuu",
+          "pairs": 95,
+          "possible": 34,
+          "cells": 94,
+          "initial": 257,
+          "excluded": 123,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 120509,
+          "sum_refined": 46365,
+          "centre_top": 1388,
+          "centre_regret": [
+            8224,
+            8224,
+            8224
+          ],
+          "minimax_regret": [
+            5889,
+            5008,
+            4600
+          ],
+          "first_better": true
+        },
+        {
+          "code": 186,
+          "city": "Järvenpää",
+          "pairs": 58,
+          "possible": 17,
+          "cells": 19,
+          "initial": 108,
+          "excluded": 70,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 27921,
+          "sum_refined": 12440,
+          "centre_top": 305,
+          "centre_regret": [
+            1918,
+            1918,
+            1918
+          ],
+          "minimax_regret": [
+            1918,
+            1916,
+            1757
+          ],
+          "first_better": false
+        },
+        {
+          "code": 245,
+          "city": "Kerava",
+          "pairs": 36,
+          "possible": 8,
+          "cells": 11,
+          "initial": 60,
+          "excluded": 43,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 10503,
+          "sum_refined": 3035,
+          "centre_top": 93,
+          "centre_regret": [
+            899,
+            899,
+            899
+          ],
+          "minimax_regret": [
+            899,
+            524,
+            239
+          ],
+          "first_better": false
+        },
+        {
+          "code": 285,
+          "city": "Kotka",
+          "pairs": 208,
+          "possible": 28,
+          "cells": 67,
+          "initial": 404,
+          "excluded": 321,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 85760,
+          "sum_refined": 18016,
+          "centre_top": 3216,
+          "centre_regret": [
+            1111,
+            1111,
+            1111
+          ],
+          "minimax_regret": [
+            1111,
+            868,
+            7
+          ],
+          "first_better": false
+        },
+        {
+          "code": 286,
+          "city": "Kouvola",
+          "pairs": 164,
+          "possible": 62,
+          "cells": 194,
+          "initial": 815,
+          "excluded": 499,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 145288,
+          "sum_refined": 60018,
+          "centre_top": 2273,
+          "centre_regret": [
+            4661,
+            3355,
+            2726
+          ],
+          "minimax_regret": [
+            3632,
+            2726,
+            1919
+          ],
+          "first_better": true
+        },
+        {
+          "code": 398,
+          "city": "Lahti",
+          "pairs": 376,
+          "possible": 58,
+          "cells": 143,
+          "initial": 949,
+          "excluded": 721,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 367243,
+          "sum_refined": 55957,
+          "centre_top": 1778,
+          "centre_regret": [
+            4153,
+            4153,
+            3225
+          ],
+          "minimax_regret": [
+            3225,
+            2814,
+            2705
+          ],
+          "first_better": true
+        },
+        {
+          "code": 405,
+          "city": "Lappeenranta",
+          "pairs": 201,
+          "possible": 39,
+          "cells": 102,
+          "initial": 568,
+          "excluded": 419,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 159480,
+          "sum_refined": 40587,
+          "centre_top": 4050,
+          "centre_regret": [
+            0,
+            0,
+            0
+          ],
+          "minimax_regret": [
+            0,
+            0,
+            0
+          ],
+          "first_better": false
+        },
+        {
+          "code": 49,
+          "city": "Espoo",
+          "pairs": 426,
+          "possible": 46,
+          "cells": 106,
+          "initial": 778,
+          "excluded": 642,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 268506,
+          "sum_refined": 24623,
+          "centre_top": 1447,
+          "centre_regret": [
+            3166,
+            3166,
+            3124
+          ],
+          "minimax_regret": [
+            2663,
+            2440,
+            1971
+          ],
+          "first_better": true
+        },
+        {
+          "code": 491,
+          "city": "Mikkeli",
+          "pairs": 194,
+          "possible": 33,
+          "cells": 108,
+          "initial": 600,
+          "excluded": 429,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 132096,
+          "sum_refined": 30989,
+          "centre_top": 1389,
+          "centre_regret": [
+            1955,
+            1955,
+            1951
+          ],
+          "minimax_regret": [
+            1955,
+            1631,
+            1382
+          ],
+          "first_better": false
+        },
+        {
+          "code": 609,
+          "city": "Pori",
+          "pairs": 327,
+          "possible": 54,
+          "cells": 163,
+          "initial": 777,
+          "excluded": 548,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 103912,
+          "sum_refined": 24421,
+          "centre_top": 1131,
+          "centre_regret": [
+            1519,
+            1271,
+            1271
+          ],
+          "minimax_regret": [
+            1519,
+            1271,
+            1268
+          ],
+          "first_better": false
+        },
+        {
+          "code": 753,
+          "city": "Sipoo",
+          "pairs": 94,
+          "possible": 23,
+          "cells": 72,
+          "initial": 486,
+          "excluded": 375,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 36515,
+          "sum_refined": 10531,
+          "centre_top": 438,
+          "centre_regret": [
+            916,
+            916,
+            916
+          ],
+          "minimax_regret": [
+            871,
+            662,
+            659
+          ],
+          "first_better": false
+        },
+        {
+          "code": 858,
+          "city": "Tuusula",
+          "pairs": 161,
+          "possible": 39,
+          "cells": 99,
+          "initial": 493,
+          "excluded": 336,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 72603,
+          "sum_refined": 15476,
+          "centre_top": 1512,
+          "centre_regret": [
+            1758,
+            1758,
+            1758
+          ],
+          "minimax_regret": [
+            1758,
+            1362,
+            964
+          ],
+          "first_better": false
+        },
+        {
+          "code": 905,
+          "city": "Vaasa",
+          "pairs": 227,
+          "possible": 31,
+          "cells": 69,
+          "initial": 474,
+          "excluded": 377,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 50561,
+          "sum_refined": 10615,
+          "centre_top": 502,
+          "centre_regret": [
+            1278,
+            1278,
+            1278
+          ],
+          "minimax_regret": [
+            1127,
+            1014,
+            897
+          ],
+          "first_better": true
+        },
+        {
+          "code": 92,
+          "city": "Vantaa",
+          "pairs": 979,
+          "possible": 46,
+          "cells": 77,
+          "initial": 1309,
+          "excluded": 1189,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 548952,
+          "sum_refined": 20721,
+          "centre_top": 452,
+          "centre_regret": [
+            2525,
+            2525,
+            2525
+          ],
+          "minimax_regret": [
+            1588,
+            1532,
+            1521
+          ],
+          "first_better": true
+        },
+        {
+          "code": 980,
+          "city": "Ylöjärvi",
+          "pairs": 91,
+          "possible": 27,
+          "cells": 104,
+          "initial": 333,
+          "excluded": 174,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 39870,
+          "sum_refined": 22064,
+          "centre_top": 4186,
+          "centre_regret": [
+            2012,
+            468,
+            468
+          ],
+          "minimax_regret": [
+            2012,
+            468,
+            286
+          ],
+          "first_better": false
+        }
+      ]
+    },
+    {
+      "radius": 1,
+      "cluster": 0,
+      "n": 16,
+      "totals": {
+        "initial": 25043,
+        "excluded": 21801,
+        "raised": 0,
+        "pairs": 8504,
+        "possible": 1084,
+        "sum_initial": 50085983,
+        "sum_refined": 3333768,
+        "skipped": 0,
+        "first_better": 5
+      },
+      "passed": true,
+      "details": [
+        {
+          "code": 109,
+          "city": "Hämeenlinna",
+          "pairs": 751,
+          "possible": 82,
+          "cells": 107,
+          "initial": 2501,
+          "excluded": 2253,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 3253769,
+          "sum_refined": 160858,
+          "centre_top": 1056,
+          "centre_regret": [
+            7684,
+            7684,
+            7684
+          ],
+          "minimax_regret": [
+            7522,
+            7421,
+            7224
+          ],
+          "first_better": false
+        },
+        {
+          "code": 167,
+          "city": "Joensuu",
+          "pairs": 79,
+          "possible": 29,
+          "cells": 58,
+          "initial": 249,
+          "excluded": 135,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 352979,
+          "sum_refined": 141300,
+          "centre_top": 2190,
+          "centre_regret": [
+            13430,
+            13430,
+            13430
+          ],
+          "minimax_regret": [
+            12693,
+            10848,
+            10599
+          ],
+          "first_better": false
+        },
+        {
+          "code": 186,
+          "city": "Järvenpää",
+          "pairs": 130,
+          "possible": 33,
+          "cells": 33,
+          "initial": 361,
+          "excluded": 265,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 748134,
+          "sum_refined": 141694,
+          "centre_top": 4529,
+          "centre_regret": [
+            12553,
+            12553,
+            12553
+          ],
+          "minimax_regret": [
+            9861,
+            8857,
+            8681
+          ],
+          "first_better": true
+        },
+        {
+          "code": 245,
+          "city": "Kerava",
+          "pairs": 169,
+          "possible": 27,
+          "cells": 24,
+          "initial": 470,
+          "excluded": 407,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 1357993,
+          "sum_refined": 91988,
+          "centre_top": 2981,
+          "centre_regret": [
+            8282,
+            8282,
+            8282
+          ],
+          "minimax_regret": [
+            7584,
+            7189,
+            5731
+          ],
+          "first_better": false
+        },
+        {
+          "code": 285,
+          "city": "Kotka",
+          "pairs": 150,
+          "possible": 45,
+          "cells": 71,
+          "initial": 472,
+          "excluded": 303,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 376860,
+          "sum_refined": 127384,
+          "centre_top": 3408,
+          "centre_regret": [
+            8812,
+            8812,
+            8812
+          ],
+          "minimax_regret": [
+            6463,
+            6285,
+            5580
+          ],
+          "first_better": true
+        },
+        {
+          "code": 286,
+          "city": "Kouvola",
+          "pairs": 144,
+          "possible": 63,
+          "cells": 118,
+          "initial": 571,
+          "excluded": 354,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 458359,
+          "sum_refined": 136976,
+          "centre_top": 2295,
+          "centre_regret": [
+            6395,
+            6395,
+            6395
+          ],
+          "minimax_regret": [
+            6395,
+            6273,
+            6081
+          ],
+          "first_better": false
+        },
+        {
+          "code": 398,
+          "city": "Lahti",
+          "pairs": 314,
+          "possible": 76,
+          "cells": 116,
+          "initial": 996,
+          "excluded": 746,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 2067905,
+          "sum_refined": 303809,
+          "centre_top": 3020,
+          "centre_regret": [
+            16525,
+            16525,
+            16525
+          ],
+          "minimax_regret": [
+            15313,
+            12280,
+            11336
+          ],
+          "first_better": false
+        },
+        {
+          "code": 405,
+          "city": "Lappeenranta",
+          "pairs": 189,
+          "possible": 55,
+          "cells": 75,
+          "initial": 665,
+          "excluded": 485,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 793497,
+          "sum_refined": 144150,
+          "centre_top": 3996,
+          "centre_regret": [
+            8100,
+            8100,
+            8100
+          ],
+          "minimax_regret": [
+            8100,
+            7611,
+            7031
+          ],
+          "first_better": false
+        },
+        {
+          "code": 49,
+          "city": "Espoo",
+          "pairs": 2347,
+          "possible": 195,
+          "cells": 191,
+          "initial": 6143,
+          "excluded": 5620,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 16161315,
+          "sum_refined": 728515,
+          "centre_top": 3074,
+          "centre_regret": [
+            19644,
+            19644,
+            19644
+          ],
+          "minimax_regret": [
+            14071,
+            12611,
+            12009
+          ],
+          "first_better": true
+        },
+        {
+          "code": 491,
+          "city": "Mikkeli",
+          "pairs": 188,
+          "possible": 42,
+          "cells": 69,
+          "initial": 618,
+          "excluded": 491,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 730461,
+          "sum_refined": 94775,
+          "centre_top": 2452,
+          "centre_regret": [
+            6311,
+            6311,
+            6311
+          ],
+          "minimax_regret": [
+            6311,
+            4865,
+            4724
+          ],
+          "first_better": false
+        },
+        {
+          "code": 609,
+          "city": "Pori",
+          "pairs": 402,
+          "possible": 82,
+          "cells": 122,
+          "initial": 1264,
+          "excluded": 984,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 1445044,
+          "sum_refined": 217098,
+          "centre_top": 2551,
+          "centre_regret": [
+            10419,
+            10419,
+            10419
+          ],
+          "minimax_regret": [
+            9923,
+            9175,
+            7114
+          ],
+          "first_better": false
+        },
+        {
+          "code": 753,
+          "city": "Sipoo",
+          "pairs": 63,
+          "possible": 22,
+          "cells": 38,
+          "initial": 284,
+          "excluded": 208,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 148209,
+          "sum_refined": 37870,
+          "centre_top": 925,
+          "centre_regret": [
+            3485,
+            3485,
+            3485
+          ],
+          "minimax_regret": [
+            3196,
+            2919,
+            2803
+          ],
+          "first_better": false
+        },
+        {
+          "code": 858,
+          "city": "Tuusula",
+          "pairs": 161,
+          "possible": 46,
+          "cells": 66,
+          "initial": 517,
+          "excluded": 360,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 527974,
+          "sum_refined": 125771,
+          "centre_top": 2048,
+          "centre_regret": [
+            7167,
+            7167,
+            7167
+          ],
+          "minimax_regret": [
+            7167,
+            6271,
+            5720
+          ],
+          "first_better": false
+        },
+        {
+          "code": 905,
+          "city": "Vaasa",
+          "pairs": 931,
+          "possible": 82,
+          "cells": 82,
+          "initial": 3168,
+          "excluded": 2948,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 4238992,
+          "sum_refined": 221006,
+          "centre_top": 4049,
+          "centre_regret": [
+            11577,
+            11577,
+            11577
+          ],
+          "minimax_regret": [
+            10402,
+            9741,
+            9041
+          ],
+          "first_better": true
+        },
+        {
+          "code": 92,
+          "city": "Vantaa",
+          "pairs": 2431,
+          "possible": 182,
+          "cells": 149,
+          "initial": 6567,
+          "excluded": 6137,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 17294629,
+          "sum_refined": 617035,
+          "centre_top": 3943,
+          "centre_regret": [
+            12664,
+            12664,
+            12664
+          ],
+          "minimax_regret": [
+            12664,
+            12334,
+            12276
+          ],
+          "first_better": false
+        },
+        {
+          "code": 980,
+          "city": "Ylöjärvi",
+          "pairs": 55,
+          "possible": 23,
+          "cells": 61,
+          "initial": 197,
+          "excluded": 105,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 129863,
+          "sum_refined": 43539,
+          "centre_top": 1384,
+          "centre_regret": [
+            3734,
+            3734,
+            3359
+          ],
+          "minimax_regret": [
+            3359,
+            3097,
+            2990
+          ],
+          "first_better": true
+        }
+      ]
+    },
+    {
+      "radius": 3,
+      "cluster": 0,
+      "n": 16,
+      "totals": {
+        "initial": 6921,
+        "excluded": 4734,
+        "raised": 0,
+        "pairs": 2386,
+        "possible": 431,
+        "sum_initial": 350442,
+        "sum_refined": 130388,
+        "skipped": 0,
+        "first_better": 5
+      },
+      "passed": true,
+      "details": [
+        {
+          "code": 109,
+          "city": "Hämeenlinna",
+          "pairs": 252,
+          "possible": 40,
+          "cells": 113,
+          "initial": 596,
+          "excluded": 432,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 15109,
+          "sum_refined": 3815,
+          "centre_top": 1158,
+          "centre_regret": [
+            0,
+            0,
+            0
+          ],
+          "minimax_regret": [
+            0,
+            0,
+            0
+          ],
+          "first_better": false
+        },
+        {
+          "code": 167,
+          "city": "Joensuu",
+          "pairs": 40,
+          "possible": 20,
+          "cells": 112,
+          "initial": 186,
+          "excluded": 50,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 25954,
+          "sum_refined": 20538,
+          "centre_top": 1972,
+          "centre_regret": [
+            4110,
+            4110,
+            3940
+          ],
+          "minimax_regret": [
+            4110,
+            3033,
+            1758
+          ],
+          "first_better": false
+        },
+        {
+          "code": 186,
+          "city": "Järvenpää",
+          "pairs": 6,
+          "possible": 3,
+          "cells": 5,
+          "initial": 8,
+          "excluded": 3,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 3046,
+          "sum_refined": 1780,
+          "centre_top": 422,
+          "centre_regret": [
+            483,
+            96,
+            0
+          ],
+          "minimax_regret": [
+            483,
+            96,
+            0
+          ],
+          "first_better": false
+        },
+        {
+          "code": 245,
+          "city": "Kerava",
+          "pairs": 12,
+          "possible": 2,
+          "cells": 3,
+          "initial": 12,
+          "excluded": 10,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 380,
+          "sum_refined": 68,
+          "centre_top": 0,
+          "centre_regret": [
+            19,
+            0,
+            0
+          ],
+          "minimax_regret": [
+            19,
+            0,
+            0
+          ],
+          "first_better": false
+        },
+        {
+          "code": 285,
+          "city": "Kotka",
+          "pairs": 31,
+          "possible": 12,
+          "cells": 37,
+          "initial": 99,
+          "excluded": 52,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 10890,
+          "sum_refined": 5223,
+          "centre_top": 1942,
+          "centre_regret": [
+            533,
+            533,
+            533
+          ],
+          "minimax_regret": [
+            533,
+            400,
+            350
+          ],
+          "first_better": false
+        },
+        {
+          "code": 286,
+          "city": "Kouvola",
+          "pairs": 190,
+          "possible": 55,
+          "cells": 223,
+          "initial": 886,
+          "excluded": 596,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 38925,
+          "sum_refined": 15414,
+          "centre_top": 1377,
+          "centre_regret": [
+            2022,
+            682,
+            597
+          ],
+          "minimax_regret": [
+            1539,
+            682,
+            597
+          ],
+          "first_better": true
+        },
+        {
+          "code": 398,
+          "city": "Lahti",
+          "pairs": 278,
+          "possible": 40,
+          "cells": 117,
+          "initial": 763,
+          "excluded": 578,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 51015,
+          "sum_refined": 14650,
+          "centre_top": 1513,
+          "centre_regret": [
+            2944,
+            2679,
+            2679
+          ],
+          "minimax_regret": [
+            2079,
+            1794,
+            1036
+          ],
+          "first_better": true
+        },
+        {
+          "code": 405,
+          "city": "Lappeenranta",
+          "pairs": 158,
+          "possible": 34,
+          "cells": 118,
+          "initial": 462,
+          "excluded": 302,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 33472,
+          "sum_refined": 12771,
+          "centre_top": 1781,
+          "centre_regret": [
+            70,
+            70,
+            70
+          ],
+          "minimax_regret": [
+            70,
+            15,
+            0
+          ],
+          "first_better": false
+        },
+        {
+          "code": 49,
+          "city": "Espoo",
+          "pairs": 180,
+          "possible": 23,
+          "cells": 67,
+          "initial": 364,
+          "excluded": 276,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 20944,
+          "sum_refined": 4810,
+          "centre_top": 185,
+          "centre_regret": [
+            660,
+            660,
+            654
+          ],
+          "minimax_regret": [
+            570,
+            545,
+            355
+          ],
+          "first_better": true
+        },
+        {
+          "code": 491,
+          "city": "Mikkeli",
+          "pairs": 171,
+          "possible": 26,
+          "cells": 148,
+          "initial": 595,
+          "excluded": 380,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 15539,
+          "sum_refined": 6657,
+          "centre_top": 1242,
+          "centre_regret": [
+            461,
+            461,
+            461
+          ],
+          "minimax_regret": [
+            461,
+            0,
+            0
+          ],
+          "first_better": false
+        },
+        {
+          "code": 609,
+          "city": "Pori",
+          "pairs": 452,
+          "possible": 50,
+          "cells": 209,
+          "initial": 1028,
+          "excluded": 726,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 28331,
+          "sum_refined": 11267,
+          "centre_top": 977,
+          "centre_regret": [
+            1326,
+            532,
+            36
+          ],
+          "minimax_regret": [
+            1090,
+            532,
+            36
+          ],
+          "first_better": true
+        },
+        {
+          "code": 753,
+          "city": "Sipoo",
+          "pairs": 111,
+          "possible": 30,
+          "cells": 95,
+          "initial": 586,
+          "excluded": 445,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 29376,
+          "sum_refined": 6233,
+          "centre_top": 351,
+          "centre_regret": [
+            735,
+            455,
+            455
+          ],
+          "minimax_regret": [
+            735,
+            455,
+            373
+          ],
+          "first_better": false
+        },
+        {
+          "code": 858,
+          "city": "Tuusula",
+          "pairs": 147,
+          "possible": 32,
+          "cells": 106,
+          "initial": 386,
+          "excluded": 240,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 29190,
+          "sum_refined": 7118,
+          "centre_top": 514,
+          "centre_regret": [
+            728,
+            728,
+            728
+          ],
+          "minimax_regret": [
+            570,
+            440,
+            440
+          ],
+          "first_better": true
+        },
+        {
+          "code": 905,
+          "city": "Vaasa",
+          "pairs": 145,
+          "possible": 23,
+          "cells": 51,
+          "initial": 344,
+          "excluded": 274,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 8100,
+          "sum_refined": 1728,
+          "centre_top": 159,
+          "centre_regret": [
+            259,
+            173,
+            173
+          ],
+          "minimax_regret": [
+            259,
+            173,
+            154
+          ],
+          "first_better": false
+        },
+        {
+          "code": 92,
+          "city": "Vantaa",
+          "pairs": 118,
+          "possible": 15,
+          "cells": 34,
+          "initial": 250,
+          "excluded": 199,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 6638,
+          "sum_refined": 1929,
+          "centre_top": 258,
+          "centre_regret": [
+            161,
+            144,
+            144
+          ],
+          "minimax_regret": [
+            161,
+            144,
+            29
+          ],
+          "first_better": false
+        },
+        {
+          "code": 980,
+          "city": "Ylöjärvi",
+          "pairs": 95,
+          "possible": 26,
+          "cells": 123,
+          "initial": 356,
+          "excluded": 171,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 33533,
+          "sum_refined": 16387,
+          "centre_top": 2330,
+          "centre_regret": [
+            1310,
+            661,
+            658
+          ],
+          "minimax_regret": [
+            1310,
+            661,
+            502
+          ],
+          "first_better": false
+        }
+      ]
+    },
+    {
+      "radius": 2,
+      "cluster": 100,
+      "n": 16,
+      "totals": {
+        "initial": 7436,
+        "excluded": 5134,
+        "raised": 0,
+        "pairs": 3062,
+        "possible": 575,
+        "sum_initial": 1882474,
+        "sum_refined": 449387,
+        "skipped": 0,
+        "first_better": 4
+      },
+      "passed": true,
+      "details": [
+        {
+          "code": 109,
+          "city": "Hämeenlinna",
+          "pairs": 258,
+          "possible": 49,
+          "cells": 125,
+          "initial": 646,
+          "excluded": 463,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 83866,
+          "sum_refined": 16248,
+          "centre_top": 968,
+          "centre_regret": [
+            1262,
+            1262,
+            1262
+          ],
+          "minimax_regret": [
+            1252,
+            1011,
+            905
+          ],
+          "first_better": false
+        },
+        {
+          "code": 167,
+          "city": "Joensuu",
+          "pairs": 92,
+          "possible": 33,
+          "cells": 85,
+          "initial": 234,
+          "excluded": 117,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 118845,
+          "sum_refined": 44861,
+          "centre_top": 962,
+          "centre_regret": [
+            9105,
+            9105,
+            9105
+          ],
+          "minimax_regret": [
+            5889,
+            5726,
+            4600
+          ],
+          "first_better": true
+        },
+        {
+          "code": 186,
+          "city": "Järvenpää",
+          "pairs": 53,
+          "possible": 16,
+          "cells": 20,
+          "initial": 99,
+          "excluded": 62,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 26468,
+          "sum_refined": 13120,
+          "centre_top": 305,
+          "centre_regret": [
+            1918,
+            1918,
+            1918
+          ],
+          "minimax_regret": [
+            1918,
+            1916,
+            1757
+          ],
+          "first_better": false
+        },
+        {
+          "code": 245,
+          "city": "Kerava",
+          "pairs": 29,
+          "possible": 7,
+          "cells": 13,
+          "initial": 50,
+          "excluded": 32,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 11044,
+          "sum_refined": 4294,
+          "centre_top": 1302,
+          "centre_regret": [
+            1018,
+            899,
+            899
+          ],
+          "minimax_regret": [
+            1018,
+            899,
+            524
+          ],
+          "first_better": false
+        },
+        {
+          "code": 285,
+          "city": "Kotka",
+          "pairs": 202,
+          "possible": 28,
+          "cells": 69,
+          "initial": 401,
+          "excluded": 315,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 86875,
+          "sum_refined": 20075,
+          "centre_top": 3216,
+          "centre_regret": [
+            1111,
+            1111,
+            1111
+          ],
+          "minimax_regret": [
+            1111,
+            868,
+            7
+          ],
+          "first_better": false
+        },
+        {
+          "code": 286,
+          "city": "Kouvola",
+          "pairs": 139,
+          "possible": 58,
+          "cells": 190,
+          "initial": 682,
+          "excluded": 374,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 135315,
+          "sum_refined": 63660,
+          "centre_top": 2273,
+          "centre_regret": [
+            4661,
+            3355,
+            2726
+          ],
+          "minimax_regret": [
+            3632,
+            2726,
+            1919
+          ],
+          "first_better": true
+        },
+        {
+          "code": 398,
+          "city": "Lahti",
+          "pairs": 316,
+          "possible": 55,
+          "cells": 147,
+          "initial": 812,
+          "excluded": 579,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 322027,
+          "sum_refined": 66425,
+          "centre_top": 7116,
+          "centre_regret": [
+            6733,
+            6733,
+            6733
+          ],
+          "minimax_regret": [
+            6733,
+            4153,
+            3225
+          ],
+          "first_better": false
+        },
+        {
+          "code": 405,
+          "city": "Lappeenranta",
+          "pairs": 183,
+          "possible": 39,
+          "cells": 102,
+          "initial": 484,
+          "excluded": 335,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 150685,
+          "sum_refined": 40580,
+          "centre_top": 4050,
+          "centre_regret": [
+            0,
+            0,
+            0
+          ],
+          "minimax_regret": [
+            0,
+            0,
+            0
+          ],
+          "first_better": false
+        },
+        {
+          "code": 49,
+          "city": "Espoo",
+          "pairs": 338,
+          "possible": 46,
+          "cells": 107,
+          "initial": 634,
+          "excluded": 490,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 226148,
+          "sum_refined": 32866,
+          "centre_top": 1447,
+          "centre_regret": [
+            3986,
+            3166,
+            3166
+          ],
+          "minimax_regret": [
+            3166,
+            2663,
+            2562
+          ],
+          "first_better": true
+        },
+        {
+          "code": 491,
+          "city": "Mikkeli",
+          "pairs": 146,
+          "possible": 32,
+          "cells": 109,
+          "initial": 462,
+          "excluded": 291,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 111846,
+          "sum_refined": 32371,
+          "centre_top": 1389,
+          "centre_regret": [
+            2538,
+            2538,
+            2534
+          ],
+          "minimax_regret": [
+            2534,
+            1955,
+            1631
+          ],
+          "first_better": false
+        },
+        {
+          "code": 609,
+          "city": "Pori",
+          "pairs": 210,
+          "possible": 49,
+          "cells": 142,
+          "initial": 501,
+          "excluded": 301,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 76587,
+          "sum_refined": 28252,
+          "centre_top": 1131,
+          "centre_regret": [
+            2632,
+            2445,
+            2445
+          ],
+          "minimax_regret": [
+            2166,
+            1553,
+            1366
+          ],
+          "first_better": true
+        },
+        {
+          "code": 753,
+          "city": "Sipoo",
+          "pairs": 88,
+          "possible": 21,
+          "cells": 73,
+          "initial": 443,
+          "excluded": 336,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 32562,
+          "sum_refined": 9581,
+          "centre_top": 438,
+          "centre_regret": [
+            916,
+            916,
+            916
+          ],
+          "minimax_regret": [
+            889,
+            680,
+            662
+          ],
+          "first_better": false
+        },
+        {
+          "code": 858,
+          "city": "Tuusula",
+          "pairs": 152,
+          "possible": 38,
+          "cells": 99,
+          "initial": 481,
+          "excluded": 324,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 84640,
+          "sum_refined": 16435,
+          "centre_top": 1512,
+          "centre_regret": [
+            1772,
+            1772,
+            1772
+          ],
+          "minimax_regret": [
+            1772,
+            1412,
+            1362
+          ],
+          "first_better": false
+        },
+        {
+          "code": 905,
+          "city": "Vaasa",
+          "pairs": 202,
+          "possible": 28,
+          "cells": 71,
+          "initial": 361,
+          "excluded": 264,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 42740,
+          "sum_refined": 10564,
+          "centre_top": 1739,
+          "centre_regret": [
+            872,
+            872,
+            872
+          ],
+          "minimax_regret": [
+            872,
+            721,
+            491
+          ],
+          "first_better": false
+        },
+        {
+          "code": 92,
+          "city": "Vantaa",
+          "pairs": 565,
+          "possible": 50,
+          "cells": 86,
+          "initial": 822,
+          "excluded": 683,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 333266,
+          "sum_refined": 27943,
+          "centre_top": 1631,
+          "centre_regret": [
+            2581,
+            2525,
+            2525
+          ],
+          "minimax_regret": [
+            2581,
+            1643,
+            1587
+          ],
+          "first_better": false
+        },
+        {
+          "code": 980,
+          "city": "Ylöjärvi",
+          "pairs": 89,
+          "possible": 26,
+          "cells": 102,
+          "initial": 324,
+          "excluded": 168,
+          "raised": 0,
+          "exact": true,
+          "skipped": 0,
+          "sum_initial": 39560,
+          "sum_refined": 22112,
+          "centre_top": 4186,
+          "centre_regret": [
+            2012,
+            468,
+            468
+          ],
+          "minimax_regret": [
+            2012,
+            468,
+            286
+          ],
+          "first_better": false
+        }
+      ]
+    }
+  ]
+}

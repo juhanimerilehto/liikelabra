@@ -1,0 +1,222 @@
+{
+  "21": {
+    "cases": 159,
+    "enumerated": 10034,
+    "helsinki": [
+      {
+        "year": 2023,
+        "target": 781320.7,
+        "best": 0,
+        "worst": 123,
+        "spanEUR": 792.4583514098694,
+        "unitEUR": 0
+      },
+      {
+        "year": 2023,
+        "target": 781320.7,
+        "best": 0,
+        "worst": 123,
+        "spanEUR": 792.45,
+        "unitEUR": 0.01
+      },
+      {
+        "year": 2023,
+        "target": 781321,
+        "best": 0,
+        "worst": 123,
+        "spanEUR": 792,
+        "unitEUR": 1
+      },
+      {
+        "year": 2023,
+        "target": 781300,
+        "best": 0,
+        "worst": 123,
+        "spanEUR": 700,
+        "unitEUR": 100
+      },
+      {
+        "year": 2023,
+        "target": 781000,
+        "best": 0,
+        "worst": 122,
+        "spanEUR": 1000,
+        "unitEUR": 1000
+      },
+      {
+        "year": 2024,
+        "target": 984138.725,
+        "best": 0,
+        "worst": 135,
+        "spanEUR": 22645.893724489782,
+        "unitEUR": 0
+      },
+      {
+        "year": 2024,
+        "target": 984138.73,
+        "best": 0,
+        "worst": 135,
+        "spanEUR": 22645.89,
+        "unitEUR": 0.01
+      },
+      {
+        "year": 2024,
+        "target": 984139,
+        "best": 0,
+        "worst": 135,
+        "spanEUR": 22646,
+        "unitEUR": 1
+      },
+      {
+        "year": 2024,
+        "target": 984100,
+        "best": 0,
+        "worst": 135,
+        "spanEUR": 22500,
+        "unitEUR": 100
+      },
+      {
+        "year": 2024,
+        "target": 984000,
+        "best": 0,
+        "worst": 135,
+        "spanEUR": 21000,
+        "unitEUR": 1000
+      },
+      {
+        "year": 2025,
+        "target": 800995.3,
+        "best": 0,
+        "worst": 122,
+        "spanEUR": 20.092408066518285,
+        "unitEUR": 0
+      },
+      {
+        "year": 2025,
+        "target": 800995.3,
+        "best": 0,
+        "worst": 122,
+        "spanEUR": 20.09,
+        "unitEUR": 0.01
+      },
+      {
+        "year": 2025,
+        "target": 800995,
+        "best": 0,
+        "worst": 122,
+        "spanEUR": 19,
+        "unitEUR": 1
+      },
+      {
+        "year": 2025,
+        "target": 801000,
+        "best": 0,
+        "worst": 122,
+        "spanEUR": 0,
+        "unitEUR": 100
+      },
+      {
+        "year": 2025,
+        "target": 801000,
+        "best": 0,
+        "worst": 121,
+        "spanEUR": 2000,
+        "unitEUR": 1000
+      }
+    ]
+  },
+  "22": {
+    "cases": 160,
+    "with_zero_positives": 54,
+    "with_tie": 140,
+    "max_error_pp": 4.263256414560601e-14
+  },
+  "23": {
+    "cases": 170,
+    "assignments": 3464,
+    "improved": 146
+  },
+  "24": {
+    "simulated": 260,
+    "full_search": 200,
+    "plans": 8006,
+    "one_better_5pct": 82,
+    "flex_better_5pct": 64,
+    "flex_vs_one_5pct": 47,
+    "extra_normal_mean": [
+      86.9423076923077,
+      63.46153846153846
+    ]
+  },
+  "25": {
+    "gap": {
+      "sims": 60,
+      "selection": {
+        "gap": 58,
+        "noGap": 2
+      },
+      "selected": 6.665474535054581,
+      "mae": 6.638012537136762,
+      "baseline": 8.071263267221983,
+      "noGap": 7.533814508345119,
+      "coverage": 91.46996852305752,
+      "band": 14.794842965140473
+    },
+    "none": {
+      "sims": 60,
+      "selection": {
+        "weekday": 7,
+        "noGap": 35,
+        "gap": 18
+      },
+      "selected": 6.520569776947534,
+      "mae": 6.416609319364668,
+      "baseline": 6.925345676335545,
+      "noGap": 6.48274769145341,
+      "coverage": 91.29494224514784,
+      "band": 14.26677105180499
+    },
+    "reverse": {
+      "sims": 60,
+      "selection": {
+        "gap": 56,
+        "weekday": 1,
+        "noGap": 3
+      },
+      "selected": 6.357378108977611,
+      "mae": 6.300415201528096,
+      "baseline": 7.670130473614548,
+      "noGap": 7.201777455433684,
+      "coverage": 91.32715369059208,
+      "band": 13.669000498440715
+    },
+    "members": {
+      "sims": 60,
+      "selection": {
+        "gap": 56,
+        "weekday": 2,
+        "noGap": 2
+      },
+      "selected": 5.956358184936924,
+      "mae": 5.873365467135016,
+      "baseline": 7.413203346497207,
+      "noGap": 6.845235296923591,
+      "coverage": 97.58096784570579,
+      "band": 18.341528462411326
+    },
+    "seasonal": {
+      "sims": 60,
+      "selection": {
+        "noGap": 37,
+        "gap": 22,
+        "weekday": 1
+      },
+      "selected": 6.7353696582758955,
+      "mae": 6.740693268822341,
+      "baseline": 7.613315375761451,
+      "noGap": 6.673113979344954,
+      "coverage": 93.48320141815978,
+      "band": 16.531423827674754
+    }
+  }
+}

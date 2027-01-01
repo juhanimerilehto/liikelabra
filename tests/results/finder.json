@@ -1,0 +1,12 @@
+{
+ "count": {
+  "csv": 20,
+  "xlsx": 20,
+  "work": 27,
+  "ambiguous": 2,
+  "invalid": 4,
+  "responsive": 61
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,175 @@
+{
+  "34": {
+    "sha256": "FD9D4C2196783DEBB73444BFE02C18349ABED34EF3438C35422CC8DB3B94EC26",
+    "alternate_cohort": [
+      {
+        "target": 2024,
+        "eligible": 196,
+        "scored": 193,
+        "missing": 3,
+        "model": 6.971885537453719,
+        "fixed": 6.901727115716754
+      },
+      {
+        "target": 2025,
+        "eligible": 194,
+        "scored": 194,
+        "missing": 0,
+        "model": 6.032302060599879,
+        "fixed": 5.966494845360824
+      },
+      {
+        "target": 2026,
+        "eligible": 193,
+        "scored": 193,
+        "missing": 0,
+        "model": 6.769362294234002,
+        "fixed": 6.758376511226253
+      }
+    ],
+    "mean_model": 6.5911832930160275,
+    "mean_fixed": 6.5421994907679455,
+    "grade8": 7.113865840606562,
+    "outcomes": 580,
+    "forecast_complete": 192,
+    "forecast_with_missing": 192
+  },
+  "35": {
+    "cases": 140,
+    "budgets": 1120,
+    "subsets": 17920,
+    "worst_error": 0,
+    "extreme_mask": [
+      {
+        "origin": 2017,
+        "observed": 233,
+        "hidden": 46,
+        "exceeded": 24,
+        "true_change": 2.5793991416309012,
+        "covered_without": true,
+        "without": [
+          -0.5965665236051502,
+          3.334763948497854
+        ],
+        "with_oracle_exceptions": [
+          -1.6523605150214593,
+          11.339055793991417
+        ]
+      },
+      {
+        "origin": 2019,
+        "observed": 241,
+        "hidden": 48,
+        "exceeded": 21,
+        "true_change": 2.4356846473029043,
+        "covered_without": true,
+        "without": [
+          -0.8049792531120332,
+          3.1659751037344397
+        ],
+        "with_oracle_exceptions": [
+          -1.937759336099585,
+          9.800829875518673
+        ]
+      },
+      {
+        "origin": 2021,
+        "observed": 241,
+        "hidden": 48,
+        "exceeded": 21,
+        "true_change": 0.7966804979253111,
+        "covered_without": true,
+        "without": [
+          -1.5269709543568464,
+          2.4564315352697097
+        ],
+        "with_oracle_exceptions": [
+          -2.9502074688796682,
+          8.941908713692946
+        ]
+      },
+      {
+        "origin": 2023,
+        "observed": 241,
+        "hidden": 48,
+        "exceeded": 30,
+        "true_change": 2.921161825726141,
+        "covered_without": true,
+        "without": [
+          -0.6639004149377593,
+          3.319502074688797
+        ],
+        "with_oracle_exceptions": [
+          -2.4398340248962658,
+          12.406639004149378
+        ]
+      }
+    ]
+  },
+  "36": {
+    "cases": 240,
+    "programs": 480,
+    "maximum_error": 4.997068359102741e-07,
+    "observed": [
+      {
+        "grade": "10",
+        "n": 3203,
+        "initial": 47.54917265064002,
+        "actual": 71.71401810802372,
+        "best_query": "ca",
+        "guaranteed_max": 23.72869185138932,
+        "known_width": 23.728691999999995,
+        "wide_query": "ca",
+        "wide_rule": 23.728691999999995,
+        "random_mean": 28.33333366666666,
+        "all_three": 15.725570000000005
+      },
+      {
+        "grade": "11",
+        "n": 2960,
+        "initial": 46.11486486486484,
+        "actual": 73.81756756756758,
+        "best_query": "ca",
+        "guaranteed_max": 21.878378378378358,
+        "known_width": 21.878377999999998,
+        "wide_query": "ca",
+        "wide_rule": 21.878377999999998,
+        "random_mean": 27.666666333333335,
+        "all_three": 14.979730000000004
+      },
+      {
+        "grade": "12",
+        "n": 2750,
+        "initial": 42.65454545454541,
+        "actual": 76.21818181818182,
+        "best_query": "ca",
+        "guaranteed_max": 18.49090909090907,
+        "known_width": 18.490908999999988,
+        "wide_query": "ca",
+        "wide_rule": 18.490908999999988,
+        "random_mean": 25.666666999999993,
+        "all_three": 14.30909100000001
+      },
+      {
+        "grade": "9",
+        "n": 3199,
+        "initial": 49.23413566739603,
+        "actual": 67.67739918724601,
+        "best_query": "bc",
+        "guaranteed_max": 28.25851828696465,
+        "known_width": 28.258519000000007,
+        "wide_query": "bc",
+        "wide_rule": 28.258519000000007,
+        "random_mean": 31.666667000000004,
+        "all_three": 16.214754999999997
+      }
+    ],
+    "mean_width": {
+      "initial": 46.388179659361576,
+      "known_width": 23.089124499999997,
+      "wide_rule": 23.089124499999997,
+      "random_mean": 28.3333335,
+      "all_three": 15.307286500000004
+    }
+  }
+}

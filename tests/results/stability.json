@@ -1,0 +1,756 @@
+{
+  "21": [
+    {
+      "year": 2023,
+      "cutPercent": 5,
+      "stepEUR": 0.01,
+      "totalCutEUR": 390660.35,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 26,
+      "continuousMax": 26,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 18141.42,
+      "allMaxFraction": 0.23814835998419995
+    },
+    {
+      "year": 2023,
+      "cutPercent": 5,
+      "stepEUR": 1.0,
+      "totalCutEUR": 390660.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 26,
+      "continuousMax": 26,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 18141.0,
+      "allMaxFraction": 0.23815274751240514
+    },
+    {
+      "year": 2023,
+      "cutPercent": 5,
+      "stepEUR": 100.0,
+      "totalCutEUR": 390700.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 26,
+      "continuousMax": 26,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 18000.0,
+      "allMaxFraction": 0.23753280839895013
+    },
+    {
+      "year": 2023,
+      "cutPercent": 5,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 391000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 26,
+      "continuousMax": 26,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 18000.0,
+      "allMaxFraction": 0.24675324675324675
+    },
+    {
+      "year": 2023,
+      "cutPercent": 10,
+      "stepEUR": 0.01,
+      "totalCutEUR": 781320.7,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 123,
+      "continuousMax": 123,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 792.45,
+      "allMaxFraction": 0.010402876143340359
+    },
+    {
+      "year": 2023,
+      "cutPercent": 10,
+      "stepEUR": 1.0,
+      "totalCutEUR": 781321.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 123,
+      "continuousMax": 123,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 792.0,
+      "allMaxFraction": 0.010409829609598572
+    },
+    {
+      "year": 2023,
+      "cutPercent": 10,
+      "stepEUR": 100.0,
+      "totalCutEUR": 781300.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 123,
+      "continuousMax": 123,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 700.0,
+      "allMaxFraction": 0.010498687664041995
+    },
+    {
+      "year": 2023,
+      "cutPercent": 10,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 781000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 2,
+      "wrongBy": 1,
+      "overall": 122,
+      "continuousMax": 123,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 1000.0,
+      "allMaxFraction": 0.025974025974025976
+    },
+    {
+      "year": 2023,
+      "cutPercent": 15,
+      "stepEUR": 0.01,
+      "totalCutEUR": 1171981.05,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 174,
+      "continuousMax": 174,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 12023.51,
+      "allMaxFraction": 0.18966194656366797
+    },
+    {
+      "year": 2023,
+      "cutPercent": 15,
+      "stepEUR": 1.0,
+      "totalCutEUR": 1171981.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 174,
+      "continuousMax": 174,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 12022.0,
+      "allMaxFraction": 0.1896479298485127
+    },
+    {
+      "year": 2023,
+      "cutPercent": 15,
+      "stepEUR": 100.0,
+      "totalCutEUR": 1172000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 174,
+      "continuousMax": 174,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 12000.0,
+      "allMaxFraction": 0.19028871391076116
+    },
+    {
+      "year": 2023,
+      "cutPercent": 15,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 1172000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 2,
+      "wrongBy": 1,
+      "overall": 174,
+      "continuousMax": 174,
+      "leadingPair": [
+        "Tapahtuma-avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 11000.0,
+      "allMaxFraction": 0.18181818181818182
+    },
+    {
+      "year": 2024,
+      "cutPercent": 5,
+      "stepEUR": 0.01,
+      "totalCutEUR": 492069.36,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 78,
+      "continuousMax": 78,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 4636.69,
+      "allMaxFraction": 0.03531378253512699
+    },
+    {
+      "year": 2024,
+      "cutPercent": 5,
+      "stepEUR": 1.0,
+      "totalCutEUR": 492069.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 78,
+      "continuousMax": 78,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 4636.0,
+      "allMaxFraction": 0.035315801098239924
+    },
+    {
+      "year": 2024,
+      "cutPercent": 5,
+      "stepEUR": 100.0,
+      "totalCutEUR": 492100.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 78,
+      "continuousMax": 78,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 4600.0,
+      "allMaxFraction": 0.03576864535768645
+    },
+    {
+      "year": 2024,
+      "cutPercent": 5,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 492000.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 78,
+      "continuousMax": 78,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 3000.0,
+      "allMaxFraction": 0.030303030303030304
+    },
+    {
+      "year": 2024,
+      "cutPercent": 10,
+      "stepEUR": 0.01,
+      "totalCutEUR": 984138.73,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 135,
+      "continuousMax": 135,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 22645.89,
+      "allMaxFraction": 0.17247447277422143
+    },
+    {
+      "year": 2024,
+      "cutPercent": 10,
+      "stepEUR": 1.0,
+      "totalCutEUR": 984139.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 1,
+      "wrongBy": 1,
+      "overall": 135,
+      "continuousMax": 135,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 22646.0,
+      "allMaxFraction": 0.1724815500262755
+    },
+    {
+      "year": 2024,
+      "cutPercent": 10,
+      "stepEUR": 100.0,
+      "totalCutEUR": 984100.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 1,
+      "wrongBy": 1,
+      "overall": 135,
+      "continuousMax": 135,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 22500.0,
+      "allMaxFraction": 0.1719939117199391
+    },
+    {
+      "year": 2024,
+      "cutPercent": 10,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 984000.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 1,
+      "wrongBy": 1,
+      "overall": 135,
+      "continuousMax": 135,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 21000.0,
+      "allMaxFraction": 0.16666666666666666
+    },
+    {
+      "year": 2024,
+      "cutPercent": 15,
+      "stepEUR": 0.01,
+      "totalCutEUR": 1476208.09,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 201,
+      "continuousMax": 201,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 603.56,
+      "allMaxFraction": 0.00459687702994082
+    },
+    {
+      "year": 2024,
+      "cutPercent": 15,
+      "stepEUR": 1.0,
+      "totalCutEUR": 1476208.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 201,
+      "continuousMax": 201,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 603.0,
+      "allMaxFraction": 0.0046001172877586614
+    },
+    {
+      "year": 2024,
+      "cutPercent": 15,
+      "stepEUR": 100.0,
+      "totalCutEUR": 1476200.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 201,
+      "continuousMax": 201,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 500.0,
+      "allMaxFraction": 0.0045662100456621
+    },
+    {
+      "year": 2024,
+      "cutPercent": 15,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 1476000.0,
+      "shared": 21,
+      "missing": 0,
+      "new": 0,
+      "different": 1,
+      "wrongBy": 1,
+      "overall": 200,
+      "continuousMax": 201,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 21000.0,
+      "allMaxFraction": 0.16666666666666666
+    },
+    {
+      "year": 2025,
+      "cutPercent": 5,
+      "stepEUR": 0.01,
+      "totalCutEUR": 400497.65,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 45,
+      "continuousMax": 45,
+      "leadingPair": [
+        "Kohdeavustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 497.65,
+      "allMaxFraction": 0.002851919607339851
+    },
+    {
+      "year": 2025,
+      "cutPercent": 5,
+      "stepEUR": 1.0,
+      "totalCutEUR": 400498.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 45,
+      "continuousMax": 45,
+      "leadingPair": [
+        "Kohdeavustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 498.0,
+      "allMaxFraction": 0.0028595824665761226
+    },
+    {
+      "year": 2025,
+      "cutPercent": 5,
+      "stepEUR": 100.0,
+      "totalCutEUR": 400500.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 45,
+      "continuousMax": 45,
+      "leadingPair": [
+        "Kohdeavustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 500.0,
+      "allMaxFraction": 0.003436426116838488
+    },
+    {
+      "year": 2025,
+      "cutPercent": 5,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 400000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 1,
+      "wrongBy": 9,
+      "overall": 45,
+      "continuousMax": 45,
+      "leadingPair": [
+        "Kohdeavustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 0.0,
+      "allMaxFraction": 0.005714285714285714
+    },
+    {
+      "year": 2025,
+      "cutPercent": 10,
+      "stepEUR": 0.01,
+      "totalCutEUR": 800995.3,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 122,
+      "continuousMax": 122,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 20.09,
+      "allMaxFraction": 0.00016275302325886453
+    },
+    {
+      "year": 2025,
+      "cutPercent": 10,
+      "stepEUR": 1.0,
+      "totalCutEUR": 800995.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 122,
+      "continuousMax": 122,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 19.0,
+      "allMaxFraction": 0.00016194200856673225
+    },
+    {
+      "year": 2025,
+      "cutPercent": 10,
+      "stepEUR": 100.0,
+      "totalCutEUR": 801000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 122,
+      "continuousMax": 122,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 0.0,
+      "allMaxFraction": 0.0008090614886731392
+    },
+    {
+      "year": 2025,
+      "cutPercent": 10,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 801000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 1,
+      "wrongBy": 1,
+      "overall": 121,
+      "continuousMax": 122,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 2000.0,
+      "allMaxFraction": 0.024193548387096774
+    },
+    {
+      "year": 2025,
+      "cutPercent": 15,
+      "stepEUR": 0.01,
+      "totalCutEUR": 1201492.95,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 168,
+      "continuousMax": 168,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 5614.12,
+      "allMaxFraction": 0.04545853882926811
+    },
+    {
+      "year": 2025,
+      "cutPercent": 15,
+      "stepEUR": 1.0,
+      "totalCutEUR": 1201493.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 168,
+      "continuousMax": 168,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 5614.0,
+      "allMaxFraction": 0.04546521890511008
+    },
+    {
+      "year": 2025,
+      "cutPercent": 15,
+      "stepEUR": 100.0,
+      "totalCutEUR": 1201500.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 168,
+      "continuousMax": 168,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 5600.0,
+      "allMaxFraction": 0.04611650485436893
+    },
+    {
+      "year": 2025,
+      "cutPercent": 15,
+      "stepEUR": 1000.0,
+      "totalCutEUR": 1201000.0,
+      "shared": 13,
+      "missing": 0,
+      "new": 0,
+      "different": 0,
+      "wrongBy": 0,
+      "overall": 168,
+      "continuousMax": 168,
+      "leadingPair": [
+        "Muiden liikuntaa edistävien yhteisöjen avustus",
+        "Toiminta-avustus"
+      ],
+      "longestMaxSpanEUR": 4000.0,
+      "allMaxFraction": 0.04032258064516129
+    }
+  ],
+  "34": {
+    "years": [
+      {
+        "year": 2024,
+        "proposal": 6.995472540500756,
+        "meanGrade8": 7.029861111111111,
+        "equalThirds": 6.931076388888889
+      },
+      {
+        "year": 2025,
+        "proposal": 6.0692273870957045,
+        "meanGrade8": 5.990624999999999,
+        "equalThirds": 6.01892361111111
+      },
+      {
+        "year": 2026,
+        "proposal": 6.762911334693075,
+        "meanGrade8": 7.037847222222222,
+        "equalThirds": 6.749479166666666
+      }
+    ],
+    "mae": {
+      "proposal": 6.609203754096512,
+      "meanGrade8": 6.68611111111111,
+      "equalThirds": 6.566493055555555
+    },
+    "longerFit": [
+      {
+        "target": 2026,
+        "pairs": 192,
+        "proposal": 6.762911334693075,
+        "sixFeatureRidge": 6.54303429404833
+      }
+    ]
+  },
+  "36": {
+    "real": {
+      "proposedPair": 2,
+      "otherPair": 2,
+      "marginalGaps": [
+        12.894736842105264,
+        12.894736842105264,
+        27.68421052631579
+      ],
+      "worstProposal": 14.894736842105264,
+      "worstOther": 14.894736842105264
+    },
+    "synthetic": {
+      "seed": 41345,
+      "replications": 100,
+      "regionsPerCase": 10,
+      "meanWidths": [
+        32.807956719943135,
+        32.94000333833303,
+        28.327701725996153,
+        28.04317695544632
+      ],
+      "columns": [
+        "worstProposal",
+        "worstOther",
+        "realisedProposal",
+        "realisedOther"
+      ],
+      "different": 14,
+      "losesAfterReport": 10,
+      "winsAfterReport": 4
+    }
+  }
+}

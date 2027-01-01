@@ -1,0 +1,9 @@
+{
+  "checks": 48,
+  "tied": 16,
+  "strict": 16,
+  "uncertain": 16,
+  "chartLabels": 48,
+  "exports": 16,
+  "issues": []
+}

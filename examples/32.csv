@@ -1,0 +1,1033 @@
+day,route,morning,evening
+2021-05-03,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",16,48
+2021-05-04,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",16,28
+2021-05-05,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",12,14
+2021-05-06,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",26,36
+2021-05-07,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",18,36
+2021-05-10,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",18,30
+2021-05-11,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,38
+2021-05-12,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",16,44
+2021-05-13,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",8,42
+2021-05-14,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,34
+2021-05-17,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",28,28
+2021-05-18,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",20,38
+2021-05-19,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",20,48
+2021-05-20,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,56
+2021-05-21,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",22,46
+2021-05-24,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,36
+2021-05-25,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,44
+2021-05-26,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",6,12
+2021-05-27,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",30,32
+2021-05-28,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,48
+2021-05-31,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,30
+2021-06-01,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,52
+2021-06-02,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",22,16
+2021-06-03,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",14,34
+2021-06-04,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,44
+2021-06-07,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",20,48
+2021-06-08,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,48
+2021-06-09,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",14,62
+2021-06-10,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,46
+2021-06-11,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",20,44
+2021-06-14,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",22,26
+2021-06-15,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",14,52
+2021-06-16,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",20,60
+2021-06-17,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",26,42
+2021-06-18,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,54
+2021-06-21,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",28,68
+2021-06-22,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,56
+2021-06-23,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",24,40
+2021-06-24,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",10,26
+2021-06-25,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",0,22
+2021-06-28,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",38,70
+2021-06-29,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",38,64
+2021-06-30,"Jämeräntaival → Aalto-yliopisto (M), Korkeakouluaukio",36,52
+2021-05-03,Urheilupuisto (M) → Orionintie,16,8
+2021-05-04,Urheilupuisto (M) → Orionintie,6,6
+2021-05-05,Urheilupuisto (M) → Orionintie,12,6
+2021-05-06,Urheilupuisto (M) → Orionintie,12,14
+2021-05-07,Urheilupuisto (M) → Orionintie,14,6
+2021-05-10,Urheilupuisto (M) → Orionintie,16,16
+2021-05-11,Urheilupuisto (M) → Orionintie,10,18
+2021-05-12,Urheilupuisto (M) → Orionintie,14,8
+2021-05-13,Urheilupuisto (M) → Orionintie,4,0
+2021-05-14,Urheilupuisto (M) → Orionintie,8,6
+2021-05-17,Urheilupuisto (M) → Orionintie,14,4
+2021-05-18,Urheilupuisto (M) → Orionintie,16,12
+2021-05-19,Urheilupuisto (M) → Orionintie,10,12
+2021-05-20,Urheilupuisto (M) → Orionintie,14,16
+2021-05-21,Urheilupuisto (M) → Orionintie,10,8
+2021-05-24,Urheilupuisto (M) → Orionintie,20,22
+2021-05-25,Urheilupuisto (M) → Orionintie,22,18
+2021-05-26,Urheilupuisto (M) → Orionintie,22,10
+2021-05-27,Urheilupuisto (M) → Orionintie,14,18
+2021-05-28,Urheilupuisto (M) → Orionintie,24,8
+2021-05-31,Urheilupuisto (M) → Orionintie,18,14
+2021-06-01,Urheilupuisto (M) → Orionintie,26,18
+2021-06-02,Urheilupuisto (M) → Orionintie,16,18
+2021-06-03,Urheilupuisto (M) → Orionintie,16,12
+2021-06-04,Urheilupuisto (M) → Orionintie,14,16
+2021-06-07,Urheilupuisto (M) → Orionintie,24,16
+2021-06-08,Urheilupuisto (M) → Orionintie,22,18
+2021-06-09,Urheilupuisto (M) → Orionintie,26,26
+2021-06-10,Urheilupuisto (M) → Orionintie,20,22
+2021-06-11,Urheilupuisto (M) → Orionintie,24,10
+2021-06-14,Urheilupuisto (M) → Orionintie,22,24
+2021-06-15,Urheilupuisto (M) → Orionintie,14,18
+2021-06-16,Urheilupuisto (M) → Orionintie,20,18
+2021-06-17,Urheilupuisto (M) → Orionintie,24,18
+2021-06-18,Urheilupuisto (M) → Orionintie,26,24
+2021-06-21,Urheilupuisto (M) → Orionintie,14,20
+2021-06-22,Urheilupuisto (M) → Orionintie,14,22
+2021-06-23,Urheilupuisto (M) → Orionintie,26,8
+2021-06-24,Urheilupuisto (M) → Orionintie,14,4
+2021-06-25,Urheilupuisto (M) → Orionintie,2,0
+2021-06-28,Urheilupuisto (M) → Orionintie,18,18
+2021-06-29,Urheilupuisto (M) → Orionintie,28,24
+2021-06-30,Urheilupuisto (M) → Orionintie,20,16
+2021-05-03,Itälahdenkatu → Gyldenintie,12,12
+2021-05-04,Itälahdenkatu → Gyldenintie,4,2
+2021-05-05,Itälahdenkatu → Gyldenintie,2,4
+2021-05-06,Itälahdenkatu → Gyldenintie,10,10
+2021-05-07,Itälahdenkatu → Gyldenintie,6,8
+2021-05-10,Itälahdenkatu → Gyldenintie,8,14
+2021-05-11,Itälahdenkatu → Gyldenintie,4,8
+2021-05-12,Itälahdenkatu → Gyldenintie,6,10
+2021-05-13,Itälahdenkatu → Gyldenintie,4,14
+2021-05-14,Itälahdenkatu → Gyldenintie,6,6
+2021-05-17,Itälahdenkatu → Gyldenintie,12,10
+2021-05-18,Itälahdenkatu → Gyldenintie,6,10
+2021-05-19,Itälahdenkatu → Gyldenintie,2,4
+2021-05-20,Itälahdenkatu → Gyldenintie,6,8
+2021-05-21,Itälahdenkatu → Gyldenintie,2,8
+2021-05-24,Itälahdenkatu → Gyldenintie,8,8
+2021-05-25,Itälahdenkatu → Gyldenintie,4,6
+2021-05-26,Itälahdenkatu → Gyldenintie,6,0
+2021-05-27,Itälahdenkatu → Gyldenintie,6,6
+2021-05-28,Itälahdenkatu → Gyldenintie,4,14
+2021-05-31,Itälahdenkatu → Gyldenintie,10,2
+2021-06-01,Itälahdenkatu → Gyldenintie,6,10
+2021-06-02,Itälahdenkatu → Gyldenintie,2,16
+2021-06-03,Itälahdenkatu → Gyldenintie,12,6
+2021-06-04,Itälahdenkatu → Gyldenintie,6,8
+2021-06-07,Itälahdenkatu → Gyldenintie,4,16
+2021-06-08,Itälahdenkatu → Gyldenintie,6,20
+2021-06-09,Itälahdenkatu → Gyldenintie,6,12
+2021-06-10,Itälahdenkatu → Gyldenintie,10,12
+2021-06-11,Itälahdenkatu → Gyldenintie,8,18
+2021-06-14,Itälahdenkatu → Gyldenintie,8,8
+2021-06-15,Itälahdenkatu → Gyldenintie,10,6
+2021-06-16,Itälahdenkatu → Gyldenintie,0,8
+2021-06-17,Itälahdenkatu → Gyldenintie,6,8
+2021-06-18,Itälahdenkatu → Gyldenintie,12,6
+2021-06-21,Itälahdenkatu → Gyldenintie,10,8
+2021-06-22,Itälahdenkatu → Gyldenintie,4,16
+2021-06-23,Itälahdenkatu → Gyldenintie,14,6
+2021-06-24,Itälahdenkatu → Gyldenintie,18,4
+2021-06-25,Itälahdenkatu → Gyldenintie,2,12
+2021-06-28,Itälahdenkatu → Gyldenintie,6,6
+2021-06-29,Itälahdenkatu → Gyldenintie,12,8
+2021-06-30,Itälahdenkatu → Gyldenintie,18,14
+2021-05-03,Itämerentori → Tyynenmerenkatu,8,14
+2021-05-04,Itämerentori → Tyynenmerenkatu,6,4
+2021-05-05,Itämerentori → Tyynenmerenkatu,10,4
+2021-05-06,Itämerentori → Tyynenmerenkatu,10,8
+2021-05-07,Itämerentori → Tyynenmerenkatu,4,6
+2021-05-10,Itämerentori → Tyynenmerenkatu,4,14
+2021-05-11,Itämerentori → Tyynenmerenkatu,12,20
+2021-05-12,Itämerentori → Tyynenmerenkatu,14,12
+2021-05-13,Itämerentori → Tyynenmerenkatu,0,10
+2021-05-14,Itämerentori → Tyynenmerenkatu,4,10
+2021-05-17,Itämerentori → Tyynenmerenkatu,8,14
+2021-05-18,Itämerentori → Tyynenmerenkatu,10,18
+2021-05-19,Itämerentori → Tyynenmerenkatu,10,8
+2021-05-20,Itämerentori → Tyynenmerenkatu,8,10
+2021-05-21,Itämerentori → Tyynenmerenkatu,6,8
+2021-05-24,Itämerentori → Tyynenmerenkatu,12,10
+2021-05-25,Itämerentori → Tyynenmerenkatu,12,24
+2021-05-26,Itämerentori → Tyynenmerenkatu,10,2
+2021-05-27,Itämerentori → Tyynenmerenkatu,10,12
+2021-05-28,Itämerentori → Tyynenmerenkatu,8,16
+2021-05-31,Itämerentori → Tyynenmerenkatu,14,20
+2021-06-01,Itämerentori → Tyynenmerenkatu,12,14
+2021-06-02,Itämerentori → Tyynenmerenkatu,8,10
+2021-06-03,Itämerentori → Tyynenmerenkatu,16,28
+2021-06-04,Itämerentori → Tyynenmerenkatu,12,8
+2021-06-07,Itämerentori → Tyynenmerenkatu,12,16
+2021-06-08,Itämerentori → Tyynenmerenkatu,10,18
+2021-06-09,Itämerentori → Tyynenmerenkatu,20,18
+2021-06-10,Itämerentori → Tyynenmerenkatu,10,24
+2021-06-11,Itämerentori → Tyynenmerenkatu,6,18
+2021-06-14,Itämerentori → Tyynenmerenkatu,10,16
+2021-06-15,Itämerentori → Tyynenmerenkatu,10,10
+2021-06-16,Itämerentori → Tyynenmerenkatu,10,4
+2021-06-17,Itämerentori → Tyynenmerenkatu,10,18
+2021-06-18,Itämerentori → Tyynenmerenkatu,22,22
+2021-06-21,Itämerentori → Tyynenmerenkatu,12,16
+2021-06-22,Itämerentori → Tyynenmerenkatu,14,20
+2021-06-23,Itämerentori → Tyynenmerenkatu,12,12
+2021-06-24,Itämerentori → Tyynenmerenkatu,18,8
+2021-06-25,Itämerentori → Tyynenmerenkatu,2,2
+2021-06-28,Itämerentori → Tyynenmerenkatu,8,18
+2021-06-29,Itämerentori → Tyynenmerenkatu,16,24
+2021-06-30,Itämerentori → Tyynenmerenkatu,20,8
+2021-05-03,Ympyrätalo → Kaisaniemenpuisto,2,10
+2021-05-04,Ympyrätalo → Kaisaniemenpuisto,0,8
+2021-05-05,Ympyrätalo → Kaisaniemenpuisto,8,6
+2021-05-06,Ympyrätalo → Kaisaniemenpuisto,6,4
+2021-05-07,Ympyrätalo → Kaisaniemenpuisto,6,6
+2021-05-10,Ympyrätalo → Kaisaniemenpuisto,4,4
+2021-05-11,Ympyrätalo → Kaisaniemenpuisto,10,4
+2021-05-12,Ympyrätalo → Kaisaniemenpuisto,12,12
+2021-05-13,Ympyrätalo → Kaisaniemenpuisto,4,14
+2021-05-14,Ympyrätalo → Kaisaniemenpuisto,2,4
+2021-05-17,Ympyrätalo → Kaisaniemenpuisto,4,4
+2021-05-18,Ympyrätalo → Kaisaniemenpuisto,10,6
+2021-05-19,Ympyrätalo → Kaisaniemenpuisto,4,8
+2021-05-20,Ympyrätalo → Kaisaniemenpuisto,4,4
+2021-05-21,Ympyrätalo → Kaisaniemenpuisto,0,0
+2021-05-24,Ympyrätalo → Kaisaniemenpuisto,4,10
+2021-05-25,Ympyrätalo → Kaisaniemenpuisto,2,4
+2021-05-26,Ympyrätalo → Kaisaniemenpuisto,6,0
+2021-05-27,Ympyrätalo → Kaisaniemenpuisto,8,10
+2021-05-28,Ympyrätalo → Kaisaniemenpuisto,6,12
+2021-05-31,Ympyrätalo → Kaisaniemenpuisto,4,8
+2021-06-01,Ympyrätalo → Kaisaniemenpuisto,10,6
+2021-06-02,Ympyrätalo → Kaisaniemenpuisto,6,8
+2021-06-03,Ympyrätalo → Kaisaniemenpuisto,4,6
+2021-06-04,Ympyrätalo → Kaisaniemenpuisto,10,4
+2021-06-07,Ympyrätalo → Kaisaniemenpuisto,6,12
+2021-06-08,Ympyrätalo → Kaisaniemenpuisto,14,4
+2021-06-09,Ympyrätalo → Kaisaniemenpuisto,16,6
+2021-06-10,Ympyrätalo → Kaisaniemenpuisto,4,8
+2021-06-11,Ympyrätalo → Kaisaniemenpuisto,8,6
+2021-06-14,Ympyrätalo → Kaisaniemenpuisto,6,14
+2021-06-15,Ympyrätalo → Kaisaniemenpuisto,10,10
+2021-06-16,Ympyrätalo → Kaisaniemenpuisto,12,8
+2021-06-17,Ympyrätalo → Kaisaniemenpuisto,8,4
+2021-06-18,Ympyrätalo → Kaisaniemenpuisto,4,6
+2021-06-21,Ympyrätalo → Kaisaniemenpuisto,12,8
+2021-06-22,Ympyrätalo → Kaisaniemenpuisto,10,8
+2021-06-23,Ympyrätalo → Kaisaniemenpuisto,10,10
+2021-06-24,Ympyrätalo → Kaisaniemenpuisto,10,2
+2021-06-25,Ympyrätalo → Kaisaniemenpuisto,0,0
+2021-06-28,Ympyrätalo → Kaisaniemenpuisto,4,8
+2021-06-29,Ympyrätalo → Kaisaniemenpuisto,10,10
+2021-06-30,Ympyrätalo → Kaisaniemenpuisto,14,4
+2021-05-03,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,2
+2021-05-04,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,12
+2021-05-05,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,2
+2021-05-06,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,2
+2021-05-07,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,4
+2021-05-10,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,0
+2021-05-11,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,0
+2021-05-12,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,4
+2021-05-13,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",0,0
+2021-05-14,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,2
+2021-05-17,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,2
+2021-05-18,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,4
+2021-05-19,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",0,2
+2021-05-20,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,6
+2021-05-21,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,2
+2021-05-24,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,8
+2021-05-25,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,4
+2021-05-26,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",2,4
+2021-05-27,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,2
+2021-05-28,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",14,10
+2021-05-31,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,2
+2021-06-01,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,4
+2021-06-02,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,8
+2021-06-03,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,0
+2021-06-04,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,12
+2021-06-07,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",8,0
+2021-06-08,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,8
+2021-06-09,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",6,2
+2021-06-10,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,0
+2021-06-11,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",4,12
+2021-06-14,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,0
+2021-06-15,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",16,4
+2021-06-16,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,6
+2021-06-17,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,12
+2021-06-18,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",18,12
+2021-06-21,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,0
+2021-06-22,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,4
+2021-06-23,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",18,4
+2021-06-24,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,6
+2021-06-25,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",0,4
+2021-06-28,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,10
+2021-06-29,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",12,8
+2021-06-30,"Aalto-yliopisto (M), Korkeakouluaukio → Sähkömies",10,8
+2021-05-03,Matinkartanontie → Suomenlahdentie,8,2
+2021-05-04,Matinkartanontie → Suomenlahdentie,0,4
+2021-05-05,Matinkartanontie → Suomenlahdentie,2,0
+2021-05-06,Matinkartanontie → Suomenlahdentie,6,4
+2021-05-07,Matinkartanontie → Suomenlahdentie,6,0
+2021-05-10,Matinkartanontie → Suomenlahdentie,6,6
+2021-05-11,Matinkartanontie → Suomenlahdentie,14,8
+2021-05-12,Matinkartanontie → Suomenlahdentie,14,6
+2021-05-13,Matinkartanontie → Suomenlahdentie,0,2
+2021-05-14,Matinkartanontie → Suomenlahdentie,8,2
+2021-05-17,Matinkartanontie → Suomenlahdentie,12,6
+2021-05-18,Matinkartanontie → Suomenlahdentie,12,14
+2021-05-19,Matinkartanontie → Suomenlahdentie,4,10
+2021-05-20,Matinkartanontie → Suomenlahdentie,2,10
+2021-05-21,Matinkartanontie → Suomenlahdentie,4,6
+2021-05-24,Matinkartanontie → Suomenlahdentie,20,16
+2021-05-25,Matinkartanontie → Suomenlahdentie,16,12
+2021-05-26,Matinkartanontie → Suomenlahdentie,12,10
+2021-05-27,Matinkartanontie → Suomenlahdentie,12,16
+2021-05-28,Matinkartanontie → Suomenlahdentie,8,14
+2021-05-31,Matinkartanontie → Suomenlahdentie,6,14
+2021-06-01,Matinkartanontie → Suomenlahdentie,4,6
+2021-06-02,Matinkartanontie → Suomenlahdentie,16,16
+2021-06-03,Matinkartanontie → Suomenlahdentie,18,10
+2021-06-04,Matinkartanontie → Suomenlahdentie,10,4
+2021-06-07,Matinkartanontie → Suomenlahdentie,18,10
+2021-06-08,Matinkartanontie → Suomenlahdentie,12,20
+2021-06-09,Matinkartanontie → Suomenlahdentie,20,14
+2021-06-10,Matinkartanontie → Suomenlahdentie,12,16
+2021-06-11,Matinkartanontie → Suomenlahdentie,8,2
+2021-06-14,Matinkartanontie → Suomenlahdentie,10,8
+2021-06-15,Matinkartanontie → Suomenlahdentie,10,10
+2021-06-16,Matinkartanontie → Suomenlahdentie,10,4
+2021-06-17,Matinkartanontie → Suomenlahdentie,16,12
+2021-06-18,Matinkartanontie → Suomenlahdentie,8,8
+2021-06-21,Matinkartanontie → Suomenlahdentie,14,20
+2021-06-22,Matinkartanontie → Suomenlahdentie,6,6
+2021-06-23,Matinkartanontie → Suomenlahdentie,8,4
+2021-06-24,Matinkartanontie → Suomenlahdentie,6,12
+2021-06-25,Matinkartanontie → Suomenlahdentie,0,4
+2021-06-28,Matinkartanontie → Suomenlahdentie,4,6
+2021-06-29,Matinkartanontie → Suomenlahdentie,4,2
+2021-06-30,Matinkartanontie → Suomenlahdentie,8,8
+2021-05-03,Haukilahdenkatu → Kalasatama (M),8,14
+2021-05-04,Haukilahdenkatu → Kalasatama (M),2,10
+2021-05-05,Haukilahdenkatu → Kalasatama (M),4,4
+2021-05-06,Haukilahdenkatu → Kalasatama (M),4,6
+2021-05-07,Haukilahdenkatu → Kalasatama (M),2,4
+2021-05-10,Haukilahdenkatu → Kalasatama (M),4,12
+2021-05-11,Haukilahdenkatu → Kalasatama (M),4,26
+2021-05-12,Haukilahdenkatu → Kalasatama (M),8,12
+2021-05-13,Haukilahdenkatu → Kalasatama (M),6,14
+2021-05-14,Haukilahdenkatu → Kalasatama (M),8,12
+2021-05-17,Haukilahdenkatu → Kalasatama (M),8,2
+2021-05-18,Haukilahdenkatu → Kalasatama (M),2,12
+2021-05-19,Haukilahdenkatu → Kalasatama (M),2,12
+2021-05-20,Haukilahdenkatu → Kalasatama (M),2,18
+2021-05-21,Haukilahdenkatu → Kalasatama (M),2,18
+2021-05-24,Haukilahdenkatu → Kalasatama (M),6,10
+2021-05-25,Haukilahdenkatu → Kalasatama (M),6,14
+2021-05-26,Haukilahdenkatu → Kalasatama (M),6,0
+2021-05-27,Haukilahdenkatu → Kalasatama (M),8,8
+2021-05-28,Haukilahdenkatu → Kalasatama (M),6,10
+2021-05-31,Haukilahdenkatu → Kalasatama (M),6,24
+2021-06-01,Haukilahdenkatu → Kalasatama (M),6,10
+2021-06-02,Haukilahdenkatu → Kalasatama (M),10,16
+2021-06-03,Haukilahdenkatu → Kalasatama (M),10,22
+2021-06-04,Haukilahdenkatu → Kalasatama (M),8,14
+2021-06-07,Haukilahdenkatu → Kalasatama (M),10,30
+2021-06-08,Haukilahdenkatu → Kalasatama (M),6,22
+2021-06-09,Haukilahdenkatu → Kalasatama (M),12,10
+2021-06-10,Haukilahdenkatu → Kalasatama (M),14,16
+2021-06-11,Haukilahdenkatu → Kalasatama (M),8,18
+2021-06-14,Haukilahdenkatu → Kalasatama (M),10,10
+2021-06-15,Haukilahdenkatu → Kalasatama (M),8,24
+2021-06-16,Haukilahdenkatu → Kalasatama (M),8,12
+2021-06-17,Haukilahdenkatu → Kalasatama (M),8,12
+2021-06-18,Haukilahdenkatu → Kalasatama (M),2,16
+2021-06-21,Haukilahdenkatu → Kalasatama (M),10,10
+2021-06-22,Haukilahdenkatu → Kalasatama (M),6,22
+2021-06-23,Haukilahdenkatu → Kalasatama (M),6,8
+2021-06-24,Haukilahdenkatu → Kalasatama (M),6,8
+2021-06-25,Haukilahdenkatu → Kalasatama (M),0,2
+2021-06-28,Haukilahdenkatu → Kalasatama (M),4,12
+2021-06-29,Haukilahdenkatu → Kalasatama (M),8,20
+2021-06-30,Haukilahdenkatu → Kalasatama (M),8,10
+2021-05-03,Marian sairaala → Töölönlahdenkatu,12,12
+2021-05-04,Marian sairaala → Töölönlahdenkatu,4,4
+2021-05-05,Marian sairaala → Töölönlahdenkatu,10,8
+2021-05-06,Marian sairaala → Töölönlahdenkatu,10,10
+2021-05-07,Marian sairaala → Töölönlahdenkatu,10,6
+2021-05-10,Marian sairaala → Töölönlahdenkatu,10,12
+2021-05-11,Marian sairaala → Töölönlahdenkatu,6,14
+2021-05-12,Marian sairaala → Töölönlahdenkatu,6,8
+2021-05-13,Marian sairaala → Töölönlahdenkatu,0,6
+2021-05-14,Marian sairaala → Töölönlahdenkatu,10,6
+2021-05-17,Marian sairaala → Töölönlahdenkatu,4,6
+2021-05-18,Marian sairaala → Töölönlahdenkatu,6,4
+2021-05-19,Marian sairaala → Töölönlahdenkatu,10,6
+2021-05-20,Marian sairaala → Töölönlahdenkatu,8,8
+2021-05-21,Marian sairaala → Töölönlahdenkatu,0,0
+2021-05-24,Marian sairaala → Töölönlahdenkatu,6,14
+2021-05-25,Marian sairaala → Töölönlahdenkatu,6,10
+2021-05-26,Marian sairaala → Töölönlahdenkatu,6,2
+2021-05-27,Marian sairaala → Töölönlahdenkatu,8,14
+2021-05-28,Marian sairaala → Töölönlahdenkatu,6,6
+2021-05-31,Marian sairaala → Töölönlahdenkatu,6,4
+2021-06-01,Marian sairaala → Töölönlahdenkatu,10,6
+2021-06-02,Marian sairaala → Töölönlahdenkatu,4,8
+2021-06-03,Marian sairaala → Töölönlahdenkatu,6,8
+2021-06-04,Marian sairaala → Töölönlahdenkatu,6,6
+2021-06-07,Marian sairaala → Töölönlahdenkatu,6,12
+2021-06-08,Marian sairaala → Töölönlahdenkatu,2,12
+2021-06-09,Marian sairaala → Töölönlahdenkatu,6,12
+2021-06-10,Marian sairaala → Töölönlahdenkatu,4,12
+2021-06-11,Marian sairaala → Töölönlahdenkatu,2,8
+2021-06-14,Marian sairaala → Töölönlahdenkatu,2,10
+2021-06-15,Marian sairaala → Töölönlahdenkatu,0,6
+2021-06-16,Marian sairaala → Töölönlahdenkatu,6,8
+2021-06-17,Marian sairaala → Töölönlahdenkatu,0,10
+2021-06-18,Marian sairaala → Töölönlahdenkatu,4,8
+2021-06-21,Marian sairaala → Töölönlahdenkatu,0,4
+2021-06-22,Marian sairaala → Töölönlahdenkatu,2,12
+2021-06-23,Marian sairaala → Töölönlahdenkatu,2,10
+2021-06-24,Marian sairaala → Töölönlahdenkatu,6,2
+2021-06-25,Marian sairaala → Töölönlahdenkatu,2,2
+2021-06-28,Marian sairaala → Töölönlahdenkatu,4,10
+2021-06-29,Marian sairaala → Töölönlahdenkatu,0,10
+2021-06-30,Marian sairaala → Töölönlahdenkatu,0,10
+2021-05-03,Itäkeskus (M) → Itäkeskus Metrovarikko,6,6
+2021-05-04,Itäkeskus (M) → Itäkeskus Metrovarikko,2,0
+2021-05-05,Itäkeskus (M) → Itäkeskus Metrovarikko,8,4
+2021-05-06,Itäkeskus (M) → Itäkeskus Metrovarikko,6,10
+2021-05-07,Itäkeskus (M) → Itäkeskus Metrovarikko,4,0
+2021-05-10,Itäkeskus (M) → Itäkeskus Metrovarikko,10,2
+2021-05-11,Itäkeskus (M) → Itäkeskus Metrovarikko,6,4
+2021-05-12,Itäkeskus (M) → Itäkeskus Metrovarikko,6,6
+2021-05-13,Itäkeskus (M) → Itäkeskus Metrovarikko,0,0
+2021-05-14,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-05-17,Itäkeskus (M) → Itäkeskus Metrovarikko,6,6
+2021-05-18,Itäkeskus (M) → Itäkeskus Metrovarikko,6,6
+2021-05-19,Itäkeskus (M) → Itäkeskus Metrovarikko,6,8
+2021-05-20,Itäkeskus (M) → Itäkeskus Metrovarikko,6,10
+2021-05-21,Itäkeskus (M) → Itäkeskus Metrovarikko,2,8
+2021-05-24,Itäkeskus (M) → Itäkeskus Metrovarikko,0,2
+2021-05-25,Itäkeskus (M) → Itäkeskus Metrovarikko,4,2
+2021-05-26,Itäkeskus (M) → Itäkeskus Metrovarikko,8,0
+2021-05-27,Itäkeskus (M) → Itäkeskus Metrovarikko,10,4
+2021-05-28,Itäkeskus (M) → Itäkeskus Metrovarikko,10,2
+2021-05-31,Itäkeskus (M) → Itäkeskus Metrovarikko,6,8
+2021-06-01,Itäkeskus (M) → Itäkeskus Metrovarikko,6,2
+2021-06-02,Itäkeskus (M) → Itäkeskus Metrovarikko,0,6
+2021-06-03,Itäkeskus (M) → Itäkeskus Metrovarikko,2,8
+2021-06-04,Itäkeskus (M) → Itäkeskus Metrovarikko,0,2
+2021-06-07,Itäkeskus (M) → Itäkeskus Metrovarikko,2,4
+2021-06-08,Itäkeskus (M) → Itäkeskus Metrovarikko,2,0
+2021-06-09,Itäkeskus (M) → Itäkeskus Metrovarikko,6,4
+2021-06-10,Itäkeskus (M) → Itäkeskus Metrovarikko,2,6
+2021-06-11,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-06-14,Itäkeskus (M) → Itäkeskus Metrovarikko,2,4
+2021-06-15,Itäkeskus (M) → Itäkeskus Metrovarikko,6,4
+2021-06-16,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-06-17,Itäkeskus (M) → Itäkeskus Metrovarikko,8,4
+2021-06-18,Itäkeskus (M) → Itäkeskus Metrovarikko,10,2
+2021-06-21,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-06-22,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-06-23,Itäkeskus (M) → Itäkeskus Metrovarikko,0,2
+2021-06-24,Itäkeskus (M) → Itäkeskus Metrovarikko,0,2
+2021-06-25,Itäkeskus (M) → Itäkeskus Metrovarikko,0,2
+2021-06-28,Itäkeskus (M) → Itäkeskus Metrovarikko,2,0
+2021-06-29,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-06-30,Itäkeskus (M) → Itäkeskus Metrovarikko,4,4
+2021-05-03,Pasilan asema → Töölöntulli,4,0
+2021-05-04,Pasilan asema → Töölöntulli,2,0
+2021-05-05,Pasilan asema → Töölöntulli,2,0
+2021-05-06,Pasilan asema → Töölöntulli,2,0
+2021-05-07,Pasilan asema → Töölöntulli,2,2
+2021-05-10,Pasilan asema → Töölöntulli,2,4
+2021-05-11,Pasilan asema → Töölöntulli,10,2
+2021-05-12,Pasilan asema → Töölöntulli,6,2
+2021-05-13,Pasilan asema → Töölöntulli,0,2
+2021-05-14,Pasilan asema → Töölöntulli,2,0
+2021-05-17,Pasilan asema → Töölöntulli,4,0
+2021-05-18,Pasilan asema → Töölöntulli,0,0
+2021-05-19,Pasilan asema → Töölöntulli,4,0
+2021-05-20,Pasilan asema → Töölöntulli,4,4
+2021-05-21,Pasilan asema → Töölöntulli,0,0
+2021-05-24,Pasilan asema → Töölöntulli,6,2
+2021-05-25,Pasilan asema → Töölöntulli,8,2
+2021-05-26,Pasilan asema → Töölöntulli,6,0
+2021-05-27,Pasilan asema → Töölöntulli,4,2
+2021-05-28,Pasilan asema → Töölöntulli,6,2
+2021-05-31,Pasilan asema → Töölöntulli,4,2
+2021-06-01,Pasilan asema → Töölöntulli,6,2
+2021-06-02,Pasilan asema → Töölöntulli,12,2
+2021-06-03,Pasilan asema → Töölöntulli,4,2
+2021-06-04,Pasilan asema → Töölöntulli,10,4
+2021-06-07,Pasilan asema → Töölöntulli,4,6
+2021-06-08,Pasilan asema → Töölöntulli,2,0
+2021-06-09,Pasilan asema → Töölöntulli,4,4
+2021-06-10,Pasilan asema → Töölöntulli,4,2
+2021-06-11,Pasilan asema → Töölöntulli,4,4
+2021-06-14,Pasilan asema → Töölöntulli,8,2
+2021-06-15,Pasilan asema → Töölöntulli,4,4
+2021-06-16,Pasilan asema → Töölöntulli,8,2
+2021-06-17,Pasilan asema → Töölöntulli,2,4
+2021-06-18,Pasilan asema → Töölöntulli,6,2
+2021-06-21,Pasilan asema → Töölöntulli,10,4
+2021-06-22,Pasilan asema → Töölöntulli,6,0
+2021-06-23,Pasilan asema → Töölöntulli,12,0
+2021-06-24,Pasilan asema → Töölöntulli,2,2
+2021-06-25,Pasilan asema → Töölöntulli,0,0
+2021-06-28,Pasilan asema → Töölöntulli,8,2
+2021-06-29,Pasilan asema → Töölöntulli,6,8
+2021-06-30,Pasilan asema → Töölöntulli,10,2
+2021-05-03,Töölönlahdenkatu → Baana,8,10
+2021-05-04,Töölönlahdenkatu → Baana,6,8
+2021-05-05,Töölönlahdenkatu → Baana,12,2
+2021-05-06,Töölönlahdenkatu → Baana,12,16
+2021-05-07,Töölönlahdenkatu → Baana,10,10
+2021-05-10,Töölönlahdenkatu → Baana,8,8
+2021-05-11,Töölönlahdenkatu → Baana,10,6
+2021-05-12,Töölönlahdenkatu → Baana,6,16
+2021-05-13,Töölönlahdenkatu → Baana,2,2
+2021-05-14,Töölönlahdenkatu → Baana,6,12
+2021-05-17,Töölönlahdenkatu → Baana,10,14
+2021-05-18,Töölönlahdenkatu → Baana,14,14
+2021-05-19,Töölönlahdenkatu → Baana,4,18
+2021-05-20,Töölönlahdenkatu → Baana,12,14
+2021-05-21,Töölönlahdenkatu → Baana,2,2
+2021-05-24,Töölönlahdenkatu → Baana,12,20
+2021-05-25,Töölönlahdenkatu → Baana,14,14
+2021-05-26,Töölönlahdenkatu → Baana,8,0
+2021-05-27,Töölönlahdenkatu → Baana,10,22
+2021-05-28,Töölönlahdenkatu → Baana,12,16
+2021-05-31,Töölönlahdenkatu → Baana,10,18
+2021-06-01,Töölönlahdenkatu → Baana,6,14
+2021-06-02,Töölönlahdenkatu → Baana,2,10
+2021-06-03,Töölönlahdenkatu → Baana,4,8
+2021-06-04,Töölönlahdenkatu → Baana,2,22
+2021-06-07,Töölönlahdenkatu → Baana,6,16
+2021-06-08,Töölönlahdenkatu → Baana,8,14
+2021-06-09,Töölönlahdenkatu → Baana,10,12
+2021-06-10,Töölönlahdenkatu → Baana,10,16
+2021-06-11,Töölönlahdenkatu → Baana,8,14
+2021-06-14,Töölönlahdenkatu → Baana,4,18
+2021-06-15,Töölönlahdenkatu → Baana,8,16
+2021-06-16,Töölönlahdenkatu → Baana,12,6
+2021-06-17,Töölönlahdenkatu → Baana,12,10
+2021-06-18,Töölönlahdenkatu → Baana,4,6
+2021-06-21,Töölönlahdenkatu → Baana,2,8
+2021-06-22,Töölönlahdenkatu → Baana,4,4
+2021-06-23,Töölönlahdenkatu → Baana,4,8
+2021-06-24,Töölönlahdenkatu → Baana,2,8
+2021-06-25,Töölönlahdenkatu → Baana,2,0
+2021-06-28,Töölönlahdenkatu → Baana,2,10
+2021-06-29,Töölönlahdenkatu → Baana,16,12
+2021-06-30,Töölönlahdenkatu → Baana,8,8
+2021-05-03,Itäkeskus Metrovarikko → Itäkeskus (M),6,4
+2021-05-04,Itäkeskus Metrovarikko → Itäkeskus (M),6,4
+2021-05-05,Itäkeskus Metrovarikko → Itäkeskus (M),4,2
+2021-05-06,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-05-07,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-05-10,Itäkeskus Metrovarikko → Itäkeskus (M),6,2
+2021-05-11,Itäkeskus Metrovarikko → Itäkeskus (M),4,0
+2021-05-12,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-05-13,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-05-14,Itäkeskus Metrovarikko → Itäkeskus (M),6,2
+2021-05-17,Itäkeskus Metrovarikko → Itäkeskus (M),2,4
+2021-05-18,Itäkeskus Metrovarikko → Itäkeskus (M),2,8
+2021-05-19,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-05-20,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-05-21,Itäkeskus Metrovarikko → Itäkeskus (M),2,0
+2021-05-24,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-05-25,Itäkeskus Metrovarikko → Itäkeskus (M),6,2
+2021-05-26,Itäkeskus Metrovarikko → Itäkeskus (M),2,4
+2021-05-27,Itäkeskus Metrovarikko → Itäkeskus (M),2,4
+2021-05-28,Itäkeskus Metrovarikko → Itäkeskus (M),2,0
+2021-05-31,Itäkeskus Metrovarikko → Itäkeskus (M),4,0
+2021-06-01,Itäkeskus Metrovarikko → Itäkeskus (M),4,2
+2021-06-02,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-06-03,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-06-04,Itäkeskus Metrovarikko → Itäkeskus (M),4,2
+2021-06-07,Itäkeskus Metrovarikko → Itäkeskus (M),2,0
+2021-06-08,Itäkeskus Metrovarikko → Itäkeskus (M),2,2
+2021-06-09,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-06-10,Itäkeskus Metrovarikko → Itäkeskus (M),4,2
+2021-06-11,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-06-14,Itäkeskus Metrovarikko → Itäkeskus (M),2,0
+2021-06-15,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-06-16,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-06-17,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-06-18,Itäkeskus Metrovarikko → Itäkeskus (M),4,4
+2021-06-21,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-06-22,Itäkeskus Metrovarikko → Itäkeskus (M),0,6
+2021-06-23,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-06-24,Itäkeskus Metrovarikko → Itäkeskus (M),4,0
+2021-06-25,Itäkeskus Metrovarikko → Itäkeskus (M),0,0
+2021-06-28,Itäkeskus Metrovarikko → Itäkeskus (M),0,6
+2021-06-29,Itäkeskus Metrovarikko → Itäkeskus (M),0,4
+2021-06-30,Itäkeskus Metrovarikko → Itäkeskus (M),0,2
+2021-05-03,Kaisaniemenpuisto → Ympyrätalo,8,2
+2021-05-04,Kaisaniemenpuisto → Ympyrätalo,0,2
+2021-05-05,Kaisaniemenpuisto → Ympyrätalo,4,0
+2021-05-06,Kaisaniemenpuisto → Ympyrätalo,4,2
+2021-05-07,Kaisaniemenpuisto → Ympyrätalo,4,10
+2021-05-10,Kaisaniemenpuisto → Ympyrätalo,6,2
+2021-05-11,Kaisaniemenpuisto → Ympyrätalo,4,10
+2021-05-12,Kaisaniemenpuisto → Ympyrätalo,6,6
+2021-05-13,Kaisaniemenpuisto → Ympyrätalo,4,2
+2021-05-14,Kaisaniemenpuisto → Ympyrätalo,6,4
+2021-05-17,Kaisaniemenpuisto → Ympyrätalo,8,4
+2021-05-18,Kaisaniemenpuisto → Ympyrätalo,6,0
+2021-05-19,Kaisaniemenpuisto → Ympyrätalo,2,12
+2021-05-20,Kaisaniemenpuisto → Ympyrätalo,2,2
+2021-05-21,Kaisaniemenpuisto → Ympyrätalo,2,2
+2021-05-24,Kaisaniemenpuisto → Ympyrätalo,12,8
+2021-05-25,Kaisaniemenpuisto → Ympyrätalo,8,6
+2021-05-26,Kaisaniemenpuisto → Ympyrätalo,4,0
+2021-05-27,Kaisaniemenpuisto → Ympyrätalo,6,4
+2021-05-28,Kaisaniemenpuisto → Ympyrätalo,8,6
+2021-05-31,Kaisaniemenpuisto → Ympyrätalo,6,8
+2021-06-01,Kaisaniemenpuisto → Ympyrätalo,6,8
+2021-06-02,Kaisaniemenpuisto → Ympyrätalo,10,6
+2021-06-03,Kaisaniemenpuisto → Ympyrätalo,8,6
+2021-06-04,Kaisaniemenpuisto → Ympyrätalo,4,4
+2021-06-07,Kaisaniemenpuisto → Ympyrätalo,2,2
+2021-06-08,Kaisaniemenpuisto → Ympyrätalo,8,6
+2021-06-09,Kaisaniemenpuisto → Ympyrätalo,8,8
+2021-06-10,Kaisaniemenpuisto → Ympyrätalo,8,14
+2021-06-11,Kaisaniemenpuisto → Ympyrätalo,2,10
+2021-06-14,Kaisaniemenpuisto → Ympyrätalo,2,8
+2021-06-15,Kaisaniemenpuisto → Ympyrätalo,0,6
+2021-06-16,Kaisaniemenpuisto → Ympyrätalo,6,20
+2021-06-17,Kaisaniemenpuisto → Ympyrätalo,2,6
+2021-06-18,Kaisaniemenpuisto → Ympyrätalo,6,12
+2021-06-21,Kaisaniemenpuisto → Ympyrätalo,8,6
+2021-06-22,Kaisaniemenpuisto → Ympyrätalo,6,12
+2021-06-23,Kaisaniemenpuisto → Ympyrätalo,0,6
+2021-06-24,Kaisaniemenpuisto → Ympyrätalo,2,6
+2021-06-25,Kaisaniemenpuisto → Ympyrätalo,0,0
+2021-06-28,Kaisaniemenpuisto → Ympyrätalo,2,8
+2021-06-29,Kaisaniemenpuisto → Ympyrätalo,2,4
+2021-06-30,Kaisaniemenpuisto → Ympyrätalo,2,2
+2021-05-03,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,0
+2021-05-04,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-05-05,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,6
+2021-05-06,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,4
+2021-05-07,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-05-10,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,0
+2021-05-11,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-05-12,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,6
+2021-05-13,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,2
+2021-05-14,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,2
+2021-05-17,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,2
+2021-05-18,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,4
+2021-05-19,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,6
+2021-05-20,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,4
+2021-05-21,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,0
+2021-05-24,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,4
+2021-05-25,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-05-26,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",8,0
+2021-05-27,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,2
+2021-05-28,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,2
+2021-05-31,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,0
+2021-06-01,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-06-02,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,2
+2021-06-03,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",6,8
+2021-06-04,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,0
+2021-06-07,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-06-08,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,2
+2021-06-09,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,0
+2021-06-10,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-06-11,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,4
+2021-06-14,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,4
+2021-06-15,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,0
+2021-06-16,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,4
+2021-06-17,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,0
+2021-06-18,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,2
+2021-06-21,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",0,2
+2021-06-22,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,0
+2021-06-23,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,6
+2021-06-24,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,2
+2021-06-25,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,0
+2021-06-28,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,0
+2021-06-29,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",2,6
+2021-06-30,"Metsänneidonpolku → Aalto-yliopisto (M), Tietotie",4,0
+2021-05-03,Töölönlahdenkatu → Salmisaarenranta,8,2
+2021-05-04,Töölönlahdenkatu → Salmisaarenranta,4,8
+2021-05-05,Töölönlahdenkatu → Salmisaarenranta,2,4
+2021-05-06,Töölönlahdenkatu → Salmisaarenranta,8,6
+2021-05-07,Töölönlahdenkatu → Salmisaarenranta,10,6
+2021-05-10,Töölönlahdenkatu → Salmisaarenranta,8,10
+2021-05-11,Töölönlahdenkatu → Salmisaarenranta,8,6
+2021-05-12,Töölönlahdenkatu → Salmisaarenranta,6,8
+2021-05-13,Töölönlahdenkatu → Salmisaarenranta,0,0
+2021-05-14,Töölönlahdenkatu → Salmisaarenranta,4,4
+2021-05-17,Töölönlahdenkatu → Salmisaarenranta,14,4
+2021-05-18,Töölönlahdenkatu → Salmisaarenranta,4,2
+2021-05-19,Töölönlahdenkatu → Salmisaarenranta,6,4
+2021-05-20,Töölönlahdenkatu → Salmisaarenranta,0,2
+2021-05-21,Töölönlahdenkatu → Salmisaarenranta,2,0
+2021-05-24,Töölönlahdenkatu → Salmisaarenranta,4,2
+2021-05-25,Töölönlahdenkatu → Salmisaarenranta,4,4
+2021-05-26,Töölönlahdenkatu → Salmisaarenranta,4,4
+2021-05-27,Töölönlahdenkatu → Salmisaarenranta,2,2
+2021-05-28,Töölönlahdenkatu → Salmisaarenranta,2,2
+2021-05-31,Töölönlahdenkatu → Salmisaarenranta,8,8
+2021-06-01,Töölönlahdenkatu → Salmisaarenranta,6,8
+2021-06-02,Töölönlahdenkatu → Salmisaarenranta,4,2
+2021-06-03,Töölönlahdenkatu → Salmisaarenranta,6,4
+2021-06-04,Töölönlahdenkatu → Salmisaarenranta,6,8
+2021-06-07,Töölönlahdenkatu → Salmisaarenranta,8,4
+2021-06-08,Töölönlahdenkatu → Salmisaarenranta,10,6
+2021-06-09,Töölönlahdenkatu → Salmisaarenranta,10,6
+2021-06-10,Töölönlahdenkatu → Salmisaarenranta,8,8
+2021-06-11,Töölönlahdenkatu → Salmisaarenranta,14,4
+2021-06-14,Töölönlahdenkatu → Salmisaarenranta,0,2
+2021-06-15,Töölönlahdenkatu → Salmisaarenranta,10,10
+2021-06-16,Töölönlahdenkatu → Salmisaarenranta,14,12
+2021-06-17,Töölönlahdenkatu → Salmisaarenranta,8,8
+2021-06-18,Töölönlahdenkatu → Salmisaarenranta,6,6
+2021-06-21,Töölönlahdenkatu → Salmisaarenranta,8,10
+2021-06-22,Töölönlahdenkatu → Salmisaarenranta,10,10
+2021-06-23,Töölönlahdenkatu → Salmisaarenranta,6,4
+2021-06-24,Töölönlahdenkatu → Salmisaarenranta,4,4
+2021-06-25,Töölönlahdenkatu → Salmisaarenranta,0,0
+2021-06-28,Töölönlahdenkatu → Salmisaarenranta,6,4
+2021-06-29,Töölönlahdenkatu → Salmisaarenranta,10,6
+2021-06-30,Töölönlahdenkatu → Salmisaarenranta,2,4
+2021-05-03,Gyldenintie → Puistokaari,8,4
+2021-05-04,Gyldenintie → Puistokaari,2,6
+2021-05-05,Gyldenintie → Puistokaari,4,4
+2021-05-06,Gyldenintie → Puistokaari,2,4
+2021-05-07,Gyldenintie → Puistokaari,4,0
+2021-05-10,Gyldenintie → Puistokaari,4,2
+2021-05-11,Gyldenintie → Puistokaari,4,8
+2021-05-12,Gyldenintie → Puistokaari,6,4
+2021-05-13,Gyldenintie → Puistokaari,0,4
+2021-05-14,Gyldenintie → Puistokaari,4,2
+2021-05-17,Gyldenintie → Puistokaari,10,0
+2021-05-18,Gyldenintie → Puistokaari,6,2
+2021-05-19,Gyldenintie → Puistokaari,6,4
+2021-05-20,Gyldenintie → Puistokaari,8,4
+2021-05-21,Gyldenintie → Puistokaari,4,2
+2021-05-24,Gyldenintie → Puistokaari,14,4
+2021-05-25,Gyldenintie → Puistokaari,8,10
+2021-05-26,Gyldenintie → Puistokaari,4,0
+2021-05-27,Gyldenintie → Puistokaari,6,12
+2021-05-28,Gyldenintie → Puistokaari,6,4
+2021-05-31,Gyldenintie → Puistokaari,14,0
+2021-06-01,Gyldenintie → Puistokaari,12,4
+2021-06-02,Gyldenintie → Puistokaari,12,10
+2021-06-03,Gyldenintie → Puistokaari,6,0
+2021-06-04,Gyldenintie → Puistokaari,8,6
+2021-06-07,Gyldenintie → Puistokaari,4,8
+2021-06-08,Gyldenintie → Puistokaari,2,4
+2021-06-09,Gyldenintie → Puistokaari,4,8
+2021-06-10,Gyldenintie → Puistokaari,6,4
+2021-06-11,Gyldenintie → Puistokaari,4,4
+2021-06-14,Gyldenintie → Puistokaari,6,2
+2021-06-15,Gyldenintie → Puistokaari,4,4
+2021-06-16,Gyldenintie → Puistokaari,2,2
+2021-06-17,Gyldenintie → Puistokaari,6,4
+2021-06-18,Gyldenintie → Puistokaari,0,2
+2021-06-21,Gyldenintie → Puistokaari,6,10
+2021-06-22,Gyldenintie → Puistokaari,6,4
+2021-06-23,Gyldenintie → Puistokaari,2,2
+2021-06-24,Gyldenintie → Puistokaari,4,2
+2021-06-25,Gyldenintie → Puistokaari,0,0
+2021-06-28,Gyldenintie → Puistokaari,6,6
+2021-06-29,Gyldenintie → Puistokaari,4,6
+2021-06-30,Gyldenintie → Puistokaari,4,4
+2021-05-03,Tontunmäentie → Urheilupuisto (M),4,2
+2021-05-04,Tontunmäentie → Urheilupuisto (M),0,2
+2021-05-05,Tontunmäentie → Urheilupuisto (M),4,4
+2021-05-06,Tontunmäentie → Urheilupuisto (M),6,6
+2021-05-07,Tontunmäentie → Urheilupuisto (M),4,6
+2021-05-10,Tontunmäentie → Urheilupuisto (M),0,10
+2021-05-11,Tontunmäentie → Urheilupuisto (M),6,2
+2021-05-12,Tontunmäentie → Urheilupuisto (M),8,6
+2021-05-13,Tontunmäentie → Urheilupuisto (M),2,0
+2021-05-14,Tontunmäentie → Urheilupuisto (M),2,6
+2021-05-17,Tontunmäentie → Urheilupuisto (M),16,6
+2021-05-18,Tontunmäentie → Urheilupuisto (M),8,4
+2021-05-19,Tontunmäentie → Urheilupuisto (M),8,8
+2021-05-20,Tontunmäentie → Urheilupuisto (M),6,4
+2021-05-21,Tontunmäentie → Urheilupuisto (M),2,8
+2021-05-24,Tontunmäentie → Urheilupuisto (M),10,4
+2021-05-25,Tontunmäentie → Urheilupuisto (M),10,8
+2021-05-26,Tontunmäentie → Urheilupuisto (M),8,0
+2021-05-27,Tontunmäentie → Urheilupuisto (M),6,8
+2021-05-28,Tontunmäentie → Urheilupuisto (M),6,16
+2021-05-31,Tontunmäentie → Urheilupuisto (M),4,6
+2021-06-01,Tontunmäentie → Urheilupuisto (M),8,10
+2021-06-02,Tontunmäentie → Urheilupuisto (M),6,16
+2021-06-03,Tontunmäentie → Urheilupuisto (M),8,4
+2021-06-04,Tontunmäentie → Urheilupuisto (M),10,8
+2021-06-07,Tontunmäentie → Urheilupuisto (M),0,2
+2021-06-08,Tontunmäentie → Urheilupuisto (M),4,2
+2021-06-09,Tontunmäentie → Urheilupuisto (M),4,12
+2021-06-10,Tontunmäentie → Urheilupuisto (M),8,0
+2021-06-11,Tontunmäentie → Urheilupuisto (M),6,4
+2021-06-14,Tontunmäentie → Urheilupuisto (M),4,6
+2021-06-15,Tontunmäentie → Urheilupuisto (M),8,6
+2021-06-16,Tontunmäentie → Urheilupuisto (M),2,4
+2021-06-17,Tontunmäentie → Urheilupuisto (M),4,2
+2021-06-18,Tontunmäentie → Urheilupuisto (M),4,10
+2021-06-21,Tontunmäentie → Urheilupuisto (M),4,4
+2021-06-22,Tontunmäentie → Urheilupuisto (M),2,6
+2021-06-23,Tontunmäentie → Urheilupuisto (M),12,6
+2021-06-24,Tontunmäentie → Urheilupuisto (M),6,6
+2021-06-25,Tontunmäentie → Urheilupuisto (M),6,6
+2021-06-28,Tontunmäentie → Urheilupuisto (M),2,10
+2021-06-29,Tontunmäentie → Urheilupuisto (M),4,2
+2021-06-30,Tontunmäentie → Urheilupuisto (M),4,2
+2021-05-03,Vallikatu → Leppävaarankäytävä,2,2
+2021-05-04,Vallikatu → Leppävaarankäytävä,2,2
+2021-05-05,Vallikatu → Leppävaarankäytävä,6,0
+2021-05-06,Vallikatu → Leppävaarankäytävä,0,4
+2021-05-07,Vallikatu → Leppävaarankäytävä,0,6
+2021-05-10,Vallikatu → Leppävaarankäytävä,2,4
+2021-05-11,Vallikatu → Leppävaarankäytävä,8,4
+2021-05-12,Vallikatu → Leppävaarankäytävä,0,0
+2021-05-13,Vallikatu → Leppävaarankäytävä,2,2
+2021-05-14,Vallikatu → Leppävaarankäytävä,10,2
+2021-05-17,Vallikatu → Leppävaarankäytävä,6,0
+2021-05-18,Vallikatu → Leppävaarankäytävä,0,2
+2021-05-19,Vallikatu → Leppävaarankäytävä,2,2
+2021-05-20,Vallikatu → Leppävaarankäytävä,6,0
+2021-05-21,Vallikatu → Leppävaarankäytävä,2,4
+2021-05-24,Vallikatu → Leppävaarankäytävä,4,2
+2021-05-25,Vallikatu → Leppävaarankäytävä,16,4
+2021-05-26,Vallikatu → Leppävaarankäytävä,2,0
+2021-05-27,Vallikatu → Leppävaarankäytävä,0,0
+2021-05-28,Vallikatu → Leppävaarankäytävä,2,4
+2021-05-31,Vallikatu → Leppävaarankäytävä,2,2
+2021-06-01,Vallikatu → Leppävaarankäytävä,6,4
+2021-06-02,Vallikatu → Leppävaarankäytävä,6,2
+2021-06-03,Vallikatu → Leppävaarankäytävä,4,4
+2021-06-04,Vallikatu → Leppävaarankäytävä,6,0
+2021-06-07,Vallikatu → Leppävaarankäytävä,2,6
+2021-06-08,Vallikatu → Leppävaarankäytävä,4,6
+2021-06-09,Vallikatu → Leppävaarankäytävä,6,2
+2021-06-10,Vallikatu → Leppävaarankäytävä,4,4
+2021-06-11,Vallikatu → Leppävaarankäytävä,6,2
+2021-06-14,Vallikatu → Leppävaarankäytävä,0,2
+2021-06-15,Vallikatu → Leppävaarankäytävä,8,4
+2021-06-16,Vallikatu → Leppävaarankäytävä,6,8
+2021-06-17,Vallikatu → Leppävaarankäytävä,2,0
+2021-06-18,Vallikatu → Leppävaarankäytävä,4,8
+2021-06-21,Vallikatu → Leppävaarankäytävä,4,2
+2021-06-22,Vallikatu → Leppävaarankäytävä,0,4
+2021-06-23,Vallikatu → Leppävaarankäytävä,4,4
+2021-06-24,Vallikatu → Leppävaarankäytävä,2,2
+2021-06-25,Vallikatu → Leppävaarankäytävä,6,4
+2021-06-28,Vallikatu → Leppävaarankäytävä,4,0
+2021-06-29,Vallikatu → Leppävaarankäytävä,2,4
+2021-06-30,Vallikatu → Leppävaarankäytävä,0,2
+2021-05-03,Töölönlahdenkatu → Itämerentori,6,6
+2021-05-04,Töölönlahdenkatu → Itämerentori,0,8
+2021-05-05,Töölönlahdenkatu → Itämerentori,8,2
+2021-05-06,Töölönlahdenkatu → Itämerentori,4,2
+2021-05-07,Töölönlahdenkatu → Itämerentori,2,12
+2021-05-10,Töölönlahdenkatu → Itämerentori,4,2
+2021-05-11,Töölönlahdenkatu → Itämerentori,4,8
+2021-05-12,Töölönlahdenkatu → Itämerentori,2,4
+2021-05-13,Töölönlahdenkatu → Itämerentori,2,6
+2021-05-14,Töölönlahdenkatu → Itämerentori,2,6
+2021-05-17,Töölönlahdenkatu → Itämerentori,4,2
+2021-05-18,Töölönlahdenkatu → Itämerentori,6,6
+2021-05-19,Töölönlahdenkatu → Itämerentori,0,4
+2021-05-20,Töölönlahdenkatu → Itämerentori,4,4
+2021-05-21,Töölönlahdenkatu → Itämerentori,4,2
+2021-05-24,Töölönlahdenkatu → Itämerentori,2,6
+2021-05-25,Töölönlahdenkatu → Itämerentori,6,8
+2021-05-26,Töölönlahdenkatu → Itämerentori,2,0
+2021-05-27,Töölönlahdenkatu → Itämerentori,8,4
+2021-05-28,Töölönlahdenkatu → Itämerentori,6,4
+2021-05-31,Töölönlahdenkatu → Itämerentori,2,2
+2021-06-01,Töölönlahdenkatu → Itämerentori,4,8
+2021-06-02,Töölönlahdenkatu → Itämerentori,2,8
+2021-06-03,Töölönlahdenkatu → Itämerentori,0,6
+2021-06-04,Töölönlahdenkatu → Itämerentori,2,2
+2021-06-07,Töölönlahdenkatu → Itämerentori,8,12
+2021-06-08,Töölönlahdenkatu → Itämerentori,4,10
+2021-06-09,Töölönlahdenkatu → Itämerentori,8,8
+2021-06-10,Töölönlahdenkatu → Itämerentori,10,6
+2021-06-11,Töölönlahdenkatu → Itämerentori,6,6
+2021-06-14,Töölönlahdenkatu → Itämerentori,2,4
+2021-06-15,Töölönlahdenkatu → Itämerentori,4,4
+2021-06-16,Töölönlahdenkatu → Itämerentori,4,12
+2021-06-17,Töölönlahdenkatu → Itämerentori,12,8
+2021-06-18,Töölönlahdenkatu → Itämerentori,10,10
+2021-06-21,Töölönlahdenkatu → Itämerentori,6,14
+2021-06-22,Töölönlahdenkatu → Itämerentori,8,6
+2021-06-23,Töölönlahdenkatu → Itämerentori,10,8
+2021-06-24,Töölönlahdenkatu → Itämerentori,4,6
+2021-06-25,Töölönlahdenkatu → Itämerentori,0,0
+2021-06-28,Töölönlahdenkatu → Itämerentori,4,8
+2021-06-29,Töölönlahdenkatu → Itämerentori,6,8
+2021-06-30,Töölönlahdenkatu → Itämerentori,6,12
+2021-05-03,Laivalahden puistotie → Petter Wetterin tie,6,6
+2021-05-04,Laivalahden puistotie → Petter Wetterin tie,2,2
+2021-05-05,Laivalahden puistotie → Petter Wetterin tie,2,0
+2021-05-06,Laivalahden puistotie → Petter Wetterin tie,4,4
+2021-05-07,Laivalahden puistotie → Petter Wetterin tie,4,4
+2021-05-10,Laivalahden puistotie → Petter Wetterin tie,6,4
+2021-05-11,Laivalahden puistotie → Petter Wetterin tie,4,12
+2021-05-12,Laivalahden puistotie → Petter Wetterin tie,8,4
+2021-05-13,Laivalahden puistotie → Petter Wetterin tie,2,8
+2021-05-14,Laivalahden puistotie → Petter Wetterin tie,6,6
+2021-05-17,Laivalahden puistotie → Petter Wetterin tie,4,2
+2021-05-18,Laivalahden puistotie → Petter Wetterin tie,8,4
+2021-05-19,Laivalahden puistotie → Petter Wetterin tie,8,4
+2021-05-20,Laivalahden puistotie → Petter Wetterin tie,6,0
+2021-05-21,Laivalahden puistotie → Petter Wetterin tie,8,12
+2021-05-24,Laivalahden puistotie → Petter Wetterin tie,4,8
+2021-05-25,Laivalahden puistotie → Petter Wetterin tie,4,4
+2021-05-26,Laivalahden puistotie → Petter Wetterin tie,6,0
+2021-05-27,Laivalahden puistotie → Petter Wetterin tie,4,6
+2021-05-28,Laivalahden puistotie → Petter Wetterin tie,4,10
+2021-05-31,Laivalahden puistotie → Petter Wetterin tie,6,14
+2021-06-01,Laivalahden puistotie → Petter Wetterin tie,2,4
+2021-06-02,Laivalahden puistotie → Petter Wetterin tie,6,12
+2021-06-03,Laivalahden puistotie → Petter Wetterin tie,4,6
+2021-06-04,Laivalahden puistotie → Petter Wetterin tie,2,18
+2021-06-07,Laivalahden puistotie → Petter Wetterin tie,4,8
+2021-06-08,Laivalahden puistotie → Petter Wetterin tie,6,10
+2021-06-09,Laivalahden puistotie → Petter Wetterin tie,2,16
+2021-06-10,Laivalahden puistotie → Petter Wetterin tie,4,10
+2021-06-11,Laivalahden puistotie → Petter Wetterin tie,6,2
+2021-06-14,Laivalahden puistotie → Petter Wetterin tie,2,12
+2021-06-15,Laivalahden puistotie → Petter Wetterin tie,2,12
+2021-06-16,Laivalahden puistotie → Petter Wetterin tie,2,6
+2021-06-17,Laivalahden puistotie → Petter Wetterin tie,2,2
+2021-06-18,Laivalahden puistotie → Petter Wetterin tie,4,6
+2021-06-21,Laivalahden puistotie → Petter Wetterin tie,4,8
+2021-06-22,Laivalahden puistotie → Petter Wetterin tie,2,6
+2021-06-23,Laivalahden puistotie → Petter Wetterin tie,4,12
+2021-06-24,Laivalahden puistotie → Petter Wetterin tie,2,2
+2021-06-25,Laivalahden puistotie → Petter Wetterin tie,0,2
+2021-06-28,Laivalahden puistotie → Petter Wetterin tie,4,8
+2021-06-29,Laivalahden puistotie → Petter Wetterin tie,4,14
+2021-06-30,Laivalahden puistotie → Petter Wetterin tie,2,8
+2021-05-03,Länsisatamankuja → Itämerentori,6,12
+2021-05-04,Länsisatamankuja → Itämerentori,0,4
+2021-05-05,Länsisatamankuja → Itämerentori,6,4
+2021-05-06,Länsisatamankuja → Itämerentori,4,14
+2021-05-07,Länsisatamankuja → Itämerentori,2,6
+2021-05-10,Länsisatamankuja → Itämerentori,0,6
+2021-05-11,Länsisatamankuja → Itämerentori,6,14
+2021-05-12,Länsisatamankuja → Itämerentori,10,6
+2021-05-13,Länsisatamankuja → Itämerentori,0,12
+2021-05-14,Länsisatamankuja → Itämerentori,2,10
+2021-05-17,Länsisatamankuja → Itämerentori,4,6
+2021-05-18,Länsisatamankuja → Itämerentori,6,4
+2021-05-19,Länsisatamankuja → Itämerentori,6,4
+2021-05-20,Länsisatamankuja → Itämerentori,0,6
+2021-05-21,Länsisatamankuja → Itämerentori,2,8
+2021-05-24,Länsisatamankuja → Itämerentori,8,14
+2021-05-25,Länsisatamankuja → Itämerentori,4,16
+2021-05-26,Länsisatamankuja → Itämerentori,2,0
+2021-05-27,Länsisatamankuja → Itämerentori,2,20
+2021-05-28,Länsisatamankuja → Itämerentori,2,6
+2021-05-31,Länsisatamankuja → Itämerentori,12,14
+2021-06-01,Länsisatamankuja → Itämerentori,16,12
+2021-06-02,Länsisatamankuja → Itämerentori,2,4
+2021-06-03,Länsisatamankuja → Itämerentori,4,6
+2021-06-04,Länsisatamankuja → Itämerentori,8,0
+2021-06-07,Länsisatamankuja → Itämerentori,6,18
+2021-06-08,Länsisatamankuja → Itämerentori,12,0
+2021-06-09,Länsisatamankuja → Itämerentori,6,16
+2021-06-10,Länsisatamankuja → Itämerentori,10,10
+2021-06-11,Länsisatamankuja → Itämerentori,6,6
+2021-06-14,Länsisatamankuja → Itämerentori,10,14
+2021-06-15,Länsisatamankuja → Itämerentori,4,4
+2021-06-16,Länsisatamankuja → Itämerentori,2,10
+2021-06-17,Länsisatamankuja → Itämerentori,12,4
+2021-06-18,Länsisatamankuja → Itämerentori,6,4
+2021-06-21,Länsisatamankuja → Itämerentori,2,8
+2021-06-22,Länsisatamankuja → Itämerentori,10,16
+2021-06-23,Länsisatamankuja → Itämerentori,10,2
+2021-06-24,Länsisatamankuja → Itämerentori,6,4
+2021-06-25,Länsisatamankuja → Itämerentori,6,2
+2021-06-28,Länsisatamankuja → Itämerentori,2,10
+2021-06-29,Länsisatamankuja → Itämerentori,2,4
+2021-06-30,Länsisatamankuja → Itämerentori,12,12
+2021-05-03,Töölönkatu → Eläinmuseo,2,6
+2021-05-04,Töölönkatu → Eläinmuseo,0,2
+2021-05-05,Töölönkatu → Eläinmuseo,2,0
+2021-05-06,Töölönkatu → Eläinmuseo,2,4
+2021-05-07,Töölönkatu → Eläinmuseo,2,2
+2021-05-10,Töölönkatu → Eläinmuseo,2,2
+2021-05-11,Töölönkatu → Eläinmuseo,2,4
+2021-05-12,Töölönkatu → Eläinmuseo,2,0
+2021-05-13,Töölönkatu → Eläinmuseo,0,2
+2021-05-14,Töölönkatu → Eläinmuseo,4,2
+2021-05-17,Töölönkatu → Eläinmuseo,2,2
+2021-05-18,Töölönkatu → Eläinmuseo,2,4
+2021-05-19,Töölönkatu → Eläinmuseo,6,2
+2021-05-20,Töölönkatu → Eläinmuseo,4,2
+2021-05-21,Töölönkatu → Eläinmuseo,2,0
+2021-05-24,Töölönkatu → Eläinmuseo,2,4
+2021-05-25,Töölönkatu → Eläinmuseo,2,0
+2021-05-26,Töölönkatu → Eläinmuseo,6,0
+2021-05-27,Töölönkatu → Eläinmuseo,2,2
+2021-05-28,Töölönkatu → Eläinmuseo,2,0
+2021-05-31,Töölönkatu → Eläinmuseo,2,2
+2021-06-01,Töölönkatu → Eläinmuseo,2,0
+2021-06-02,Töölönkatu → Eläinmuseo,0,4
+2021-06-03,Töölönkatu → Eläinmuseo,0,0
+2021-06-04,Töölönkatu → Eläinmuseo,2,2
+2021-06-07,Töölönkatu → Eläinmuseo,0,8
+2021-06-08,Töölönkatu → Eläinmuseo,0,2
+2021-06-09,Töölönkatu → Eläinmuseo,2,2
+2021-06-10,Töölönkatu → Eläinmuseo,2,0
+2021-06-11,Töölönkatu → Eläinmuseo,4,0
+2021-06-14,Töölönkatu → Eläinmuseo,0,6
+2021-06-15,Töölönkatu → Eläinmuseo,2,2
+2021-06-16,Töölönkatu → Eläinmuseo,0,4
+2021-06-17,Töölönkatu → Eläinmuseo,0,0
+2021-06-18,Töölönkatu → Eläinmuseo,4,2
+2021-06-21,Töölönkatu → Eläinmuseo,4,2
+2021-06-22,Töölönkatu → Eläinmuseo,0,2
+2021-06-23,Töölönkatu → Eläinmuseo,0,8
+2021-06-24,Töölönkatu → Eläinmuseo,2,0
+2021-06-25,Töölönkatu → Eläinmuseo,2,0
+2021-06-28,Töölönkatu → Eläinmuseo,2,4
+2021-06-29,Töölönkatu → Eläinmuseo,0,2
+2021-06-30,Töölönkatu → Eläinmuseo,0,2
+2021-05-03,Marjaniementie → Itäkeskus (M),8,16
+2021-05-04,Marjaniementie → Itäkeskus (M),4,4
+2021-05-05,Marjaniementie → Itäkeskus (M),2,0
+2021-05-06,Marjaniementie → Itäkeskus (M),4,6
+2021-05-07,Marjaniementie → Itäkeskus (M),6,4
+2021-05-10,Marjaniementie → Itäkeskus (M),6,6
+2021-05-11,Marjaniementie → Itäkeskus (M),2,6
+2021-05-12,Marjaniementie → Itäkeskus (M),6,12
+2021-05-13,Marjaniementie → Itäkeskus (M),2,4
+2021-05-14,Marjaniementie → Itäkeskus (M),6,8
+2021-05-17,Marjaniementie → Itäkeskus (M),12,4
+2021-05-18,Marjaniementie → Itäkeskus (M),4,2
+2021-05-19,Marjaniementie → Itäkeskus (M),0,6
+2021-05-20,Marjaniementie → Itäkeskus (M),4,8
+2021-05-21,Marjaniementie → Itäkeskus (M),0,8
+2021-05-24,Marjaniementie → Itäkeskus (M),2,4
+2021-05-25,Marjaniementie → Itäkeskus (M),4,8
+2021-05-26,Marjaniementie → Itäkeskus (M),4,2
+2021-05-27,Marjaniementie → Itäkeskus (M),8,8
+2021-05-28,Marjaniementie → Itäkeskus (M),4,6
+2021-05-31,Marjaniementie → Itäkeskus (M),4,0
+2021-06-01,Marjaniementie → Itäkeskus (M),8,12
+2021-06-02,Marjaniementie → Itäkeskus (M),6,12
+2021-06-03,Marjaniementie → Itäkeskus (M),6,8
+2021-06-04,Marjaniementie → Itäkeskus (M),6,10
+2021-06-07,Marjaniementie → Itäkeskus (M),8,6
+2021-06-08,Marjaniementie → Itäkeskus (M),2,6
+2021-06-09,Marjaniementie → Itäkeskus (M),6,4
+2021-06-10,Marjaniementie → Itäkeskus (M),4,8
+2021-06-11,Marjaniementie → Itäkeskus (M),4,6
+2021-06-14,Marjaniementie → Itäkeskus (M),4,12
+2021-06-15,Marjaniementie → Itäkeskus (M),4,14
+2021-06-16,Marjaniementie → Itäkeskus (M),2,8
+2021-06-17,Marjaniementie → Itäkeskus (M),2,6
+2021-06-18,Marjaniementie → Itäkeskus (M),8,12
+2021-06-21,Marjaniementie → Itäkeskus (M),4,6
+2021-06-22,Marjaniementie → Itäkeskus (M),2,6
+2021-06-23,Marjaniementie → Itäkeskus (M),2,6
+2021-06-24,Marjaniementie → Itäkeskus (M),6,4
+2021-06-25,Marjaniementie → Itäkeskus (M),2,4
+2021-06-28,Marjaniementie → Itäkeskus (M),4,6
+2021-06-29,Marjaniementie → Itäkeskus (M),6,10
+2021-06-30,Marjaniementie → Itäkeskus (M),8,6

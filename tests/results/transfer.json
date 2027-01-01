@@ -1,0 +1,1371 @@
+{
+  "22": {
+    "programs": 108,
+    "maxError": 4.440892098500626e-15,
+    "pairs": {
+      "2023-2024": {
+        "n": 5,
+        "raw": -0.5712063745550111,
+        "central": 2.024589960133487,
+        "low": 0.6322242419395308,
+        "high": 4.545055104954303,
+        "flip": null,
+        "canReverse": false,
+        "witness": null,
+        "swaps": {
+          "direction": 1,
+          "interval": [
+            0,
+            100
+          ],
+          "initial": [
+            1.563873143114694,
+            2.0245899601334822,
+            2.4853067771522706
+          ],
+          "plans": [
+            {
+              "kind": 0,
+              "strict": false,
+              "count": 17,
+              "early": 17,
+              "late": 0,
+              "values": [
+                1.563873143114694,
+                0.715917707255221,
+                -0.1320377286042522
+              ],
+              "changed": [
+                [
+                  "Toiminta-avustus",
+                  290,
+                  282
+                ],
+                [
+                  "Muu",
+                  35,
+                  49
+                ]
+              ]
+            },
+            {
+              "kind": 0,
+              "strict": true,
+              "count": 17,
+              "early": 17,
+              "late": 0,
+              "values": [
+                1.563873143114694,
+                0.715917707255221,
+                -0.1320377286042522
+              ],
+              "changed": [
+                [
+                  "Toiminta-avustus",
+                  290,
+                  282
+                ],
+                [
+                  "Muu",
+                  35,
+                  49
+                ]
+              ]
+            },
+            {
+              "kind": 1,
+              "strict": false,
+              "count": 29,
+              "early": 25,
+              "late": 4,
+              "values": [
+                1.2252253368332269,
+                -0.03348658283285239,
+                -1.2921985024989318
+              ],
+              "changed": [
+                [
+                  "Toiminta-avustus",
+                  282,
+                  278
+                ],
+                [
+                  "Muiden liikuntaa edistävien yhteisöjen avustus",
+                  18,
+                  28
+                ],
+                [
+                  "Muu",
+                  40,
+                  53
+                ]
+              ]
+            },
+            {
+              "kind": 1,
+              "strict": true,
+              "count": 29,
+              "early": 25,
+              "late": 4,
+              "values": [
+                1.2252253368332269,
+                -0.03348658283285239,
+                -1.2921985024989318
+              ],
+              "changed": [
+                [
+                  "Toiminta-avustus",
+                  282,
+                  278
+                ],
+                [
+                  "Muiden liikuntaa edistävien yhteisöjen avustus",
+                  18,
+                  28
+                ],
+                [
+                  "Muu",
+                  40,
+                  53
+                ]
+              ]
+            },
+            {
+              "kind": 2,
+              "strict": false,
+              "count": 36,
+              "early": 17,
+              "late": 19,
+              "values": [
+                -0.044703936722275385,
+                -0.0883708326632638,
+                -0.1320377286042522
+              ],
+              "changed": [
+                [
+                  "Toiminta-avustus",
+                  290,
+                  263
+                ],
+                [
+                  "Muu",
+                  35,
+                  68
+                ]
+              ]
+            },
+            {
+              "kind": 2,
+              "strict": true,
+              "count": 36,
+              "early": 17,
+              "late": 19,
+              "values": [
+                -0.044703936722275385,
+                -0.0883708326632638,
+                -0.1320377286042522
+              ],
+              "changed": [
+                [
+                  "Toiminta-avustus",
+                  290,
+                  263
+                ],
+                [
+                  "Muu",
+                  35,
+                  68
+                ]
+              ]
+            }
+          ],
+          "extreme": {
+            "n": 114,
+            "early": 55,
+            "late": 59,
+            "id": 4,
+            "changed": [
+              [
+                "Toiminta-avustus",
+                252,
+                223
+              ],
+              [
+                "Tilankäyttöavustus",
+                260,
+                242
+              ],
+              [
+                "Tapahtuma-avustus",
+                55,
+                53
+              ],
+              [
+                "Muiden liikuntaa edistävien yhteisöjen avustus",
+                18,
+                33
+              ],
+              [
+                "Muu",
+                40,
+                80
+              ]
+            ],
+            "initialYear": -1.541896427715176,
+            "finalYear": -1.402002861230329,
+            "values": [
+              -1.541896427715176,
+              -1.4719496444727527,
+              -1.402002861230329
+            ]
+          },
+          "timing": [
+            {
+              "strict": false,
+              "common": 36,
+              "after": 35,
+              "lowMix": {
+                "n": 35,
+                "early": 16,
+                "late": 19,
+                "id": 5,
+                "changed": [
+                  [
+                    "Toiminta-avustus",
+                    291,
+                    263
+                  ],
+                  [
+                    "Muu",
+                    34,
+                    68
+                  ]
+                ]
+              },
+              "highMix": {
+                "n": 35,
+                "early": 17,
+                "late": 18,
+                "id": 6,
+                "changed": [
+                  [
+                    "Toiminta-avustus",
+                    290,
+                    264
+                  ],
+                  [
+                    "Muu",
+                    35,
+                    67
+                  ]
+                ]
+              }
+            },
+            {
+              "strict": true,
+              "common": 36,
+              "after": 35,
+              "lowMix": {
+                "n": 35,
+                "early": 16,
+                "late": 19,
+                "id": 5,
+                "changed": [
+                  [
+                    "Toiminta-avustus",
+                    291,
+                    263
+                  ],
+                  [
+                    "Muu",
+                    34,
+                    68
+                  ]
+                ]
+              },
+              "highMix": {
+                "n": 35,
+                "early": 17,
+                "late": 18,
+                "id": 6,
+                "changed": [
+                  [
+                    "Toiminta-avustus",
+                    290,
+                    264
+                  ],
+                  [
+                    "Muu",
+                    35,
+                    67
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "2023-2025": {
+        "n": 4,
+        "raw": 0.7987052092743085,
+        "central": 1.505753191738326,
+        "low": 0.5373159941250679,
+        "high": 3.2381962492697234,
+        "flip": null,
+        "canReverse": false,
+        "witness": null,
+        "swaps": {
+          "direction": 1,
+          "interval": [
+            0,
+            100
+          ],
+          "initial": [
+            1.2887620997567535,
+            1.5057531917383233,
+            1.7227442837198934
+          ],
+          "plans": [
+            {
+              "kind": 0,
+              "strict": false,
+              "count": null
+            },
+            {
+              "kind": 0,
+              "strict": true,
+              "count": null
+            },
+            {
+              "kind": 1,
+              "strict": false,
+              "count": null
+            },
+            {
+              "kind": 1,
+              "strict": true,
+              "count": null
+            },
+            {
+              "kind": 2,
+              "strict": false,
+              "count": null
+            },
+            {
+              "kind": 2,
+              "strict": true,
+              "count": null
+            }
+          ],
+          "extreme": {
+            "n": 53,
+            "early": 28,
+            "late": 25,
+            "id": 1,
+            "changed": [
+              [
+                "Tilankäyttöavustus",
+                219,
+                199
+              ],
+              [
+                "Toiminta-avustus",
+                315,
+                283
+              ],
+              [
+                "Tapahtuma-avustus",
+                55,
+                65
+              ],
+              [
+                "Muiden liikuntaa edistävien yhteisöjen avustus",
+                18,
+                34
+              ]
+            ],
+            "initialYear": 0.4722354686589308,
+            "finalYear": 0.4459036898061288,
+            "values": [
+              0.4722354686589308,
+              0.4590695792325298,
+              0.4459036898061288
+            ]
+          },
+          "timing": [
+            {
+              "strict": false,
+              "common": null,
+              "after": null,
+              "lowMix": null,
+              "highMix": null
+            },
+            {
+              "strict": true,
+              "common": null,
+              "after": null,
+              "lowMix": null,
+              "highMix": null
+            }
+          ]
+        }
+      },
+      "held2024": {
+        "movePercent": 1.2685599885975527,
+        "smallestRatio": 1.008782493758261,
+        "inside": true
+      },
+      "2024-2025": {
+        "n": 5,
+        "raw": 1.5956636055329043,
+        "central": 1.6588541493325724,
+        "low": 0.8473213686396555,
+        "high": 4.4305891153346915,
+        "flip": null,
+        "canReverse": false,
+        "witness": null,
+        "swaps": {
+          "direction": 1,
+          "interval": [
+            0,
+            100
+          ],
+          "initial": [
+            1.6802368658358502,
+            1.658854149332574,
+            1.6374714328292974
+          ],
+          "plans": [
+            {
+              "kind": 0,
+              "strict": false,
+              "count": null
+            },
+            {
+              "kind": 0,
+              "strict": true,
+              "count": null
+            },
+            {
+              "kind": 1,
+              "strict": false,
+              "count": null
+            },
+            {
+              "kind": 1,
+              "strict": true,
+              "count": null
+            },
+            {
+              "kind": 2,
+              "strict": false,
+              "count": null
+            },
+            {
+              "kind": 2,
+              "strict": true,
+              "count": null
+            }
+          ],
+          "extreme": {
+            "n": 51,
+            "early": 26,
+            "late": 25,
+            "id": 1,
+            "changed": [
+              [
+                "Kohdeavustus",
+                0,
+                0
+              ],
+              [
+                "Tilankäyttöavustus",
+                216,
+                214
+              ],
+              [
+                "Toiminta-avustus",
+                291,
+                283
+              ],
+              [
+                "Muiden liikuntaa edistävien yhteisöjen avustus",
+                33,
+                34
+              ],
+              [
+                "Tapahtuma-avustus",
+                53,
+                65
+              ]
+            ],
+            "initialYear": 0.9610574264725243,
+            "finalYear": 0.9368102253477747,
+            "values": [
+              0.9610574264725243,
+              0.9489338259101495,
+              0.9368102253477747
+            ]
+          },
+          "timing": [
+            {
+              "strict": false,
+              "common": null,
+              "after": null,
+              "lowMix": null,
+              "highMix": null
+            },
+            {
+              "strict": true,
+              "common": null,
+              "after": null,
+              "lowMix": null,
+              "highMix": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "26": {
+    "91": {
+      "scenarios": {
+        "0": {
+          "places": 379,
+          "pairs": 71631,
+          "affectedPairs": 1,
+          "peak": 1175,
+          "leader": [
+            "L526635",
+            "L82896"
+          ],
+          "ties": 1
+        },
+        "150": {
+          "places": 291,
+          "pairs": 42195,
+          "affectedPairs": 3,
+          "peak": 1175,
+          "leader": [
+            "L526635",
+            "L82896"
+          ],
+          "ties": 1
+        }
+      },
+      "sameTwoInLeadingClusters": true
+    },
+    "837": {
+      "scenarios": {
+        "0": {
+          "places": 247,
+          "pairs": 30381,
+          "affectedPairs": 3,
+          "peak": 1031,
+          "leader": [
+            "L522486",
+            "L87568"
+          ],
+          "ties": 1
+        },
+        "150": {
+          "places": 198,
+          "pairs": 19503,
+          "affectedPairs": 3,
+          "peak": 1031,
+          "leader": [
+            "L522486",
+            "L87568"
+          ],
+          "ties": 1
+        }
+      },
+      "sameTwoInLeadingClusters": true
+    },
+    "853": {
+      "scenarios": {
+        "0": {
+          "places": 114,
+          "pairs": 6441,
+          "affectedPairs": 9,
+          "peak": 1204,
+          "leader": [
+            "L509788",
+            "L86311"
+          ],
+          "ties": 1
+        },
+        "150": {
+          "places": 96,
+          "pairs": 4560,
+          "affectedPairs": 11,
+          "peak": 3336,
+          "leader": [
+            "L83904 / L85122",
+            "L83925"
+          ],
+          "ties": 1
+        }
+      },
+      "sameTwoInLeadingClusters": false
+    },
+    "564": {
+      "scenarios": {
+        "0": {
+          "places": 136,
+          "pairs": 9180,
+          "affectedPairs": 32,
+          "peak": 2204,
+          "leader": [
+            "L85072",
+            "L87006"
+          ],
+          "ties": 1
+        },
+        "150": {
+          "places": 116,
+          "pairs": 6670,
+          "affectedPairs": 39,
+          "peak": 2350,
+          "leader": [
+            "L600029 / L600030",
+            "L87004"
+          ],
+          "ties": 1
+        }
+      },
+      "sameTwoInLeadingClusters": false
+    },
+    "297": {
+      "scenarios": {
+        "0": {
+          "places": 71,
+          "pairs": 2485,
+          "affectedPairs": 10,
+          "peak": 3114,
+          "leader": [
+            "L83366",
+            "L83420"
+          ],
+          "ties": 1
+        },
+        "150": {
+          "places": 67,
+          "pairs": 2211,
+          "affectedPairs": 13,
+          "peak": 3114,
+          "leader": [
+            "L83366",
+            "L83420"
+          ],
+          "ties": 1
+        }
+      },
+      "sameTwoInLeadingClusters": true
+    }
+  },
+  "27": {
+    "pairs": [
+      {
+        "pair": [
+          "Nokia",
+          "Tampere"
+        ],
+        "both": 0,
+        "simple": 0,
+        "sampleUpper": 0,
+        "gainPct": null,
+        "gainMargin": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "pair": [
+          "Nokia",
+          "Pirkkala"
+        ],
+        "both": 0,
+        "simple": 0,
+        "sampleUpper": 0,
+        "gainPct": null,
+        "gainMargin": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "pair": [
+          "Pirkkala",
+          "Tampere"
+        ],
+        "both": 0,
+        "simple": 0,
+        "sampleUpper": 0,
+        "gainPct": null,
+        "gainMargin": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "pair": [
+          "Kaarina",
+          "Turku"
+        ],
+        "both": 0,
+        "simple": 0,
+        "sampleUpper": 0,
+        "gainPct": null,
+        "gainMargin": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "pair": [
+          "Raisio",
+          "Turku"
+        ],
+        "both": 0,
+        "simple": 0,
+        "sampleUpper": 0,
+        "gainPct": null,
+        "gainMargin": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "pair": [
+          "Kaarina",
+          "Raisio"
+        ],
+        "both": 0,
+        "simple": 0,
+        "sampleUpper": 0,
+        "gainPct": null,
+        "gainMargin": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "atLeastFive": 0,
+    "points": 65
+  },
+  "28": {
+    "837": {
+      "pop": 317984,
+      "mid": 305276,
+      "certain": 285732,
+      "maybe": 309502,
+      "separate": 308424,
+      "nearest": 298583,
+      "looseLow": 282060,
+      "looseHigh": 309510,
+      "fixedExtra": 0,
+      "switchExtra": 0,
+      "cells": 752,
+      "samples": 48880,
+      "pairs": 4094,
+      "maxErrorKm": 4.995808068564145e-05,
+      "coarse": 27450,
+      "fine": 23770,
+      "improvement": 13.406193078324225
+    },
+    "853": {
+      "pop": 268705,
+      "mid": 120181,
+      "certain": 81194,
+      "maybe": 161370,
+      "separate": 141888,
+      "nearest": 104984,
+      "looseLow": 81194,
+      "looseHigh": 180683,
+      "fixedExtra": 0,
+      "switchExtra": 0,
+      "cells": 475,
+      "samples": 30875,
+      "pairs": 1240,
+      "maxErrorKm": 4.9866549760579915e-05,
+      "coarse": 99489,
+      "fine": 80176,
+      "improvement": 19.412196323211617
+    }
+  },
+  "30": {
+    "days": 30,
+    "programs": 960,
+    "maxError": 2.2737367544323206e-13,
+    "maxScaleDelta": 2.842170943040401e-14,
+    "shiftCases": 120,
+    "smaller": 0
+  },
+  "32": {
+    "2021-07": {
+      "gain": 0.9788603129623938,
+      "same": 69.38305666284774,
+      "ctrl": 68.40419634988535,
+      "stable": 11,
+      "dropped": 0,
+      "n": 24,
+      "days": 22,
+      "pValue": 0.0995,
+      "draws": 1999,
+      "strata": 5,
+      "p": 0.103,
+      "permutations": 1999,
+      "passes": false
+    },
+    "2021-08": {
+      "gain": 1.2024109205917604,
+      "same": 68.61871766230117,
+      "ctrl": 67.4163067417094,
+      "stable": 6,
+      "dropped": 0,
+      "n": 24,
+      "days": 22,
+      "pValue": 0.0495,
+      "draws": 1999,
+      "strata": 5,
+      "p": 0.0415,
+      "permutations": 1999,
+      "passes": true
+    }
+  },
+  "33": {
+    "days": 20,
+    "stations": 480,
+    "examples": 24000,
+    "violations": 0,
+    "direct": 164034,
+    "medianTypical": 699.0,
+    "medianMax": 742.5,
+    "medianExtra": 22.0,
+    "traces": [
+      {
+        "date": "2021-07-01",
+        "stations": 24,
+        "min": 740,
+        "typical": 764,
+        "max": 813,
+        "instant": 602,
+        "net": 246,
+        "clockOnly": 790,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1789
+      },
+      {
+        "date": "2021-07-02",
+        "stations": 24,
+        "min": 786,
+        "typical": 812,
+        "max": 849,
+        "instant": 648,
+        "net": 316,
+        "clockOnly": 828,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1799
+      },
+      {
+        "date": "2021-07-03",
+        "stations": 24,
+        "min": 784,
+        "typical": 816,
+        "max": 871,
+        "instant": 646,
+        "net": 304,
+        "clockOnly": 848,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1705
+      },
+      {
+        "date": "2021-07-04",
+        "stations": 24,
+        "min": 670,
+        "typical": 690,
+        "max": 739,
+        "instant": 534,
+        "net": 194,
+        "clockOnly": 716,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1537
+      },
+      {
+        "date": "2021-07-05",
+        "stations": 24,
+        "min": 766,
+        "typical": 786,
+        "max": 833,
+        "instant": 624,
+        "net": 242,
+        "clockOnly": 810,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1753
+      },
+      {
+        "date": "2021-07-06",
+        "stations": 24,
+        "min": 682,
+        "typical": 708,
+        "max": 746,
+        "instant": 560,
+        "net": 220,
+        "clockOnly": 724,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1636
+      },
+      {
+        "date": "2021-07-07",
+        "stations": 24,
+        "min": 722,
+        "typical": 736,
+        "max": 786,
+        "instant": 592,
+        "net": 260,
+        "clockOnly": 766,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1634
+      },
+      {
+        "date": "2021-07-08",
+        "stations": 24,
+        "min": 596,
+        "typical": 622,
+        "max": 665,
+        "instant": 502,
+        "net": 194,
+        "clockOnly": 642,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1553
+      },
+      {
+        "date": "2021-07-09",
+        "stations": 24,
+        "min": 582,
+        "typical": 604,
+        "max": 644,
+        "instant": 480,
+        "net": 244,
+        "clockOnly": 622,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1546
+      },
+      {
+        "date": "2021-07-10",
+        "stations": 24,
+        "min": 598,
+        "typical": 608,
+        "max": 662,
+        "instant": 460,
+        "net": 154,
+        "clockOnly": 640,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1470
+      },
+      {
+        "date": "2021-07-11",
+        "stations": 24,
+        "min": 606,
+        "typical": 632,
+        "max": 676,
+        "instant": 468,
+        "net": 222,
+        "clockOnly": 652,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1524
+      },
+      {
+        "date": "2021-07-12",
+        "stations": 24,
+        "min": 766,
+        "typical": 794,
+        "max": 842,
+        "instant": 670,
+        "net": 314,
+        "clockOnly": 822,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1646
+      },
+      {
+        "date": "2021-07-13",
+        "stations": 24,
+        "min": 790,
+        "typical": 808,
+        "max": 856,
+        "instant": 656,
+        "net": 334,
+        "clockOnly": 834,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1712
+      },
+      {
+        "date": "2021-07-14",
+        "stations": 24,
+        "min": 800,
+        "typical": 816,
+        "max": 858,
+        "instant": 724,
+        "net": 354,
+        "clockOnly": 836,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1946
+      },
+      {
+        "date": "2021-07-15",
+        "stations": 24,
+        "min": 662,
+        "typical": 676,
+        "max": 732,
+        "instant": 540,
+        "net": 210,
+        "clockOnly": 708,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1634
+      },
+      {
+        "date": "2021-07-16",
+        "stations": 24,
+        "min": 580,
+        "typical": 610,
+        "max": 653,
+        "instant": 448,
+        "net": 214,
+        "clockOnly": 630,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1483
+      },
+      {
+        "date": "2021-07-17",
+        "stations": 24,
+        "min": 702,
+        "typical": 724,
+        "max": 759,
+        "instant": 558,
+        "net": 304,
+        "clockOnly": 738,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1463
+      },
+      {
+        "date": "2021-07-18",
+        "stations": 24,
+        "min": 420,
+        "typical": 436,
+        "max": 473,
+        "instant": 310,
+        "net": 100,
+        "clockOnly": 454,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1211
+      },
+      {
+        "date": "2021-07-19",
+        "stations": 24,
+        "min": 604,
+        "typical": 632,
+        "max": 669,
+        "instant": 482,
+        "net": 188,
+        "clockOnly": 648,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1327
+      },
+      {
+        "date": "2021-07-20",
+        "stations": 24,
+        "min": 558,
+        "typical": 582,
+        "max": 618,
+        "instant": 464,
+        "net": 194,
+        "clockOnly": 598,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 1304
+      }
+    ]
+  },
+  "35": {
+    "n": 241,
+    "outside": 30,
+    "violationPct": 12.448132780082988,
+    "change": 2.921161825726141,
+    "tests": 1005,
+    "conditional": 525,
+    "cases": [
+      {
+        "portion": 5,
+        "k": 13,
+        "scheme": "uniform",
+        "n": 100,
+        "covered": 100,
+        "conditional": 20,
+        "passed": 20,
+        "width": 1.0788381742738589
+      },
+      {
+        "portion": 5,
+        "k": 13,
+        "scheme": "smallest",
+        "n": 1,
+        "covered": 1,
+        "conditional": 0,
+        "passed": 0,
+        "width": 1.078838174273859
+      },
+      {
+        "portion": 5,
+        "k": 13,
+        "scheme": "obeysCap",
+        "n": 100,
+        "covered": 100,
+        "conditional": 100,
+        "passed": 100,
+        "width": 1.0788381742738589
+      },
+      {
+        "portion": 10,
+        "k": 25,
+        "scheme": "uniform",
+        "n": 100,
+        "covered": 100,
+        "conditional": 4,
+        "passed": 4,
+        "width": 2.0746887966804977
+      },
+      {
+        "portion": 10,
+        "k": 25,
+        "scheme": "smallest",
+        "n": 1,
+        "covered": 1,
+        "conditional": 0,
+        "passed": 0,
+        "width": 2.0746887966804977
+      },
+      {
+        "portion": 10,
+        "k": 25,
+        "scheme": "obeysCap",
+        "n": 100,
+        "covered": 100,
+        "conditional": 100,
+        "passed": 100,
+        "width": 2.0746887966804977
+      },
+      {
+        "portion": 15,
+        "k": 37,
+        "scheme": "uniform",
+        "n": 100,
+        "covered": 100,
+        "conditional": 1,
+        "passed": 1,
+        "width": 3.0705394190871367
+      },
+      {
+        "portion": 15,
+        "k": 37,
+        "scheme": "smallest",
+        "n": 1,
+        "covered": 1,
+        "conditional": 0,
+        "passed": 0,
+        "width": 3.070539419087137
+      },
+      {
+        "portion": 15,
+        "k": 37,
+        "scheme": "obeysCap",
+        "n": 100,
+        "covered": 100,
+        "conditional": 100,
+        "passed": 100,
+        "width": 3.070539419087137
+      },
+      {
+        "portion": 20,
+        "k": 49,
+        "scheme": "uniform",
+        "n": 100,
+        "covered": 100,
+        "conditional": 0,
+        "passed": 0,
+        "width": 4.066390041493776
+      },
+      {
+        "portion": 20,
+        "k": 49,
+        "scheme": "smallest",
+        "n": 1,
+        "covered": 1,
+        "conditional": 0,
+        "passed": 0,
+        "width": 4.066390041493776
+      },
+      {
+        "portion": 20,
+        "k": 49,
+        "scheme": "obeysCap",
+        "n": 100,
+        "covered": 100,
+        "conditional": 100,
+        "passed": 100,
+        "width": 4.066390041493776
+      },
+      {
+        "portion": 25,
+        "k": 61,
+        "scheme": "uniform",
+        "n": 100,
+        "covered": 100,
+        "conditional": 0,
+        "passed": 0,
+        "width": 5.062240663900415
+      },
+      {
+        "portion": 25,
+        "k": 61,
+        "scheme": "smallest",
+        "n": 1,
+        "covered": 1,
+        "conditional": 0,
+        "passed": 0,
+        "width": 5.062240663900415
+      },
+      {
+        "portion": 25,
+        "k": 61,
+        "scheme": "obeysCap",
+        "n": 100,
+        "covered": 100,
+        "conditional": 100,
+        "passed": 100,
+        "width": 5.062240663900415
+      }
+    ]
+  },
+  "37": {
+    "comparisons": 8,
+    "eligible": 0,
+    "cases": {
+      "Denmark": {
+        "games": 491,
+        "matched": 51,
+        "coverage": 0.20773930753564154,
+        "eligible": false,
+        "averageGreedy": 50,
+        "bestGreedy": 51,
+        "finlandMinusOther": null,
+        "range": null
+      },
+      "England": {
+        "games": 513,
+        "matched": 30,
+        "coverage": 0.11695906432748537,
+        "eligible": false,
+        "averageGreedy": 28.56,
+        "bestGreedy": 30,
+        "finlandMinusOther": null,
+        "range": null
+      },
+      "Estonia": {
+        "games": 405,
+        "matched": 7,
+        "coverage": 0.0345679012345679,
+        "eligible": false,
+        "averageGreedy": 7,
+        "bestGreedy": 7,
+        "finlandMinusOther": null,
+        "range": null
+      },
+      "France": {
+        "games": 530,
+        "matched": 50,
+        "coverage": 0.18867924528301888,
+        "eligible": false,
+        "averageGreedy": 49.74,
+        "bestGreedy": 50,
+        "finlandMinusOther": null,
+        "range": null
+      },
+      "Germany": {
+        "games": 546,
+        "matched": 47,
+        "coverage": 0.17216117216117216,
+        "eligible": false,
+        "averageGreedy": 45,
+        "bestGreedy": 47,
+        "finlandMinusOther": null,
+        "range": null
+      },
+      "Iceland": {
+        "games": 463,
+        "matched": 23,
+        "coverage": 0.09935205183585313,
+        "eligible": false,
+        "averageGreedy": 23,
+        "bestGreedy": 23,
+        "finlandMinusOther": null,
+        "range": null
+      },
+      "Netherlands": {
+        "games": 489,
+        "matched": 25,
+        "coverage": 0.10224948875255624,
+        "eligible": false,
+        "averageGreedy": 25,
+        "bestGreedy": 25,
+        "finlandMinusOther": null,
+        "range": null
+      },
+      "Norway": {
+        "games": 544,
+        "matched": 52,
+        "coverage": 0.19117647058823528,
+        "eligible": false,
+        "averageGreedy": 50.44,
+        "bestGreedy": 52,
+        "finlandMinusOther": null,
+        "range": null
+      }
+    }
+  },
+  "38": {
+    "matches": 476,
+    "sides": 952,
+    "orders": 2708,
+    "opportunities": 518,
+    "maxError": 2.2737367544323206e-13,
+    "success": 67,
+    "observed": 12.934362934362934,
+    "control": 14.157361652070433,
+    "difference": -1.2229987177074992,
+    "bootstrap": 5000,
+    "interval": [
+      -3.156387023049723,
+      0.6363436553781526
+    ]
+  }
+}

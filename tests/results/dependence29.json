@@ -1,0 +1,1016 @@
+{
+  "plan": "f5f49b77bcd1e616f2461f1cbe17e31b85267addb12b776375fe09554e6dc37d",
+  "extended_plan": "af3928d8dcd588cac6436152e19c93696ed8ae130c0b32a551a1864bdab3228f",
+  "sharp": {
+    "sharp_examples": 202,
+    "per_set_checks": 3030,
+    "peak": 1.25,
+    "known_vertices": 691,
+    "known_per_set_checks": 10365,
+    "known_tests": 100,
+    "five_site_trees": 80,
+    "known_max_ratio": 1.99,
+    "ratio_at_50": 1.5,
+    "mixed_max_ratio": 1.9890199000000002,
+    "mixed_at_50": 1.4997499999999997
+  },
+  "reference": {
+    "trees": 9296,
+    "static": 2786,
+    "linear_programs": 18592,
+    "settings": 448,
+    "policies": 1792,
+    "max_error": 0.0
+  },
+  "observed": {
+    "cities": [
+      {
+        "code": 109,
+        "city": "Hämeenlinna",
+        "eligible": true,
+        "reported": 35,
+        "free": 34,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 4,
+            "win": 2,
+            "loss": 2,
+            "tied": 96,
+            "average": {
+              "ambiguous": 3794.54,
+              "independent": 2375.96,
+              "robust": 2361.17,
+              "fixed": 2182.26,
+              "fixedRobust": 2182.26,
+              "spread": 101.82,
+              "lower_gain": 6.805,
+              "independent_mean_cost": 5.135
+            },
+            "gain": -0.0062248522702402775
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 11,
+            "win": 2,
+            "loss": 0,
+            "tied": 98,
+            "average": {
+              "ambiguous": 3794.54,
+              "independent": 2675.83,
+              "robust": 2683.22,
+              "fixed": 2589.51,
+              "fixedRobust": 2607.1,
+              "spread": 190.8,
+              "lower_gain": 23.405,
+              "independent_mean_cost": 29.73
+            },
+            "gain": 0.0027617599025349104
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 67,
+            "win": 0,
+            "loss": 56,
+            "tied": 44,
+            "average": {
+              "ambiguous": 13281.67,
+              "independent": 10333.62,
+              "robust": 8610.83,
+              "fixed": 7605.02,
+              "fixedRobust": 7605.02,
+              "spread": 4482.19,
+              "lower_gain": 550.17,
+              "independent_mean_cost": 555.5575
+            },
+            "gain": -0.16671698785130473
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 87,
+            "win": 20,
+            "loss": 14,
+            "tied": 66,
+            "average": {
+              "ambiguous": 13281.67,
+              "independent": 11480.86,
+              "robust": 11374.77,
+              "fixed": 10844.43,
+              "fixedRobust": 11307.36,
+              "spread": 5024.08,
+              "lower_gain": 1077.605,
+              "independent_mean_cost": 741.735
+            },
+            "gain": -0.009240596958764447
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 167,
+        "eligible": false,
+        "reported": 3
+      },
+      {
+        "code": 186,
+        "city": "Järvenpää",
+        "eligible": true,
+        "reported": 13,
+        "free": 13,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 94,
+            "higher_floor": 2,
+            "win": 0,
+            "loss": 5,
+            "tied": 95,
+            "average": {
+              "ambiguous": 2349.81,
+              "independent": 2302.39,
+              "robust": 2276.01,
+              "fixed": 2212.14,
+              "fixedRobust": 2212.14,
+              "spread": 68.46,
+              "lower_gain": 1.64,
+              "independent_mean_cost": 6.585
+            },
+            "gain": -0.011457659214989646
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 94,
+            "higher_floor": 4,
+            "win": 0,
+            "loss": 4,
+            "tied": 96,
+            "average": {
+              "ambiguous": 2349.81,
+              "independent": 2305.59,
+              "robust": 2282.45,
+              "fixed": 2253.67,
+              "fixedRobust": 2256.91,
+              "spread": 74.22,
+              "lower_gain": 4.805,
+              "independent_mean_cost": 8.15
+            },
+            "gain": -0.010036476563482721
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 84,
+            "higher_floor": 19,
+            "win": 0,
+            "loss": 0,
+            "tied": 100,
+            "average": {
+              "ambiguous": 3606.72,
+              "independent": 3606.28,
+              "robust": 3606.28,
+              "fixed": 3606.28,
+              "fixedRobust": 3606.28,
+              "spread": 781.415,
+              "lower_gain": 30.78,
+              "independent_mean_cost": 0.0
+            },
+            "gain": 0.0
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 84,
+            "higher_floor": 19,
+            "win": 0,
+            "loss": 0,
+            "tied": 100,
+            "average": {
+              "ambiguous": 3606.72,
+              "independent": 3606.28,
+              "robust": 3606.28,
+              "fixed": 3606.28,
+              "fixedRobust": 3606.28,
+              "spread": 781.415,
+              "lower_gain": 30.78,
+              "independent_mean_cost": 0.0
+            },
+            "gain": 0.0
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 245,
+        "city": "Kerava",
+        "eligible": true,
+        "reported": 15,
+        "free": 14,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 48,
+            "higher_floor": 0,
+            "win": 0,
+            "loss": 0,
+            "tied": 100,
+            "average": {
+              "ambiguous": 738.96,
+              "independent": 738.96,
+              "robust": 738.96,
+              "fixed": 698.61,
+              "fixedRobust": 698.61,
+              "spread": 34.86,
+              "lower_gain": 0.0,
+              "independent_mean_cost": 17.365
+            },
+            "gain": 0.0
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 48,
+            "higher_floor": 0,
+            "win": 0,
+            "loss": 0,
+            "tied": 100,
+            "average": {
+              "ambiguous": 738.96,
+              "independent": 738.96,
+              "robust": 738.96,
+              "fixed": 698.61,
+              "fixedRobust": 698.61,
+              "spread": 34.86,
+              "lower_gain": 0.0,
+              "independent_mean_cost": 17.365
+            },
+            "gain": 0.0
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 37,
+            "higher_floor": 0,
+            "win": 0,
+            "loss": 0,
+            "tied": 100,
+            "average": {
+              "ambiguous": 1316.33,
+              "independent": 1316.33,
+              "robust": 1316.33,
+              "fixed": 1316.33,
+              "fixedRobust": 1316.33,
+              "spread": 332.745,
+              "lower_gain": 0.0,
+              "independent_mean_cost": 0.39
+            },
+            "gain": 0.0
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 37,
+            "higher_floor": 0,
+            "win": 0,
+            "loss": 0,
+            "tied": 100,
+            "average": {
+              "ambiguous": 1316.33,
+              "independent": 1316.33,
+              "robust": 1316.33,
+              "fixed": 1316.33,
+              "fixedRobust": 1316.33,
+              "spread": 332.745,
+              "lower_gain": 0.0,
+              "independent_mean_cost": 0.39
+            },
+            "gain": 0.0
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 285,
+        "city": "Kotka",
+        "eligible": true,
+        "reported": 23,
+        "free": 23,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 8,
+            "win": 0,
+            "loss": 10,
+            "tied": 90,
+            "average": {
+              "ambiguous": 3372.52,
+              "independent": 2739.12,
+              "robust": 2509.18,
+              "fixed": 2340.78,
+              "fixedRobust": 2340.78,
+              "spread": 182.7,
+              "lower_gain": 10.3,
+              "independent_mean_cost": 54.345
+            },
+            "gain": -0.08394666900318348
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 14,
+            "win": 0,
+            "loss": 4,
+            "tied": 96,
+            "average": {
+              "ambiguous": 3372.52,
+              "independent": 2972.63,
+              "robust": 2947.59,
+              "fixed": 2830.22,
+              "fixedRobust": 2853.34,
+              "spread": 231.935,
+              "lower_gain": 19.96,
+              "independent_mean_cost": 58.99
+            },
+            "gain": -0.0084235172221232
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 80,
+            "win": 0,
+            "loss": 80,
+            "tied": 20,
+            "average": {
+              "ambiguous": 11915.88,
+              "independent": 9772.42,
+              "robust": 7337.63,
+              "fixed": 7086.27,
+              "fixedRobust": 7086.27,
+              "spread": 4023.14,
+              "lower_gain": 1178.195,
+              "independent_mean_cost": 564.0525
+            },
+            "gain": -0.24914913603795175
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 87,
+            "win": 0,
+            "loss": 53,
+            "tied": 47,
+            "average": {
+              "ambiguous": 11915.88,
+              "independent": 10491.95,
+              "robust": 10119.26,
+              "fixed": 9902.91,
+              "fixedRobust": 10302.9,
+              "spread": 3977.985,
+              "lower_gain": 926.23,
+              "independent_mean_cost": 524.085
+            },
+            "gain": -0.03552151887875943
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 286,
+        "city": "Kouvola",
+        "eligible": true,
+        "reported": 21,
+        "free": 20,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 1,
+            "win": 0,
+            "loss": 1,
+            "tied": 99,
+            "average": {
+              "ambiguous": 8209.6,
+              "independent": 6307.51,
+              "robust": 6295.53,
+              "fixed": 6113.16,
+              "fixedRobust": 6113.16,
+              "spread": 86.29,
+              "lower_gain": 3.06,
+              "independent_mean_cost": 1.465
+            },
+            "gain": -0.0018993231877555417
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 6,
+            "win": 0,
+            "loss": 2,
+            "tied": 98,
+            "average": {
+              "ambiguous": 8209.6,
+              "independent": 6664.26,
+              "robust": 6623.48,
+              "fixed": 6567.24,
+              "fixedRobust": 6610.25,
+              "spread": 174.89,
+              "lower_gain": 22.63,
+              "independent_mean_cost": 21.825
+            },
+            "gain": -0.0061192090344613925
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 49,
+            "win": 0,
+            "loss": 49,
+            "tied": 51,
+            "average": {
+              "ambiguous": 19684.7,
+              "independent": 15563.41,
+              "robust": 10167.66,
+              "fixed": 9019.55,
+              "fixedRobust": 9019.55,
+              "spread": 4805.75,
+              "lower_gain": 563.705,
+              "independent_mean_cost": 1303.385
+            },
+            "gain": -0.34669458685468035
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 8,
+            "win": 0,
+            "loss": 0,
+            "tied": 100,
+            "average": {
+              "ambiguous": 19684.7,
+              "independent": 16063.03,
+              "robust": 16063.03,
+              "fixed": 16026.87,
+              "fixedRobust": 16063.03,
+              "spread": 1062.13,
+              "lower_gain": 112.56,
+              "independent_mean_cost": 164.0
+            },
+            "gain": 0.0
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 398,
+        "eligible": false,
+        "reported": 3
+      },
+      {
+        "code": 405,
+        "eligible": false,
+        "reported": 3
+      },
+      {
+        "code": 49,
+        "city": "Espoo",
+        "eligible": true,
+        "reported": 103,
+        "free": 98,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 33,
+            "win": 1,
+            "loss": 20,
+            "tied": 79,
+            "average": {
+              "ambiguous": 6136.7,
+              "independent": 4623.72,
+              "robust": 4307.14,
+              "fixed": 4130.65,
+              "fixedRobust": 4130.65,
+              "spread": 649.525,
+              "lower_gain": 132.23,
+              "independent_mean_cost": 109.6925
+            },
+            "gain": -0.06846867889924135
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 36,
+            "win": 2,
+            "loss": 17,
+            "tied": 81,
+            "average": {
+              "ambiguous": 6136.7,
+              "independent": 4965.75,
+              "robust": 4837.97,
+              "fixed": 4749.47,
+              "fixedRobust": 4802.59,
+              "spread": 701.57,
+              "lower_gain": 164.305,
+              "independent_mean_cost": 117.135
+            },
+            "gain": -0.025732266022252426
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 93,
+            "win": 0,
+            "loss": 88,
+            "tied": 12,
+            "average": {
+              "ambiguous": 72950.63,
+              "independent": 51478.46,
+              "robust": 35271.55,
+              "fixed": 34579.58,
+              "fixedRobust": 34724.18,
+              "spread": 21615.0,
+              "lower_gain": 2899.575,
+              "independent_mean_cost": 4778.055
+            },
+            "gain": -0.31482895952986933
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 97,
+            "win": 4,
+            "loss": 0,
+            "tied": 96,
+            "average": {
+              "ambiguous": 72950.63,
+              "independent": 55014.0,
+              "robust": 55071.36,
+              "fixed": 50314.91,
+              "fixedRobust": 55071.36,
+              "spread": 25310.51,
+              "lower_gain": 8580.265,
+              "independent_mean_cost": 3405.735
+            },
+            "gain": 0.0010426436906969538
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 491,
+        "eligible": false,
+        "reported": 1
+      },
+      {
+        "code": 609,
+        "city": "Pori",
+        "eligible": true,
+        "reported": 36,
+        "free": 31,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 2,
+            "win": 0,
+            "loss": 2,
+            "tied": 98,
+            "average": {
+              "ambiguous": 6394.39,
+              "independent": 4047.53,
+              "robust": 4009.89,
+              "fixed": 3711.68,
+              "fixedRobust": 3711.68,
+              "spread": 101.78,
+              "lower_gain": 9.345,
+              "independent_mean_cost": 9.8025
+            },
+            "gain": -0.009299498706618614
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 12,
+            "win": 0,
+            "loss": 2,
+            "tied": 98,
+            "average": {
+              "ambiguous": 6394.39,
+              "independent": 4177.1,
+              "robust": 4155.07,
+              "fixed": 4074.5,
+              "fixedRobust": 4090.16,
+              "spread": 207.17,
+              "lower_gain": 54.355,
+              "independent_mean_cost": 34.865
+            },
+            "gain": -0.0052739939192262275
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 72,
+            "win": 0,
+            "loss": 72,
+            "tied": 28,
+            "average": {
+              "ambiguous": 20506.65,
+              "independent": 16103.44,
+              "robust": 13521.43,
+              "fixed": 12364.13,
+              "fixedRobust": 12364.13,
+              "spread": 6073.865,
+              "lower_gain": 1783.585,
+              "independent_mean_cost": 483.19
+            },
+            "gain": -0.16033903315068088
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 100,
+            "win": 3,
+            "loss": 11,
+            "tied": 86,
+            "average": {
+              "ambiguous": 20506.65,
+              "independent": 16817.3,
+              "robust": 16468.94,
+              "fixed": 16258.72,
+              "fixedRobust": 16541.54,
+              "spread": 7496.0,
+              "lower_gain": 2212.175,
+              "independent_mean_cost": 956.1975
+            },
+            "gain": -0.020714383402805403
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 753,
+        "eligible": false,
+        "reported": 4
+      },
+      {
+        "code": 858,
+        "city": "Tuusula",
+        "eligible": true,
+        "reported": 8,
+        "free": 7,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 10,
+            "win": 1,
+            "loss": 9,
+            "tied": 90,
+            "average": {
+              "ambiguous": 7993.94,
+              "independent": 7327.65,
+              "robust": 6956.05,
+              "fixed": 6150.12,
+              "fixedRobust": 6150.12,
+              "spread": 808.18,
+              "lower_gain": 178.02,
+              "independent_mean_cost": 17.98
+            },
+            "gain": -0.05071202909527606
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 17,
+            "win": 1,
+            "loss": 11,
+            "tied": 88,
+            "average": {
+              "ambiguous": 7993.94,
+              "independent": 7631.65,
+              "robust": 7207.3,
+              "fixed": 7029.71,
+              "fixedRobust": 7029.71,
+              "spread": 791.47,
+              "lower_gain": 160.245,
+              "independent_mean_cost": 55.87
+            },
+            "gain": -0.05560396506653209
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 12,
+            "win": 0,
+            "loss": 12,
+            "tied": 88,
+            "average": {
+              "ambiguous": 14760.76,
+              "independent": 13693.92,
+              "robust": 12711.84,
+              "fixed": 10182.2,
+              "fixedRobust": 10182.2,
+              "spread": 3457.92,
+              "lower_gain": 442.68,
+              "independent_mean_cost": 24.18
+            },
+            "gain": -0.07171649900101651
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 68,
+            "win": 0,
+            "loss": 12,
+            "tied": 88,
+            "average": {
+              "ambiguous": 14760.76,
+              "independent": 14471.92,
+              "robust": 13489.84,
+              "fixed": 13489.84,
+              "fixedRobust": 13489.84,
+              "spread": 2997.24,
+              "lower_gain": 298.88,
+              "independent_mean_cost": 169.9
+            },
+            "gain": -0.06786107164771504
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 905,
+        "city": "Vaasa",
+        "eligible": true,
+        "reported": 42,
+        "free": 37,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 99,
+            "higher_floor": 6,
+            "win": 0,
+            "loss": 7,
+            "tied": 93,
+            "average": {
+              "ambiguous": 970.16,
+              "independent": 840.54,
+              "robust": 749.15,
+              "fixed": 710.51,
+              "fixedRobust": 710.51,
+              "spread": 57.075,
+              "lower_gain": 2.22,
+              "independent_mean_cost": 21.7975
+            },
+            "gain": -0.10872772265448405
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 99,
+            "higher_floor": 16,
+            "win": 0,
+            "loss": 8,
+            "tied": 92,
+            "average": {
+              "ambiguous": 970.16,
+              "independent": 904.27,
+              "robust": 857.11,
+              "fixed": 819.65,
+              "fixedRobust": 820.79,
+              "spread": 122.275,
+              "lower_gain": 10.75,
+              "independent_mean_cost": 45.8425
+            },
+            "gain": -0.05215256505247323
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 66,
+            "win": 11,
+            "loss": 47,
+            "tied": 42,
+            "average": {
+              "ambiguous": 11341.52,
+              "independent": 10289.72,
+              "robust": 9185.27,
+              "fixed": 8415.19,
+              "fixedRobust": 9085.46,
+              "spread": 3728.49,
+              "lower_gain": 790.41,
+              "independent_mean_cost": 813.26
+            },
+            "gain": -0.10733528220398614
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 93,
+            "win": 15,
+            "loss": 0,
+            "tied": 85,
+            "average": {
+              "ambiguous": 11341.52,
+              "independent": 10946.7,
+              "robust": 11120.16,
+              "fixed": 10306.74,
+              "fixedRobust": 11120.16,
+              "spread": 5524.6,
+              "lower_gain": 591.155,
+              "independent_mean_cost": 1811.5625
+            },
+            "gain": 0.015845871358491692
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 92,
+        "city": "Vantaa",
+        "eligible": true,
+        "reported": 159,
+        "free": 155,
+        "results": [
+          {
+            "method": "random",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 97,
+            "higher_floor": 3,
+            "win": 0,
+            "loss": 9,
+            "tied": 91,
+            "average": {
+              "ambiguous": 611.9,
+              "independent": 497.53,
+              "robust": 464.74,
+              "fixed": 420.59,
+              "fixedRobust": 420.59,
+              "spread": 44.63,
+              "lower_gain": 1.19,
+              "independent_mean_cost": 17.3125
+            },
+            "gain": -0.06590557353325432
+          },
+          {
+            "method": "random",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 97,
+            "higher_floor": 19,
+            "win": 0,
+            "loss": 5,
+            "tied": 95,
+            "average": {
+              "ambiguous": 611.9,
+              "independent": 569.85,
+              "robust": 567.43,
+              "fixed": 557.6,
+              "fixedRobust": 564.58,
+              "spread": 104.185,
+              "lower_gain": 22.705,
+              "independent_mean_cost": 26.3925
+            },
+            "gain": -0.004246731596034059
+          },
+          {
+            "method": "nearby",
+            "objective": "minimum",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 63,
+            "win": 11,
+            "loss": 71,
+            "tied": 18,
+            "average": {
+              "ambiguous": 60390.9,
+              "independent": 40893.04,
+              "robust": 19662.87,
+              "fixed": 18426.62,
+              "fixedRobust": 19536.15,
+              "spread": 21197.105,
+              "lower_gain": 1390.1,
+              "independent_mean_cost": 7175.6325
+            },
+            "gain": -0.5191634077583862
+          },
+          {
+            "method": "nearby",
+            "objective": "mean",
+            "masks": 100,
+            "nonempty": 100,
+            "higher_floor": 99,
+            "win": 39,
+            "loss": 0,
+            "tied": 61,
+            "average": {
+              "ambiguous": 60390.9,
+              "independent": 47540.74,
+              "robust": 47822.11,
+              "fixed": 43207.83,
+              "fixedRobust": 47822.11,
+              "spread": 23339.115,
+              "lower_gain": 6574.415,
+              "independent_mean_cost": 4424.885
+            },
+            "gain": 0.005918502741017573
+          }
+        ],
+        "passed": false
+      },
+      {
+        "code": 980,
+        "eligible": false,
+        "reported": 5
+      }
+    ],
+    "mean_objective_totals": {
+      "active": 1859,
+      "ambiguous": 27032828,
+      "larger_floor": 793,
+      "spread": 7847919.5,
+      "lower_gain": 2088722.5,
+      "independent_mean_cost": 1261465.5,
+      "independent": 22135500,
+      "robust": 21935266,
+      "fixed": 20744504,
+      "fixedRobust": 21897495,
+      "higher_observed": 86,
+      "lower_observed": 143,
+      "masks": 2000
+    },
+    "meets_criterion": 0,
+    "success": false
+  }
+}

@@ -2,7 +2,8 @@
   "title": "Liikelabra — Twenty interactive data analysis and machine learning pilots for sport and physical activity",
   "creators": [
     {
-      "name": "Merilehto, Juhani"
+      "name": "Merilehto, Juhani",
+      "affiliation": "University of Turku - Faculty of Technology"
     }
   ],
   "description": "<p>Explore sports clubs, facility access, active travel, wellbeing surveys and competition data in a local browser. These 20 pilots combine statistical analysis, optimisation, simulation and machine learning. Finnish and English interfaces, 47 worked examples, a workbook, visual guides, source code and offline checks are included. Results support exploration and require independent validation for consequential use.</p><p>Software under the MIT license. Third-party material and data remain subject to their own terms. Please cite this collection and name the pilot and version used.</p><p><a href=\"https://github.com/juhanimerilehto/liikelabra\">Source code and instructions</a></p>",
@@ -28,5 +29,6 @@
       "scheme": "url",
       "resource_type": "software"
     }
-  ]
+  ],
+  "doi": "10.5281/zenodo.25854249"
 }

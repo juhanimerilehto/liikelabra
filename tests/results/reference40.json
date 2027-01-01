@@ -1,0 +1,213 @@
+{
+  "design_sha256": "7f685c33b4c5c79bcefa09f955912a79060cba9af5cac804187f98bcdcf53c2c",
+  "measurement": "synthetic common clock +180 ms, 5 cues; independent calibration pulses at each cue",
+  "omitted_or_conflicting_rejected": 2,
+  "groups": [
+    {
+      "size": 0,
+      "n": 120,
+      "recovered": 120,
+      "by_mode": {
+        "none": {
+          "tp": 0,
+          "fp": 6688,
+          "fn": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "programmes_with_false_interval": 120,
+          "intervals": 120
+        },
+        "exact": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "programmes_with_false_interval": 0,
+          "intervals": 0
+        },
+        "10": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "programmes_with_false_interval": 0,
+          "intervals": 0
+        },
+        "25": {
+          "tp": 0,
+          "fp": 304,
+          "fn": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "programmes_with_false_interval": 11,
+          "intervals": 12
+        },
+        "50": {
+          "tp": 0,
+          "fp": 10065,
+          "fn": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "programmes_with_false_interval": 116,
+          "intervals": 316
+        },
+        "reverse": {
+          "tp": 0,
+          "fp": 6880,
+          "fn": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "programmes_with_false_interval": 120,
+          "intervals": 120
+        }
+      }
+    },
+    {
+      "size": 8,
+      "n": 120,
+      "recovered": 120,
+      "by_mode": {
+        "none": {
+          "tp": 4589,
+          "fp": 1455,
+          "fn": 2,
+          "recall": 0.999564365062078,
+          "precision": 0.7592653871608207,
+          "f1": 0.8629995298542548,
+          "programmes_with_false_interval": 0,
+          "intervals": 120
+        },
+        "exact": {
+          "tp": 4492,
+          "fp": 10,
+          "fn": 99,
+          "recall": 0.97843607057286,
+          "precision": 0.9977787649933363,
+          "f1": 0.9880127570658749,
+          "programmes_with_false_interval": 0,
+          "intervals": 120
+        },
+        "10": {
+          "tp": 4453,
+          "fp": 10,
+          "fn": 138,
+          "recall": 0.9699411892833806,
+          "precision": 0.9977593546941519,
+          "f1": 0.9836536337530374,
+          "programmes_with_false_interval": 0,
+          "intervals": 120
+        },
+        "25": {
+          "tp": 4433,
+          "fp": 218,
+          "fn": 158,
+          "recall": 0.9655848399041603,
+          "precision": 0.9531283594925822,
+          "f1": 0.9593161653321792,
+          "programmes_with_false_interval": 6,
+          "intervals": 127
+        },
+        "50": {
+          "tp": 3954,
+          "fp": 7447,
+          "fn": 637,
+          "recall": 0.8612502722718361,
+          "precision": 0.34681168318568545,
+          "f1": 0.49449724862431216,
+          "programmes_with_false_interval": 111,
+          "intervals": 368
+        },
+        "reverse": {
+          "tp": 4589,
+          "fp": 2322,
+          "fn": 2,
+          "recall": 0.999564365062078,
+          "precision": 0.6640138908985675,
+          "f1": 0.7979481829247087,
+          "programmes_with_false_interval": 3,
+          "intervals": 123
+        }
+      }
+    },
+    {
+      "size": 12,
+      "n": 120,
+      "recovered": 120,
+      "by_mode": {
+        "none": {
+          "tp": 6880,
+          "fp": 0,
+          "fn": 4,
+          "recall": 0.999418942475305,
+          "precision": 1.0,
+          "f1": 0.999709386806161,
+          "programmes_with_false_interval": 0,
+          "intervals": 120
+        },
+        "exact": {
+          "tp": 6688,
+          "fp": 0,
+          "fn": 196,
+          "recall": 0.9715281812899477,
+          "precision": 1.0,
+          "f1": 0.9855585027998821,
+          "programmes_with_false_interval": 0,
+          "intervals": 120
+        },
+        "10": {
+          "tp": 6634,
+          "fp": 0,
+          "fn": 250,
+          "recall": 0.963683904706566,
+          "precision": 1.0,
+          "f1": 0.9815061399615328,
+          "programmes_with_false_interval": 0,
+          "intervals": 120
+        },
+        "25": {
+          "tp": 6611,
+          "fp": 195,
+          "fn": 273,
+          "recall": 0.96034282393957,
+          "precision": 0.9713488098736409,
+          "f1": 0.9658144631117604,
+          "programmes_with_false_interval": 6,
+          "intervals": 127
+        },
+        "50": {
+          "tp": 5955,
+          "fp": 7282,
+          "fn": 929,
+          "recall": 0.8650493898895991,
+          "precision": 0.44987534939941076,
+          "f1": 0.5919188907111973,
+          "programmes_with_false_interval": 112,
+          "intervals": 364
+        },
+        "reverse": {
+          "tp": 6880,
+          "fp": 60,
+          "fn": 4,
+          "recall": 0.999418942475305,
+          "precision": 0.9913544668587896,
+          "f1": 0.9953703703703703,
+          "programmes_with_false_interval": 5,
+          "intervals": 125
+        }
+      }
+    }
+  ],
+  "primary": {
+    "controls": 0,
+    "drop": 0.004359123312837498,
+    "met": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "numbers": {
+    "toolViews": 120,
+    "singleFiles": 20,
+    "roundtrips": 40,
+    "downloads": 125,
+    "plans": 40,
+    "printed": 20
+  },
+  "errors": [],
+  "requests": [],
+  "warnings": []
+}

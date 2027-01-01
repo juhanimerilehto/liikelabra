@@ -1,0 +1,7 @@
+# Täydennys 29 · tunnettu riippuvuus
+
+Koe `dependence29-design.md` ratkaisee riippumattoman keskiarvon ja pienimmän keskiarvon kaikki riippuvuudet sallien. Tämä lisäosa on jälkikäteen syntynyt kysymys siitä, mitä kyllä- ja ei-haaran erillisten optimointien etu voisi olla, jos yhteisjakauma olisi tarkalleen tiedossa. Alustava lineaarinen haku kolmella tarkistettavalla ja yhdellä ulkopuolisella tunnuksella on tehty. Havaittu kerroin 2 − p johti viiden tunnuksen rakenteeseen, joka on tarkistettava kaikkia kiinteitä pareja vastaan. Aiemman suunnitelman kuntakokeen tulokset eivät ole vielä tiedossa.
+
+Käytetään viittä kenttää, kahden ja kolmen kohteen asukasryhmiä, täysin yhdenmukaisia hintoja ja yhtä suuria maksuttomuustodennäköisyyksiä p = 1 %, …, 100 %. Yksittäistä toteutunutta hintatietoa saa käyttää vain suorasta tarkistuksesta. Laske paras kiinteä sekä mukautuva vaihtoehto täyshaulla. Lähesty jokaista esimerkkiä myös sekoittamalla joukkoon 0,001 riippumatonta jakaumaa. Tarkista kertoimen todistuksen solukohtaiset epäyhtälöt kaikilla yhteisjakaumien ääriarvoilla, kun ensimmäisen ja kahden mahdollisen toisen kohteen marginaalit ovat sama p. Käytä jokaista neljän merkin 15 ei-tyhjää joukkoa, joissa neljäs merkki kuvaa yhtä tai useampaa ulkopuolista kenttää. Jos p on nolla, toista puhelua ei tarvitse valita mukautuvasti.
+
+Yhteisjakauman tietäminen ei kuulu ohjelman vakiosyötteisiin. Tämä teoreettinen vertailu ei tarkoita, että Suomen hinnoissa olisi tällainen riippuvuus.

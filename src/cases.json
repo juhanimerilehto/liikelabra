@@ -1,0 +1,417 @@
+{
+ "21": [
+  {
+   "file": "21-extra.csv",
+   "name": [
+    "Helsinki 2024 · sentit",
+    "Helsinki 2024 · cents"
+   ],
+   "data": [
+    "Helsingin liikunta-avustusten 645 myönteistä saaja–laji-yhdistelmää. Jako sentin tarkkuudella.",
+    "645 funded recipient–scheme combinations from Helsinki sports grants. Allocate cuts to the cent."
+   ],
+   "options": {
+    "grid": 1
+   }
+  }
+ ],
+ "22": [
+  {
+   "file": "22-extra.csv",
+   "name": [
+    "Viisi tukilajia",
+    "Five grant schemes"
+   ],
+   "data": [
+    "Helsingin vuosien 2024 ja 2025 yhteiset liikunta-avustuslajit, joista kummaltakin vuodelta vähintään kymmenen riviä.",
+    "Helsinki sports grant schemes with ten or more rows in both 2024 and 2025."
+   ],
+   "options": {}
+  },
+  {
+   "file": "22-swaps.csv",
+   "name": [
+    "Helsinki · luokitusvaihdot",
+    "Helsinki · label swaps"
+   ],
+   "data": [
+    "Helsingin liikunta-avustukset 2023 ja 2024. Vähintään kymmenen riviä kumpanakin vuonna. Lisätulokset näyttävät, kuinka monta kuvitteellista päätösluokkien vaihtoa muuttaisi suunnan.",
+    "Helsinki sports grants in 2023 and 2024. At least ten records in each year. See how many hypothetical label swaps could reverse the comparison."
+   ],
+   "options": {
+    "budget": 15
+   }
+  }
+ ],
+ "23": [
+  {
+   "file": "23-extra.csv",
+   "name": [
+    "Kaksi poissaoloa",
+    "Two absences"
+   ],
+   "data": [
+    "Kuvitteellinen tapahtuma, jossa on 11 vapaaehtoista, kuusi tehtävätyyppiä ja kahdeksan paikkaa.",
+    "Simulated event with 11 volunteers, six roles and eight simultaneous positions."
+   ],
+   "options": {
+    "absent": 2
+   }
+  }
+ ],
+ "24": [
+  {
+   "file": "24-extra.csv",
+   "name": [
+    "Myös seuraava viikko",
+    "One more week"
+   ],
+   "data": [
+    "Kuvitteellinen kymmenen viikon kausi. Peruutuksen sattuessa myös seuraavan viikon varaus saa muuttua.",
+    "Simulated ten-week season. After a cancellation the next week’s booking can also change."
+   ],
+   "options": {
+    "nextWeek": 1
+   }
+  },
+  {
+   "file": "24-espoo.csv",
+   "name": [
+    "Espoonlahti · vesiliikunta",
+    "Espoonlahti · pool sessions"
+   ],
+   "data": [
+    "Syksyn 2025 keskiviikkoajat klo 9 jälkeen Espoonlahden uimahallista. Kaksi julkaistua viikko-ohjelmaa toistetaan kumpikin neljästi. Harjoitusten ajat ovat suuntaa antavia. Vapaita varauksia ei tunneta.",
+    "Wednesday starts after 09:00 at Espoonlahti pool, autumn 2025. Each of two published schedules is repeated four times. Times are approximate. Booking availability is unknown."
+   ],
+   "options": {
+    "preferred": 840,
+    "nextWeek": 1
+   }
+  }
+ ],
+ "25": [
+  {
+   "file": "25-extra.csv",
+   "name": [
+    "Ryhmä ilman taukovaikutusta",
+    "No break effect"
+   ],
+   "data": [
+    "Simuloidussa vertailuryhmässä tauon pituus ei vaikuta käynteihin suoraan. Satunnaisvaihtelu voi silti suosia taukomallia.",
+    "Simulated control group with no direct break effect. Random variation can still favour the gap model."
+   ],
+   "options": {
+    "margin": 0.5
+   }
+  },
+  {
+   "file": "25-dc.csv",
+   "name": [
+    "Käyntimäärä · Washington, DC",
+    "Visit counts · Washington, DC"
+   ],
+   "data": [
+    "Arboretum Community Center, loka–joulukuu 2019. Tyhjä päivä tarkoittaa puuttuvaa kirjausta. Ryhmäkokoa ei annettu, joten tulos ilmoitetaan käynteinä.",
+    "Arboretum Community Center, October–December 2019. Blank days are unreported. The result is a count because no group size is supplied."
+   ],
+   "options": {
+    "margin": 0.5
+   }
+  }
+ ],
+ "26": [
+  {
+   "file": "26-extra.csv",
+   "name": [
+    "Espoo · kenttäparit",
+    "Espoo · pitch pairs"
+   ],
+   "data": [
+    "Espoon pallokentät ja asutut ruudut. Kokeile lähellä toisiaan sijaitsevien kenttien yhdistämistä.",
+    "Pitches and populated grid cells in Espoo. Try grouping venues that are close together."
+   ],
+   "options": {}
+  }
+ ],
+ "27": [
+  {
+   "file": "27-extra.csv",
+   "name": [
+    "Viisi Uudenmaan kuntaa",
+    "Five Uusimaa towns"
+   ],
+   "data": [
+    "Järvenpää, Kerava, Sipoo, Tuusula ja Vantaa. Vain näiden kuntien liikuntasalit ovat mukana.",
+    "Only sports halls in Järvenpää, Kerava, Sipoo, Tuusula and Vantaa are included."
+   ],
+   "options": {}
+  }
+ ],
+ "28": [
+  {
+   "file": "28-network.csv",
+   "name": [
+    "Reittiverkko · Keski-Suomi",
+    "Network · Central Finland"
+   ],
+   "data": [
+    "Digiroad 3/2025. Mukana on 19 875 valmiiksi laskettua yhteysmatkaa 15 km:iin asti. Tiet eivät takaa kulkukelpoista kävelyreittiä.",
+    "Digiroad 3/2025. Includes 19,875 precomputed links up to 15 km. Roads do not guarantee a walkable route."
+   ],
+   "options": {
+    "sectors": 1
+   }
+  }
+ ],
+ "29": [
+  {
+   "file": "29-extra.csv",
+   "name": [
+    "Vaasa · oletettu maksuttomuus",
+    "Vaasa · assumed free rate"
+   ],
+   "data": [
+    "Vaasan kentät. Kohteiden maksuttomuus oletetaan toisistaan riippumattomaksi. Kokeile toista todennäköisyyttä.",
+    "Pitches in Vaasa. Free access is assumed independent between venues. Try another probability."
+   ],
+   "options": {
+    "expected": 1
+   }
+  }
+ ],
+ "30": [
+  {
+   "file": "30-extra.csv",
+   "name": [
+    "Eteläesplanadi · yli yön",
+    "Eteläesplanadi · overnight"
+   ],
+   "data": [
+    "Helsingin Eteläesplanadi 2025. Tiistain ja lauantain keskimäärät. Keskiyön yli saa siirtyä. Kokeessa enintään 10 % tunnin määrästä voi kuulua viereiselle tunnille.",
+    "Eteläesplanadi, Helsinki, 2025. Mean hourly counts on Tuesdays and Saturdays. Wrapping is allowed. Up to 10% of each hour may be recorded one hour off in this example."
+   ],
+   "options": {
+    "wrap": 1,
+    "drift": 10
+   }
+  }
+ ],
+ "31": [
+  {
+   "file": "31-extra.csv",
+   "name": [
+    "Kulosaaren silta",
+    "Kulosaari bridge"
+   ],
+   "data": [
+    "Kulosaaren sillan eteläinen laskuri ja Kaisaniemen sää. Mukana ovat vuodet 2019–2025.",
+    "Southern Kulosaari bridge counter and Kaisaniemi weather, 2019–2025."
+   ],
+   "options": {}
+  }
+ ],
+ "32": [
+  {
+   "file": "32-extra.csv",
+   "name": [
+    "HSL 2022 · kuukausittain",
+    "HSL 2022 · by month"
+   ],
+   "data": [
+    "24 reittiä valittiin huhtikuussa. Toukokuun ja elokuun väliset arkipäivät sekoitetaan saman viikonpäivän ja kuukauden sisällä.",
+    "24 routes selected in April. Weekdays from May to August are permuted within weekday and month."
+   ],
+   "options": {
+    "minDays": 10,
+    "withinMonth": 1
+   }
+  }
+ ],
+ "33": [
+  {
+   "file": "33-extra.csv",
+   "name": [
+    "HSL 2022 · täydennys",
+    "HSL 2022 · transfers"
+   ],
+   "data": [
+    "HSL 4.5.2022. Matkoihin on lisätty esimerkin vuoksi 26 telakkapaikkaa ja neljän pyörän kuvitteellinen siirto asemaa kohti.",
+    "HSL on 4 May 2022. Each station is assigned 26 hypothetical docks and one simulated transfer of four bikes."
+   ],
+   "options": {}
+  }
+ ],
+ "34": [
+  {
+   "file": "34-extra.csv",
+   "name": [
+    "Myös puuttuvia vuosia",
+    "Include missing years"
+   ],
+   "data": [
+    "Move! 2018–2026. Mukana ovat myös kunnat, joilta jokin vuosista tai luokka-asteista puuttuu.",
+    "Move! 2018–2026, including municipalities with missing years or grades."
+   ],
+   "options": {}
+  }
+ ],
+ "35": [
+  {
+   "file": "35-extra.csv",
+   "name": [
+    "Kaksi kyselyvuotta",
+    "Two survey years"
+   ],
+   "data": [
+    "THL:n indikaattori 4727 vuosina 2019 ja 2021. Kahden kunnan muutos saa ylittää asetetun rajan.",
+    "THL indicator 4727 for 2019 and 2021. Two municipalities may exceed the change limit."
+   ],
+   "options": {
+    "step": 10,
+    "exceptions": 2
+   }
+  }
+ ],
+ "36": [
+  {
+   "file": "36-extra.csv",
+   "name": [
+    "Yhdysvallat · ristiosuus",
+    "United States · joint share"
+   ],
+   "data": [
+    "CDC YRBS 2023, neljä luokkaa. A = ei tuntia päivittäin, B = arkiunta alle 8 h, C = ei urheilujoukkuetta. A:n ja C:n yhteisosuus on pyöristetty. Painottamaton harjoitus.",
+    "CDC YRBS 2023, four grades. A = not active for an hour daily, B = under 8 h sleep on school nights, C = no sports team. Rounded A and C intersection. Unweighted exercise."
+   ],
+   "options": {
+    "rounding": 0.5
+   }
+  },
+  {
+   "file": "36-counterexample.csv",
+   "name": [
+    "Vastaesimerkki · kaksi aluetta",
+    "Counterexample · two areas"
+   ],
+   "data": [
+    "Kaksi kuvitteellista aluetta. Vertaa valitun parin enimmäisleveyttä yksittäisellä alueella toimivaan sääntöön.",
+    "Two hypothetical areas. Compare the worst width of the selected pair with a shortcut for a single area."
+   ],
+   "options": {
+    "rounding": 1
+   }
+  },
+  {
+   "file": "36-cohorts.csv",
+   "name": [
+    "Neljä kyselyvuotta",
+    "Four survey waves"
+   ],
+   "data": [
+    "CDC:n kansallinen YRBS vuosilta 2015, 2017, 2019 ja 2021. Täydellisiä vastauksia oli 43 357. Valitse tässä yksi yhteinen pari kaikille 16 riville. Tutkimusraportissa pari valittiin kullekin vuodelle erikseen. Aiheina ovat liikunta, uni ja joukkueeseen osallistuminen.",
+    "US CDC national YRBS, 2015, 2017, 2019 and 2021. A total of 43,357 complete responses. Choose one common pair for all 16 rows here. The research comparison chose one pair per year. The items concern activity, sleep and sports team participation."
+   ],
+   "options": {
+    "rounding": 0.5
+   }
+  }
+ ],
+ "37": [
+  {
+   "file": "37-extra.csv",
+   "name": [
+    "HJK ja Ilves 2024",
+    "HJK and Ilves 2024"
+   ],
+   "data": [
+    "Veikkausliigan runkosarja 2024. Mukana ovat HJK:n ja Ilveksen ottelut muita joukkueita vastaan.",
+    "2024 Finnish men’s league regular season. HJK and Ilves matches against other teams."
+   ],
+   "options": {}
+  }
+ ],
+ "38": [
+  {
+   "file": "38-extra.csv",
+   "name": [
+    "Miesten EM-lopputurnaukset",
+    "Men’s EURO finals"
+   ],
+   "data": [
+    "Vuosien 1990–2025 ehdot täyttävät EM-lopputurnausottelut kahdesta näkökulmasta. Epävarmuus arvioidaan otteluittain.",
+    "Eligible EURO finals matches in 1990–2025 from both sides. Uncertainty is estimated by fixture."
+   ],
+   "options": {}
+  }
+ ],
+ "39": [
+  {
+   "file": "39-extra.csv",
+   "name": [
+    "Kuopion MM-profiili",
+    "Kuopio WOC profile"
+   ],
+   "data": [
+    "Simuloituja väliaikoja Kuopion MM-kilpailun 2025 rastivälien mediaaneista ja hajonnoista. Mukana on sekä siirrettyjä leimoja että pysähdyksiä.",
+    "Simulated splits from 2025 Kuopio World Championship leg medians and dispersion. Includes shifted punches and stops."
+   ],
+   "options": {
+    "weighted": 1,
+    "noise": 2.5,
+    "ranked": 1,
+    "review": 8
+   }
+  },
+  {
+   "file": "39-clean.csv",
+   "name": [
+    "Rata ilman leimavirheitä",
+    "No shifted punches"
+   ],
+   "data": [
+    "Rakennetulla radalla on vaihtelevia väliaikoja ja pysähdyksiä. Yhtään leimausaikaa ei ole siirretty. Laske listan vähimmäispisteet nollaan ja vertaa, kuinka monta turhaa tarkistusta tulee lisää.",
+    "This synthetic course includes variations in pace and genuine stops. No punch times were shifted. Reduce the minimum queue score to zero and check how many unnecessary inspections are added."
+   ],
+   "options": {
+    "ranked": 1,
+    "review": 8,
+    "reviewMin": 30
+   }
+  }
+ ],
+ "40": [
+  {
+   "file": "40-extra.csv",
+   "name": [
+    "Ulkoinen kello",
+    "External clock"
+   ],
+   "data": [
+    "Simulaatiossa kahdeksan luistelijaa kahdestatoista myöhästyy 180 ms liikkeissä 12–16. Kellokorjaus tunnetaan erillisestä mittauksesta.",
+    "Eight of twelve simulated skaters are 180 ms late on cues 12–16. Clock offsets are known from a separate calibration."
+   ],
+   "options": {
+    "external": 1,
+    "episodes": 1,
+    "instrument": 20
+   }
+  },
+  {
+   "file": "40-pulses.csv",
+   "name": [
+    "Kello edistää",
+    "Clock runs fast"
+   ],
+   "data": [
+    "Simuloitu kello edistää 180 ms liikkeissä 20–24. Riippumaton mittaus on sarakkeessa clock_ms. Lataa tiedosto ja kokeile myös ilman saraketta. Henkilöiden todellinen viive on liikkeissä 12–16.",
+    "The simulated recording clock runs 180 ms fast at cues 20–24. The clock_ms column provides an independent measurement. Download and compare with that column removed. The actual skater delay occurs at cues 12–16."
+   ],
+   "options": {
+    "external": 1,
+    "episodes": 1,
+    "instrument": 20
+   }
+  }
+ ]
+}

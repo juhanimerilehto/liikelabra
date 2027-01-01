@@ -1,0 +1,99 @@
+{
+  "cities": {
+    "Helsinki": {
+      "sites": 379,
+      "reported": 272,
+      "free": 271,
+      "cells": 231,
+      "status": "tested",
+      "reps": 200,
+      "means": {
+        "ambiguous": 1129.36,
+        "adaptive": 1008.045,
+        "fixed": 817.81,
+        "reach": 969.805,
+        "minimum": 415.205
+      },
+      "gain": 0.03943060718391833,
+      "violations": 0,
+      "changed": 34,
+      "wins": 34,
+      "losses": 0,
+      "success": false
+    },
+    "Tampere": {
+      "sites": 247,
+      "reported": 1,
+      "free": 1,
+      "cells": 443,
+      "status": "missing"
+    },
+    "Turku": {
+      "sites": 114,
+      "reported": 30,
+      "free": 29,
+      "cells": 264,
+      "status": "tested",
+      "reps": 200,
+      "means": {
+        "ambiguous": 17007.495,
+        "adaptive": 13882.885,
+        "fixed": 12987.63,
+        "reach": 13841.015,
+        "minimum": 11404.39
+      },
+      "gain": 0.0030250671645106753,
+      "violations": 0,
+      "changed": 54,
+      "wins": 54,
+      "losses": 0,
+      "success": false
+    },
+    "Oulu": {
+      "sites": 136,
+      "reported": 28,
+      "free": 26,
+      "cells": 846,
+      "status": "tested",
+      "reps": 200,
+      "means": {
+        "ambiguous": 23602.055,
+        "adaptive": 16886.9,
+        "fixed": 16625.115,
+        "reach": 16694.62,
+        "minimum": 15996.785
+      },
+      "gain": 0.011517482877717589,
+      "violations": 0,
+      "changed": 23,
+      "wins": 23,
+      "losses": 0,
+      "success": false
+    },
+    "Kuopio": {
+      "sites": 71,
+      "reported": 13,
+      "free": 11,
+      "cells": 2235,
+      "status": "tested",
+      "reps": 200,
+      "means": {
+        "ambiguous": 17812.5,
+        "adaptive": 15487.615,
+        "fixed": 14693.1,
+        "reach": 14717.12,
+        "minimum": 13710.43
+      },
+      "gain": 0.052353653432193115,
+      "violations": 0,
+      "changed": 41,
+      "wins": 38,
+      "losses": 3,
+      "success": false
+    }
+  },
+  "runs": 800,
+  "passed": 0,
+  "violations": 0,
+  "proceed": false
+}

@@ -1,0 +1,415 @@
+{
+  "30": {
+    "lp_pairs": 125,
+    "max_abs_error": 5.000003966415534e-09,
+    "study": [
+      {
+        "counter": 1,
+        "transitions": 362,
+        "improved": 256,
+        "mean_improvement_pp": 0.7554369018983328,
+        "largest": 7.447117776459095
+      },
+      {
+        "counter": 2,
+        "transitions": 360,
+        "improved": 185,
+        "mean_improvement_pp": 0.6023968385836149,
+        "largest": 6.451612903225808
+      }
+    ]
+  },
+  "31": {
+    "reached": 1,
+    "threshold": 3,
+    "stations": [
+      {
+        "name": "Eteläesplanadi",
+        "gain": -0.011946831730254903,
+        "met": false,
+        "test": 2025,
+        "val": 2024,
+        "n": 364,
+        "train": 1692,
+        "dev": 351,
+        "mae": 449.3182453713294,
+        "plain": 449.3182453713294,
+        "baselineVal": 334.7059146894112,
+        "lag": {
+          "d": 7,
+          "loss": 333.27457570699676,
+          "mae": 444.0136885483129
+        },
+        "single": {
+          "cold": 0,
+          "warm": 0,
+          "loss": 334.7059146894112,
+          "mae": 449.3182453713294
+        },
+        "cold": 0,
+        "warm": 0,
+        "loss": 334.7059146894112,
+        "selected": 444.0136885483129,
+        "choice": "lag"
+      },
+      {
+        "name": "Kulosaaren silta et.",
+        "gain": 0.030802510079959267,
+        "met": true,
+        "test": 2025,
+        "val": 2024,
+        "n": 363,
+        "train": 1742,
+        "dev": 365,
+        "mae": 103.780368924079,
+        "plain": 109.70959457556403,
+        "baselineVal": 129.90374187547872,
+        "lag": {
+          "d": 7,
+          "loss": 128.27510380669537,
+          "mae": 107.07866044168246
+        },
+        "single": {
+          "cold": 7,
+          "warm": 7,
+          "loss": 127.60217120637914,
+          "mae": 102.41843982694252
+        },
+        "cold": 7,
+        "warm": 4,
+        "loss": 127.36040746946061,
+        "selected": 107.07866044168246,
+        "choice": "lag"
+      },
+      {
+        "name": "Kulosaaren silta po.",
+        "gain": 0.001876143743586356,
+        "met": false,
+        "test": 2025,
+        "val": 2024,
+        "n": 359,
+        "train": 1553,
+        "dev": 283,
+        "mae": 336.8998711856169,
+        "plain": 337.5331318592077,
+        "baselineVal": 354.64505602712126,
+        "lag": {
+          "d": 0,
+          "loss": 354.64505602712126,
+          "mae": 337.5331318592077
+        },
+        "single": {
+          "cold": 2,
+          "warm": 2,
+          "loss": 353.54516919729997,
+          "mae": 336.96183661063657
+        },
+        "cold": 4,
+        "warm": 2,
+        "loss": 353.4239760376099,
+        "selected": 337.5331318592077,
+        "choice": "weather"
+      },
+      {
+        "name": "Käpylä - Pohjoisbaana",
+        "gain": 0.011235755966130023,
+        "met": false,
+        "test": 2025,
+        "val": 2024,
+        "n": 364,
+        "train": 1680,
+        "dev": 247,
+        "mae": 316.30470203181585,
+        "plain": 325.1031361544442,
+        "baselineVal": 403.3759335905288,
+        "lag": {
+          "d": 6,
+          "loss": 395.5039495581277,
+          "mae": 319.89900923336876
+        },
+        "single": {
+          "cold": 4,
+          "warm": 4,
+          "loss": 399.11443545136234,
+          "mae": 317.61655469710826
+        },
+        "cold": 7,
+        "warm": 4,
+        "loss": 397.4282491509474,
+        "selected": 319.89900923336876,
+        "choice": "lag"
+      },
+      {
+        "name": "Lauttasaaren silta eteläpuoli",
+        "gain": 0.006454445296607325,
+        "met": false,
+        "test": 2025,
+        "val": 2024,
+        "n": 364,
+        "train": 1404,
+        "dev": 365,
+        "mae": 521.1450594486441,
+        "plain": 532.5914933189472,
+        "baselineVal": 660.9322902651076,
+        "lag": {
+          "d": 1,
+          "loss": 653.7649667955724,
+          "mae": 524.5306136005246
+        },
+        "single": {
+          "cold": 4,
+          "warm": 4,
+          "loss": 657.6761550109761,
+          "mae": 512.4628298115584
+        },
+        "cold": 7,
+        "warm": 1,
+        "loss": 656.6545199212965,
+        "selected": 524.5306136005246,
+        "choice": "lag"
+      }
+    ]
+  },
+  "32": {
+    "passed": 4,
+    "months": [
+      {
+        "month": "05",
+        "independent_p": 0.0001,
+        "passed": true,
+        "gain": 3.977470286502429,
+        "same": 69.74296668004752,
+        "ctrl": 65.76549639354509,
+        "stable": 13,
+        "dropped": 0,
+        "n": 24,
+        "days": 22,
+        "pValue": 0.0005,
+        "draws": 1999,
+        "strata": 5
+      },
+      {
+        "month": "06",
+        "independent_p": 0.0003,
+        "passed": true,
+        "gain": 2.8790715563657048,
+        "same": 74.00165660006175,
+        "ctrl": 71.12258504369603,
+        "stable": 11,
+        "dropped": 0,
+        "n": 24,
+        "days": 22,
+        "pValue": 0.0005,
+        "draws": 1999,
+        "strata": 5
+      },
+      {
+        "month": "07",
+        "independent_p": 0.0142,
+        "passed": true,
+        "gain": 1.7440886379291358,
+        "same": 71.61518133368091,
+        "ctrl": 69.87109269575174,
+        "stable": 13,
+        "dropped": 0,
+        "n": 24,
+        "days": 21,
+        "pValue": 0.017,
+        "draws": 1999,
+        "strata": 5
+      },
+      {
+        "month": "08",
+        "independent_p": 0.0008,
+        "passed": true,
+        "gain": 2.032331761998327,
+        "same": 74.31082241309598,
+        "ctrl": 72.27849065109766,
+        "stable": 14,
+        "dropped": 0,
+        "n": 24,
+        "days": 23,
+        "pValue": 0.0015,
+        "draws": 1999,
+        "strata": 5
+      }
+    ]
+  },
+  "33": {
+    "small": 100,
+    "fully_enumerated_paths": 17792,
+    "station_days": 336,
+    "simulated": 10080,
+    "violations": 0,
+    "days": [
+      {
+        "day": "2022-05-01",
+        "min": 379,
+        "typical": 381,
+        "max": 405,
+        "instant": 349,
+        "net": 206,
+        "clockOnly": 387,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 586
+      },
+      {
+        "day": "2022-05-02",
+        "min": 220,
+        "typical": 223,
+        "max": 248,
+        "instant": 197,
+        "net": 94,
+        "clockOnly": 228,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 583
+      },
+      {
+        "day": "2022-05-03",
+        "min": 212,
+        "typical": 215,
+        "max": 231,
+        "instant": 190,
+        "net": 65,
+        "clockOnly": 220,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 544
+      },
+      {
+        "day": "2022-05-04",
+        "min": 242,
+        "typical": 250,
+        "max": 269,
+        "instant": 226,
+        "net": 109,
+        "clockOnly": 253,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 630
+      },
+      {
+        "day": "2022-05-05",
+        "min": 270,
+        "typical": 273,
+        "max": 298,
+        "instant": 240,
+        "net": 133,
+        "clockOnly": 278,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 644
+      },
+      {
+        "day": "2022-05-06",
+        "min": 191,
+        "typical": 197,
+        "max": 218,
+        "instant": 163,
+        "net": 49,
+        "clockOnly": 203,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 596
+      },
+      {
+        "day": "2022-05-07",
+        "min": 164,
+        "typical": 165,
+        "max": 180,
+        "instant": 146,
+        "net": 66,
+        "clockOnly": 168,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 451
+      },
+      {
+        "day": "2022-05-08",
+        "min": 197,
+        "typical": 200,
+        "max": 225,
+        "instant": 175,
+        "net": 104,
+        "clockOnly": 206,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 462
+      },
+      {
+        "day": "2022-05-09",
+        "min": 234,
+        "typical": 244,
+        "max": 267,
+        "instant": 208,
+        "net": 89,
+        "clockOnly": 248,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 603
+      },
+      {
+        "day": "2022-05-10",
+        "min": 242,
+        "typical": 251,
+        "max": 274,
+        "instant": 214,
+        "net": 91,
+        "clockOnly": 253,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 685
+      },
+      {
+        "day": "2022-05-11",
+        "min": 250,
+        "typical": 255,
+        "max": 286,
+        "instant": 216,
+        "net": 102,
+        "clockOnly": 263,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 562
+      },
+      {
+        "day": "2022-05-12",
+        "min": 251,
+        "typical": 256,
+        "max": 280,
+        "instant": 222,
+        "net": 86,
+        "clockOnly": 261,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 712
+      },
+      {
+        "day": "2022-05-13",
+        "min": 224,
+        "typical": 235,
+        "max": 260,
+        "instant": 187,
+        "net": 83,
+        "clockOnly": 242,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 696
+      },
+      {
+        "day": "2022-05-14",
+        "min": 249,
+        "typical": 252,
+        "max": 278,
+        "instant": 219,
+        "net": 92,
+        "clockOnly": 261,
+        "knownCapacity": 0,
+        "insufficient": 0,
+        "requiredDocks": 578
+      }
+    ]
+  }
+}

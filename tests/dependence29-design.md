@@ -1,0 +1,18 @@
+# Lisäkoe 29 · kaksi puhelua ja riippuvat vastaukset
+
+Tämä paikallinen asetelma kirjattiin ennen riippuvuuden sallivan ohjelman ja kuntavertailun toteutusta. Aiemman 450 puun ja 2 000 peittokokeen tulokset tunnetaan. Kolmen kentän 15 solutyypin alustava lineaarinen haku ja esimerkkirakenne tehtiin ennen tätä suunnitelmaa. Tutkimus on eksploratiivinen.
+
+## Mitä mitataan?
+
+- Yksi puhelu paljastaa yhden totuuden. Asukas saa vastauksen, jos yksikin vahvistettu lähikenttä on maksuton tai kaikki hänen vaihtoehtonsa on tarkistettu. Hinnan päättely toisen kentän hinnasta ei ratkaise tilannetta, vaikka tiedot olisivat täydellisesti korreloituneita.
+- Ensimmäinen kohde on i, maksuttoman vastauksen jälkeen j ja maksullisen jälkeen k. Jälkimmäiset voivat olla sama kohde. Jokaisen tuntemattoman kohteen marginaalitodennäköisyys on sama p. Erotetaan varma vähimmäistulos, keskiarvo toisistaan riippumattomilla tiedoilla ja pienin keskiarvo, kun vain marginaalit kiinnitetään. Kussakin tavoitteessa tarkastellaan vain deterministisiä suunnitelmia.
+- Tarkistetaan oletus, että valitsemalla toisen kohteen vasta ensimmäisen puhelun jälkeen voi saada enintään kertoimen 1 + p(1−p) suhteessa parhaaseen kiinteään pariin. Verrataan keskiarvoa saman oletuksen keskiarvoon. Tarkistetaan sekä riippumattomuus että pahin yhteisjakauma annetuilla marginaaleilla. Kerrointa ei oleteta ehdolle, joka vaatii ensin parhaan takuun, yksittäisille toteumille tai erisuurille maksuttomuusosuuksille. Kun kaikki parit ovat arvottomia, suhdetta ei lasketa.
+
+## Etukäteen määrätyt tarkistukset
+
+1. Käy läpi kaikki deterministiset puut ja kaikki mahdolliset hinnastot pienissä tehtävissä. Käytä erillistä lineaarista optimointia, jossa todennäköisyydet on asetettu kokonaisille hinnastoille, eikä menetelmän omille haaroille. Ainakin 1 000 puulle pienin ja suurin keskiarvo, mukaan sama sekä vaihtuva toinen kenttä, p myös 0 ja 1. Kummankin valintatavan oikea tulos 0,00001 asukkaan tarkkuudella. Tasatuloksissa verrataan lukuja.
+2. Tarkista kertoimen saavuttaminen jokaisella kokonaisprosentilla 0–100 erillisellä esimerkillä. Testaa skaalaton yläraja jokaiselle ensimmäisen ja kahden mahdollisen toisen kohteen sekä muiden kenttien 15 jäsenyysvaihtoehdolle.
+3. Käytä edeltävän `product_places.py`-kokeen kaikkia 16 kuntaa ja kahta kilometriä. Sisällytä kaikki kunnat, joissa vähintään kahdeksalla kentällä on tunnettu vastaus. Uusi 100 satunnaismaskin sarja kuntaa kohti, siemen 450290 + kuntakoodi. Peitä kolmannes tiedoista ylöspäin pyöristäen ja vähintään neljä. Käytä lisäksi keinotekoista ryhmäpeittoa, jossa kaikki peitettävät kohteet valitaan satunnaisen aloittavan kentän läheltä. Samat kaksi tavoitetta, p = 50 %. Yhden havainnon maskit ja niistä lasketut kaksi suunnitelmaa pysyvät samoina eri vertailuissa.
+4. Raportoi tasapisteet, kuinka usein valinnan vaihtaminen kasvattaa alinta odotusarvoa ja paljonko riippumattomuudesta oletettu arvo muuttuu. Vertaa myös peitettyjen oikeiden rekisteriarvojen toteumaa kummallakin tavalla. Pidä kiinteä sekä mukautuva vertailu mukana. Raportoi myös yksittäiset kunnat. Tulos on käytännössä lupaava vain, jos vähintään kolmessa kunnassa alemman odotusarvon maksimointi kasvattaa havaittua asukasmäärää vähintään 5 % keskiarvon maksimointiin verrattuna sekä satunnaisessa että alueellisessa peitossa. Jos vertailu on nolla, kuntaa ei lasketa onnistujaksi.
+
+Läheisyys on peittomekanismi. Oikeiden ylläpitäjien yhteisiä sääntöjä ei tunneta. Tulos ei vahvista rekisteriä, käyttäjämääriä tai maksuosuuden arviota eikä muodosta kenttäkoetta. Aiemmat todellisten hintatietojen puutteet voivat muuttaa tulosta.

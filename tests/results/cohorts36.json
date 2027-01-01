@@ -1,0 +1,1363 @@
+{
+  "plan_sha256": "04fa969f593d81bb15b45a046f99ecfd443169a400268e3de57bee7c60d9d7e8",
+  "primary": {
+    "years": [
+      {
+        "year": 2015,
+        "complete": 12786,
+        "initial": 48.41006734181621,
+        "choice": "bc",
+        "tied": [
+          "bc"
+        ],
+        "simple": "bc",
+        "simple_tied": [
+          "bc"
+        ],
+        "worst_selected": 26.860133982693213,
+        "worst_simple": 26.860133982693213,
+        "actual_selected": 26.860134000000002,
+        "actual_simple": 26.860134000000002,
+        "gain_over_simple": 0.0,
+        "always_ca": 28.5444535,
+        "separately": 26.860134000000002,
+        "best_in_hindsight": 26.860134000000002,
+        "hindsight_pairs": [
+          "bc"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 4.735508554176704e-07,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 3178,
+            "actual": 63.56198867212083,
+            "marginal": [
+              71.39710509754562,
+              65.95342983008182,
+              41.85022026431718
+            ],
+            "pairs": {
+              "bc": {
+                "report": 29,
+                "lo": 49.700755,
+                "hi": 79.30365,
+                "width": 29.602895000000004,
+                "worst": 29.602894902454388
+              },
+              "ca": {
+                "report": 36,
+                "lo": 42.700755,
+                "hi": 77.747325,
+                "width": 35.04657,
+                "worst": 35.0465701699182
+              },
+              "ab": {
+                "report": 50,
+                "lo": 49.5,
+                "hi": 87.850535,
+                "width": 38.350534999999994,
+                "worst": 42.85022026431718
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 3164,
+            "actual": 67.13021491782554,
+            "marginal": [
+              72.37673830594184,
+              71.20733249051833,
+              43.80530973451327
+            ],
+            "pairs": {
+              "bc": {
+                "report": 32,
+                "lo": 54.889381,
+                "hi": 83.512642,
+                "width": 28.623261,
+                "worst": 28.623261694058158
+              },
+              "ca": {
+                "report": 38,
+                "lo": 48.889381,
+                "hi": 78.682048,
+                "width": 29.792666999999994,
+                "worst": 29.79266750948168
+              },
+              "ab": {
+                "report": 54,
+                "lo": 53.5,
+                "hi": 90.084071,
+                "width": 36.584070999999994,
+                "worst": 44.80530973451327
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 11,
+            "complete": 3287,
+            "actual": 72.28475813811987,
+            "marginal": [
+              75.81381198661393,
+              75.75296623060541,
+              46.6078491025251
+            ],
+            "pairs": {
+              "bc": {
+                "report": 36,
+                "lo": 61.674627,
+                "hi": 86.860815,
+                "width": 25.186188,
+                "worst": 25.186188013386072
+              },
+              "ca": {
+                "report": 41,
+                "lo": 56.674627,
+                "hi": 81.921661,
+                "width": 25.247034,
+                "worst": 25.24703376939459
+              },
+              "ab": {
+                "report": 59,
+                "lo": 58.5,
+                "hi": 93.066778,
+                "width": 34.566778,
+                "worst": 47.52053544265288
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 12,
+            "complete": 3157,
+            "actual": 75.70478302185619,
+            "marginal": [
+              76.97180867912576,
+              76.90845739626228,
+              53.05669939816281
+            ],
+            "pairs": {
+              "bc": {
+                "report": 41,
+                "lo": 65.436965,
+                "hi": 89.465157,
+                "width": 24.028192000000004,
+                "worst": 24.028191320874242
+              },
+              "ca": {
+                "report": 45,
+                "lo": 61.436965,
+                "hi": 85.528508,
+                "width": 24.091543,
+                "worst": 24.09154260373772
+              },
+              "ab": {
+                "report": 60,
+                "lo": 59.5,
+                "hi": 94.380266,
+                "width": 34.880266000000006,
+                "worst": 46.119733924611964
+              }
+            },
+            "individual_choice": "bc"
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "complete": 11398,
+        "initial": 45.83139805216059,
+        "choice": "ca",
+        "tied": [
+          "ca"
+        ],
+        "simple": "ca",
+        "simple_tied": [
+          "ca"
+        ],
+        "worst_selected": 25.614198578582272,
+        "worst_simple": 25.614198578582272,
+        "actual_selected": 25.61419875,
+        "actual_simple": 25.61419875,
+        "gain_over_simple": 0.0,
+        "always_ca": 25.61419875,
+        "separately": 24.466170249999998,
+        "best_in_hindsight": 25.61419875,
+        "hindsight_pairs": [
+          "ca"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 4.2223761909099267e-07,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 2945,
+            "actual": 62.478777589134125,
+            "marginal": [
+              70.73005093378607,
+              66.41765704584041,
+              38.74363327674024
+            ],
+            "pairs": {
+              "bc": {
+                "report": 27,
+                "lo": 48.391341,
+                "hi": 78.66129,
+                "width": 30.269948999999997,
+                "worst": 30.269949066213925
+              },
+              "ca": {
+                "report": 32,
+                "lo": 43.391341,
+                "hi": 77.973684,
+                "width": 34.58234300000001,
+                "worst": 34.582342954159586
+              },
+              "ab": {
+                "report": 49,
+                "lo": 48.5,
+                "hi": 87.945671,
+                "width": 39.445671000000004,
+                "worst": 39.74363327674024
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 2860,
+            "actual": 70.1048951048951,
+            "marginal": [
+              74.02097902097903,
+              73.74125874125875,
+              45.10489510489511
+            ],
+            "pairs": {
+              "bc": {
+                "report": 33,
+                "lo": 59.367133,
+                "hi": 86.346154,
+                "width": 26.979020999999996,
+                "worst": 26.979020979020973
+              },
+              "ca": {
+                "report": 38,
+                "lo": 54.367133,
+                "hi": 81.625874,
+                "width": 27.258740999999993,
+                "worst": 27.258741258741253
+              },
+              "ab": {
+                "report": 56,
+                "lo": 55.5,
+                "hi": 92.262238,
+                "width": 36.762237999999996,
+                "worst": 46.10489510489511
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 11,
+            "complete": 2887,
+            "actual": 72.60131624523727,
+            "marginal": [
+              76.13439556633183,
+              78.42050571527537,
+              45.75684101143055
+            ],
+            "pairs": {
+              "bc": {
+                "report": 37,
+                "lo": 62.811742,
+                "hi": 87.677347,
+                "width": 24.865604999999995,
+                "worst": 24.865604433668167
+              },
+              "ca": {
+                "report": 40,
+                "lo": 59.811742,
+                "hi": 82.391237,
+                "width": 22.579495,
+                "worst": 22.579494284724632
+              },
+              "ab": {
+                "report": 61,
+                "lo": 60.5,
+                "hi": 94.054901,
+                "width": 33.554901,
+                "worst": 45.4450987183928
+              }
+            },
+            "individual_choice": "ca"
+          },
+          {
+            "grade": 12,
+            "complete": 2706,
+            "actual": 77.0879526977088,
+            "marginal": [
+              77.8270509977827,
+              82.96378418329638,
+              51.25646711012565
+            ],
+            "pairs": {
+              "bc": {
+                "report": 43,
+                "lo": 68.547302,
+                "hi": 91.720251,
+                "width": 23.172949000000003,
+                "worst": 23.172949002217294
+              },
+              "ca": {
+                "report": 45,
+                "lo": 66.547302,
+                "hi": 84.583518,
+                "width": 18.036215999999996,
+                "worst": 18.036215816703617
+              },
+              "ab": {
+                "report": 65,
+                "lo": 64.5,
+                "hi": 96.290835,
+                "width": 31.790835,
+                "worst": 39.20916481892091
+              }
+            },
+            "individual_choice": "ca"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "complete": 9518,
+        "initial": 41.16044323499243,
+        "choice": "ca",
+        "tied": [
+          "ca"
+        ],
+        "simple": "ca",
+        "simple_tied": [
+          "ca"
+        ],
+        "worst_selected": 21.695995638388453,
+        "worst_simple": 21.695995638388453,
+        "actual_selected": 21.695995500000002,
+        "actual_simple": 21.695995500000002,
+        "gain_over_simple": 0.0,
+        "always_ca": 21.695995500000002,
+        "separately": 21.180143,
+        "best_in_hindsight": 21.695995500000002,
+        "hindsight_pairs": [
+          "ca"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 4.117647023349491e-07,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 2550,
+            "actual": 66.94117647058823,
+            "marginal": [
+              73.96078431372548,
+              72.31372549019608,
+              38.509803921568626
+            ],
+            "pairs": {
+              "bc": {
+                "report": 29,
+                "lo": 55.284314,
+                "hi": 82.323529,
+                "width": 27.03921499999999,
+                "worst": 27.039215686274517
+              },
+              "ca": {
+                "report": 34,
+                "lo": 50.284314,
+                "hi": 78.970588,
+                "width": 28.686274000000004,
+                "worst": 28.686274509803923
+              },
+              "ab": {
+                "report": 55,
+                "lo": 54.5,
+                "hi": 91.77451,
+                "width": 37.27451000000001,
+                "worst": 39.509803921568626
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 2642,
+            "actual": 72.52081756245269,
+            "marginal": [
+              77.70628311884936,
+              77.28993186979561,
+              42.278576835730505
+            ],
+            "pairs": {
+              "bc": {
+                "report": 33,
+                "lo": 63.774792,
+                "hi": 87.068509,
+                "width": 23.293717000000008,
+                "worst": 23.293716881150644
+              },
+              "ca": {
+                "report": 38,
+                "lo": 58.774792,
+                "hi": 82.48486,
+                "width": 23.710068,
+                "worst": 23.71006813020439
+              },
+              "ab": {
+                "report": 61,
+                "lo": 60.5,
+                "hi": 94.496215,
+                "width": 33.99621500000001,
+                "worst": 43.278576835730505
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 11,
+            "complete": 2279,
+            "actual": 74.76963580517771,
+            "marginal": [
+              77.53400614304519,
+              82.31680561649847,
+              43.87889425186485
+            ],
+            "pairs": {
+              "bc": {
+                "report": 37,
+                "lo": 66.229706,
+                "hi": 89.6957,
+                "width": 23.46599400000001,
+                "worst": 23.46599385695481
+              },
+              "ca": {
+                "report": 39,
+                "lo": 64.229706,
+                "hi": 82.9129,
+                "width": 18.683194,
+                "worst": 18.68319438350153
+              },
+              "ab": {
+                "report": 65,
+                "lo": 64.5,
+                "hi": 95.350812,
+                "width": 30.850812000000005,
+                "worst": 40.14918824045634
+              }
+            },
+            "individual_choice": "ca"
+          },
+          {
+            "grade": 12,
+            "complete": 2047,
+            "actual": 79.4333170493405,
+            "marginal": [
+              79.97068881289692,
+              85.29555446995603,
+              50.36638983878847
+            ],
+            "pairs": {
+              "bc": {
+                "report": 44,
+                "lo": 71.132633,
+                "hi": 92.161944,
+                "width": 21.029311000000007,
+                "worst": 21.029311187103076
+              },
+              "ca": {
+                "report": 45,
+                "lo": 70.132633,
+                "hi": 85.837079,
+                "width": 15.704446000000004,
+                "worst": 15.70444553004397
+              },
+              "ab": {
+                "report": 70,
+                "lo": 69.5,
+                "hi": 95.766243,
+                "width": 26.266243000000003,
+                "worst": 34.733756717147045
+              }
+            },
+            "individual_choice": "ca"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "complete": 9655,
+        "initial": 43.843572869919456,
+        "choice": "ca",
+        "tied": [
+          "ca"
+        ],
+        "simple": "ca",
+        "simple_tied": [
+          "ca"
+        ],
+        "worst_selected": 22.74914480910923,
+        "worst_simple": 22.74914480910923,
+        "actual_selected": 22.749144999999995,
+        "actual_simple": 22.749144999999995,
+        "gain_over_simple": 0.0,
+        "always_ca": 22.749144999999995,
+        "separately": 21.681027249999996,
+        "best_in_hindsight": 22.749144999999995,
+        "hindsight_pairs": [
+          "ca"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 4.922820266983763e-07,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 2481,
+            "actual": 69.20596533655784,
+            "marginal": [
+              74.52640064490124,
+              70.25392986698911,
+              47.037484885126965
+            ],
+            "pairs": {
+              "bc": {
+                "report": 34,
+                "lo": 57.317815,
+                "hi": 83.791415,
+                "width": 26.473599999999998,
+                "worst": 26.473599355098763
+              },
+              "ca": {
+                "report": 41,
+                "lo": 50.317815,
+                "hi": 81.063886,
+                "width": 30.746070999999993,
+                "worst": 30.746070133010903
+              },
+              "ab": {
+                "report": 54,
+                "lo": 53.5,
+                "hi": 91.280331,
+                "width": 37.780331000000004,
+                "worst": 48.037484885126965
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 2391,
+            "actual": 73.19113341698035,
+            "marginal": [
+              76.57883730656629,
+              77.20618987871184,
+              48.68255959849435
+            ],
+            "pairs": {
+              "bc": {
+                "report": 38,
+                "lo": 63.967587,
+                "hi": 88.388749,
+                "width": 24.421162000000002,
+                "worst": 24.421162693433715
+              },
+              "ca": {
+                "report": 43,
+                "lo": 58.967587,
+                "hi": 82.761397,
+                "width": 23.79381,
+                "worst": 23.79381012128816
+              },
+              "ab": {
+                "report": 60,
+                "lo": 59.5,
+                "hi": 94.285027,
+                "width": 34.785027,
+                "worst": 46.214972814721875
+              }
+            },
+            "individual_choice": "ca"
+          },
+          {
+            "grade": 11,
+            "complete": 2386,
+            "actual": 76.90695725062866,
+            "marginal": [
+              77.07460184409052,
+              82.48113998323554,
+              51.80217937971501
+            ],
+            "pairs": {
+              "bc": {
+                "report": 44,
+                "lo": 66.857921,
+                "hi": 90.783319,
+                "width": 23.925398,
+                "worst": 23.925398155909477
+              },
+              "ca": {
+                "report": 45,
+                "lo": 65.857921,
+                "hi": 84.376781,
+                "width": 18.51885999999999,
+                "worst": 18.518860016764464
+              },
+              "ab": {
+                "report": 64,
+                "lo": 63.5,
+                "hi": 96.055742,
+                "width": 32.555741999999995,
+                "worst": 40.44425817267394
+              }
+            },
+            "individual_choice": "ca"
+          },
+          {
+            "grade": 12,
+            "complete": 2397,
+            "actual": 79.18231122236128,
+            "marginal": [
+              78.22277847309137,
+              83.06216103462661,
+              55.694618272841055
+            ],
+            "pairs": {
+              "bc": {
+                "report": 47,
+                "lo": 69.479558,
+                "hi": 92.256779,
+                "width": 22.777220999999997,
+                "worst": 22.777221526908633
+              },
+              "ca": {
+                "report": 49,
+                "lo": 67.479558,
+                "hi": 85.417397,
+                "width": 17.937838999999997,
+                "worst": 17.937838965373388
+              },
+              "ab": {
+                "report": 66,
+                "lo": 65.5,
+                "hi": 95.78494,
+                "width": 30.284940000000006,
+                "worst": 38.71506049228202
+              }
+            },
+            "individual_choice": "ca"
+          }
+        ]
+      }
+    ],
+    "wins": 0,
+    "criterion_met": false,
+    "cells": 48,
+    "max_error": 4.922820266983763e-07,
+    "mean": {
+      "initial": 44.81137037472217,
+      "worst_selected": 24.22986825219329,
+      "worst_simple": 24.22986825219329,
+      "actual_selected": 24.2298683125,
+      "actual_simple": 24.2298683125,
+      "gain_over_simple": 0.0,
+      "always_ca": 24.6509481875,
+      "separately": 23.546868625,
+      "best_in_hindsight": 24.2298683125,
+      "excess": 0.0
+    }
+  },
+  "sensitivity": {
+    "years": [
+      {
+        "year": 2015,
+        "complete": 12786,
+        "initial": 49.75,
+        "choice": "bc",
+        "tied": [
+          "bc"
+        ],
+        "simple": "bc",
+        "simple_tied": [
+          "bc"
+        ],
+        "worst_selected": 29.5,
+        "worst_simple": 29.5,
+        "actual_selected": 29.5,
+        "actual_simple": 29.5,
+        "gain_over_simple": 0.0,
+        "always_ca": 31.0,
+        "separately": 29.5,
+        "best_in_hindsight": 29.5,
+        "hindsight_pairs": [
+          "bc"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 0.0,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 3178,
+            "actual": 63.56198867212083,
+            "marginal": [
+              71,
+              66,
+              42
+            ],
+            "pairs": {
+              "bc": {
+                "report": 29,
+                "lo": 48,
+                "hi": 80.5,
+                "width": 32.5,
+                "worst": 32.5
+              },
+              "ca": {
+                "report": 36,
+                "lo": 41,
+                "hi": 78.5,
+                "width": 37.5,
+                "worst": 37.5
+              },
+              "ab": {
+                "report": 50,
+                "lo": 49.5,
+                "hi": 88.5,
+                "width": 39.0,
+                "worst": 43.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 3164,
+            "actual": 67.13021491782554,
+            "marginal": [
+              72,
+              71,
+              44
+            ],
+            "pairs": {
+              "bc": {
+                "report": 32,
+                "lo": 53,
+                "hi": 84.5,
+                "width": 31.5,
+                "worst": 31.5
+              },
+              "ca": {
+                "report": 38,
+                "lo": 47,
+                "hi": 79.5,
+                "width": 32.5,
+                "worst": 32.5
+              },
+              "ab": {
+                "report": 54,
+                "lo": 53.5,
+                "hi": 90.5,
+                "width": 37.0,
+                "worst": 45.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 11,
+            "complete": 3287,
+            "actual": 72.28475813811987,
+            "marginal": [
+              76,
+              76,
+              47
+            ],
+            "pairs": {
+              "bc": {
+                "report": 36,
+                "lo": 61,
+                "hi": 88.5,
+                "width": 27.5,
+                "worst": 27.5
+              },
+              "ca": {
+                "report": 41,
+                "lo": 56,
+                "hi": 83.5,
+                "width": 27.5,
+                "worst": 27.5
+              },
+              "ab": {
+                "report": 59,
+                "lo": 58.5,
+                "hi": 94.5,
+                "width": 36.0,
+                "worst": 48.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 12,
+            "complete": 3157,
+            "actual": 75.70478302185619,
+            "marginal": [
+              77,
+              77,
+              53
+            ],
+            "pairs": {
+              "bc": {
+                "report": 41,
+                "lo": 64,
+                "hi": 90.5,
+                "width": 26.5,
+                "worst": 26.5
+              },
+              "ca": {
+                "report": 45,
+                "lo": 60,
+                "hi": 86.5,
+                "width": 26.5,
+                "worst": 26.5
+              },
+              "ab": {
+                "report": 60,
+                "lo": 59.5,
+                "hi": 95.5,
+                "width": 36.0,
+                "worst": 47.0
+              }
+            },
+            "individual_choice": "bc"
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "complete": 11398,
+        "initial": 47.1875,
+        "choice": "ca",
+        "tied": [
+          "ca"
+        ],
+        "simple": "ca",
+        "simple_tied": [
+          "ca"
+        ],
+        "worst_selected": 28.25,
+        "worst_simple": 28.25,
+        "actual_selected": 28.25,
+        "actual_simple": 28.25,
+        "gain_over_simple": 0.0,
+        "always_ca": 28.25,
+        "separately": 27.0,
+        "best_in_hindsight": 28.25,
+        "hindsight_pairs": [
+          "ca"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 0.0,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 2945,
+            "actual": 62.478777589134125,
+            "marginal": [
+              71,
+              66,
+              39
+            ],
+            "pairs": {
+              "bc": {
+                "report": 27,
+                "lo": 47,
+                "hi": 79.5,
+                "width": 32.5,
+                "worst": 32.5
+              },
+              "ca": {
+                "report": 32,
+                "lo": 42,
+                "hi": 79.5,
+                "width": 37.5,
+                "worst": 37.5
+              },
+              "ab": {
+                "report": 49,
+                "lo": 48.5,
+                "hi": 88.75,
+                "width": 40.25,
+                "worst": 40.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 2860,
+            "actual": 70.1048951048951,
+            "marginal": [
+              74,
+              74,
+              45
+            ],
+            "pairs": {
+              "bc": {
+                "report": 33,
+                "lo": 58,
+                "hi": 87.5,
+                "width": 29.5,
+                "worst": 29.5
+              },
+              "ca": {
+                "report": 38,
+                "lo": 53,
+                "hi": 82.5,
+                "width": 29.5,
+                "worst": 29.5
+              },
+              "ab": {
+                "report": 56,
+                "lo": 55.5,
+                "hi": 93.5,
+                "width": 38.0,
+                "worst": 46.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 11,
+            "complete": 2887,
+            "actual": 72.60131624523727,
+            "marginal": [
+              76,
+              78,
+              46
+            ],
+            "pairs": {
+              "bc": {
+                "report": 37,
+                "lo": 61,
+                "hi": 88.5,
+                "width": 27.5,
+                "worst": 27.5
+              },
+              "ca": {
+                "report": 40,
+                "lo": 58,
+                "hi": 83.5,
+                "width": 25.5,
+                "worst": 25.5
+              },
+              "ab": {
+                "report": 61,
+                "lo": 60.5,
+                "hi": 94.5,
+                "width": 34.0,
+                "worst": 47.0
+              }
+            },
+            "individual_choice": "ca"
+          },
+          {
+            "grade": 12,
+            "complete": 2706,
+            "actual": 77.0879526977088,
+            "marginal": [
+              78,
+              83,
+              51
+            ],
+            "pairs": {
+              "bc": {
+                "report": 43,
+                "lo": 67,
+                "hi": 92.5,
+                "width": 25.5,
+                "worst": 25.5
+              },
+              "ca": {
+                "report": 45,
+                "lo": 65,
+                "hi": 85.5,
+                "width": 20.5,
+                "worst": 20.5
+              },
+              "ab": {
+                "report": 65,
+                "lo": 64.5,
+                "hi": 97.5,
+                "width": 33.0,
+                "worst": 40.0
+              }
+            },
+            "individual_choice": "ca"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "complete": 9518,
+        "initial": 42.625,
+        "choice": "ca",
+        "tied": [
+          "ca"
+        ],
+        "simple": "ca",
+        "simple_tied": [
+          "ca"
+        ],
+        "worst_selected": 24.5,
+        "worst_simple": 24.5,
+        "actual_selected": 24.5,
+        "actual_simple": 24.5,
+        "gain_over_simple": 0.0,
+        "always_ca": 24.5,
+        "separately": 23.75,
+        "best_in_hindsight": 24.5,
+        "hindsight_pairs": [
+          "ca"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 0.0,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 2550,
+            "actual": 66.94117647058823,
+            "marginal": [
+              74,
+              72,
+              39
+            ],
+            "pairs": {
+              "bc": {
+                "report": 29,
+                "lo": 54,
+                "hi": 83.5,
+                "width": 29.5,
+                "worst": 29.5
+              },
+              "ca": {
+                "report": 34,
+                "lo": 49,
+                "hi": 80.5,
+                "width": 31.5,
+                "worst": 31.5
+              },
+              "ab": {
+                "report": 55,
+                "lo": 54.5,
+                "hi": 92.5,
+                "width": 38.0,
+                "worst": 40.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 2642,
+            "actual": 72.52081756245269,
+            "marginal": [
+              78,
+              77,
+              42
+            ],
+            "pairs": {
+              "bc": {
+                "report": 33,
+                "lo": 62,
+                "hi": 87.5,
+                "width": 25.5,
+                "worst": 25.5
+              },
+              "ca": {
+                "report": 38,
+                "lo": 57,
+                "hi": 83.5,
+                "width": 26.5,
+                "worst": 26.5
+              },
+              "ab": {
+                "report": 61,
+                "lo": 60.5,
+                "hi": 95.5,
+                "width": 35.0,
+                "worst": 43.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 11,
+            "complete": 2279,
+            "actual": 74.76963580517771,
+            "marginal": [
+              78,
+              82,
+              44
+            ],
+            "pairs": {
+              "bc": {
+                "report": 37,
+                "lo": 65,
+                "hi": 90.5,
+                "width": 25.5,
+                "worst": 25.5
+              },
+              "ca": {
+                "report": 39,
+                "lo": 63,
+                "hi": 84.5,
+                "width": 21.5,
+                "worst": 21.5
+              },
+              "ab": {
+                "report": 65,
+                "lo": 64.5,
+                "hi": 96.5,
+                "width": 32.0,
+                "worst": 41.0
+              }
+            },
+            "individual_choice": "ca"
+          },
+          {
+            "grade": 12,
+            "complete": 2047,
+            "actual": 79.4333170493405,
+            "marginal": [
+              80,
+              85,
+              50
+            ],
+            "pairs": {
+              "bc": {
+                "report": 44,
+                "lo": 69,
+                "hi": 92.5,
+                "width": 23.5,
+                "worst": 23.5
+              },
+              "ca": {
+                "report": 45,
+                "lo": 68,
+                "hi": 86.5,
+                "width": 18.5,
+                "worst": 18.5
+              },
+              "ab": {
+                "report": 70,
+                "lo": 69.5,
+                "hi": 96.5,
+                "width": 27.0,
+                "worst": 36.0
+              }
+            },
+            "individual_choice": "ca"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "complete": 9655,
+        "initial": 45.125,
+        "choice": "ca",
+        "tied": [
+          "ca"
+        ],
+        "simple": "ca",
+        "simple_tied": [
+          "ca"
+        ],
+        "worst_selected": 25.5,
+        "worst_simple": 25.5,
+        "actual_selected": 25.5,
+        "actual_simple": 25.5,
+        "gain_over_simple": 0.0,
+        "always_ca": 25.5,
+        "separately": 24.25,
+        "best_in_hindsight": 25.5,
+        "hindsight_pairs": [
+          "ca"
+        ],
+        "excess": 0.0,
+        "coverage": 12,
+        "max_error": 0.0,
+        "details": [
+          {
+            "grade": 9,
+            "complete": 2481,
+            "actual": 69.20596533655784,
+            "marginal": [
+              75,
+              70,
+              47
+            ],
+            "pairs": {
+              "bc": {
+                "report": 34,
+                "lo": 56,
+                "hi": 84.5,
+                "width": 28.5,
+                "worst": 28.5
+              },
+              "ca": {
+                "report": 41,
+                "lo": 49,
+                "hi": 82.5,
+                "width": 33.5,
+                "worst": 33.5
+              },
+              "ab": {
+                "report": 54,
+                "lo": 53.5,
+                "hi": 92.5,
+                "width": 39.0,
+                "worst": 48.5
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 10,
+            "complete": 2391,
+            "actual": 73.19113341698035,
+            "marginal": [
+              77,
+              77,
+              49
+            ],
+            "pairs": {
+              "bc": {
+                "report": 38,
+                "lo": 63,
+                "hi": 89.5,
+                "width": 26.5,
+                "worst": 26.5
+              },
+              "ca": {
+                "report": 43,
+                "lo": 58,
+                "hi": 84.5,
+                "width": 26.5,
+                "worst": 26.5
+              },
+              "ab": {
+                "report": 60,
+                "lo": 59.5,
+                "hi": 95.5,
+                "width": 36.0,
+                "worst": 47.0
+              }
+            },
+            "individual_choice": "bc"
+          },
+          {
+            "grade": 11,
+            "complete": 2386,
+            "actual": 76.90695725062866,
+            "marginal": [
+              77,
+              82,
+              52
+            ],
+            "pairs": {
+              "bc": {
+                "report": 44,
+                "lo": 65,
+                "hi": 91.5,
+                "width": 26.5,
+                "worst": 26.5
+              },
+              "ca": {
+                "report": 45,
+                "lo": 64,
+                "hi": 85.5,
+                "width": 21.5,
+                "worst": 21.5
+              },
+              "ab": {
+                "report": 64,
+                "lo": 63.5,
+                "hi": 96.5,
+                "width": 33.0,
+                "worst": 42.0
+              }
+            },
+            "individual_choice": "ca"
+          },
+          {
+            "grade": 12,
+            "complete": 2397,
+            "actual": 79.18231122236128,
+            "marginal": [
+              78,
+              83,
+              56
+            ],
+            "pairs": {
+              "bc": {
+                "report": 47,
+                "lo": 68,
+                "hi": 93.5,
+                "width": 25.5,
+                "worst": 25.5
+              },
+              "ca": {
+                "report": 49,
+                "lo": 66,
+                "hi": 86.5,
+                "width": 20.5,
+                "worst": 20.5
+              },
+              "ab": {
+                "report": 66,
+                "lo": 65.5,
+                "hi": 96.5,
+                "width": 31.0,
+                "worst": 40.0
+              }
+            },
+            "individual_choice": "ca"
+          }
+        ]
+      }
+    ],
+    "wins": 0,
+    "criterion_met": false,
+    "cells": 48,
+    "max_error": 0.0,
+    "mean": {
+      "initial": 46.171875,
+      "worst_selected": 26.9375,
+      "worst_simple": 26.9375,
+      "actual_selected": 26.9375,
+      "actual_simple": 26.9375,
+      "gain_over_simple": 0.0,
+      "always_ca": 27.3125,
+      "separately": 26.125,
+      "best_in_hindsight": 26.9375,
+      "excess": 0.0
+    }
+  }
+}
